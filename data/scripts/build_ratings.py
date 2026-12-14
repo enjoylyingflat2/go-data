@@ -392,6 +392,11 @@ for x in featured_list:
 for x in out_players:   # no space inside Chinese names (e.g. "羅 玄" -> "羅玄")
     if x.get("name_zh"):
         x["name_zh"] = re.sub(r"(?<=[\u3400-\u9fff])\s+(?=[\u3400-\u9fff])", "", unicodedata.normalize("NFKC", x["name_zh"]))   # NFKC: compatibility ideographs (e.g. U+F90F) -> normal
+        x["name_zh"] = re.sub(r"[(（][男女][)）]$", "", x["name_zh"])   # GoRatings marks namesakes "李志賢(男)"; not for display
+_cur = [x for x in out_players if x.get("curated")]
+_noname = [x["name_en"] for x in _cur if not x.get("name_zh") or x["name_zh"] == x["name_en"]]
+if len(_noname) > max(5, len(_cur) // 10):   # names_zh.json missing or stale: never publish a site full of romanised names
+    raise SystemExit(f"ABORT: {len(_noname)}/{len(_cur)} curated players have no Chinese name (run fetch_names.py first): {_noname[:8]}")
 id2name = {x["id"]: x for x in out_players}
 photos = json.loads((WORK / "photos.json").read_text(encoding="utf-8")) if (WORK / "photos.json").exists() else {}
 for x in out_players:
