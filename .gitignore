@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.log
+data/work/games.json
+data/work/build_log.txt

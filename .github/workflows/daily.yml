@@ -1,0 +1,44 @@
+# Daily data refresh: scrape new pro results from GoRatings, recompute ratings, publish JSON in out/.
+# Public repo => GitHub-hosted Actions minutes are free. The private site repo downloads out/ at build time.
+name: daily-data
+on:
+  schedule:
+    - cron: "30 20 * * *"   # 04:30 Taiwan time every day
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: daily-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests opencc-python-reimplemented
+      - name: Scrape new results (pages older than 1 day are refetched, politely)
+        run: python -X utf8 data/scripts/scrape_goratings.py --refresh-days 1 --delay 0.8
+      - name: Build data
+        env:
+          GO_OUT: out
+          SKIP_WHR: "1"     # the full backtest (WHR) is slow; run it manually when the model changes
+        run: |
+          python -X utf8 data/scripts/parse_goratings.py
+          python -X utf8 data/scripts/fetch_names.py
+          python -X utf8 data/scripts/build_world.py
+          python -X utf8 data/scripts/build_ratings.py
+      - name: Commit
+        run: |
+          git config user.name "go-data-bot"
+          git config user.email "go-data-bot@users.noreply.github.com"
+          git add -A out data/raw data/work data/archive
+          git diff --cached --quiet || git commit -m "data: daily refresh $(date -u +%F)"
+          git push
+      - name: Rebuild the site (Cloudflare Pages deploy hook)
+        env:
+          HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        if: ${{ env.HOOK != '' }}
+        run: curl -fsS -X POST "$HOOK"

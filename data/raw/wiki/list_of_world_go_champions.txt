@@ -1,0 +1,1171 @@
+{{short description|None}}
+{{Use dmy dates|date=January 2026}}
+{{Go (game) series sidebar}}
+
+The following list shows champions at [[List of professional Go tournaments#International|major international Go tournaments]].<ref>{{cite news |url=https://sports.sina.cn/others/qipai/2024-11-22/detail-incwxnsh5740078.d.html?from=wap |title=围棋世冠数据：共产生133冠 中国棋手夺51冠 |lang=zh |publisher=Sina Sports |date=2024-11-22 |access-date=2025-02-09}}</ref>
+
+== Competitions ==
+{{main|List of professional Go tournaments}}
+Each of the following competitions has been competed between 16 or more players for an over $150,000 prize.
+Go associations are recognising the two requirements as standards of major tournaments.<ref>{{cite news |url=https://www.kukinews.com/article/view/kuk202509190115#_enliple |script-title=ko:제2의 '돌갈이 얘기' 사태는 없어야 한다 [흑백 세상] |lang=ko |publisher=Kukinews |date=2025-09-19 |access-date=2026-01-20}}</ref>
+
+{| class="wikitable"
+|-
+! Competition
+! Period
+! Editions
+! Current champion
+|-
+| [[Fujitsu Cup]]
+| 1988–2011
+| align="center"| 24
+| ''Defunct''
+|-
+| [[Ing Cup]]
+| 1988–present
+| align="center"| 10
+| [[Ryo Ichiriki|Ichiriki Ryo]]
+|-
+| [[Tongyang Cup]]{{refn|group=note|The 1st (1988–89) and 2nd (1989–90) Tongyang Cups are not recognised as major competitions.}}
+| 1990–1998
+| align="center"| 7
+| ''Defunct''
+|-
+| [[Samsung Fire Cup]]
+| 1996–present
+| align="center"| 31
+| [[Byun Sang-il|Byun Sangil]]
+|-
+| [[LG Cup (Go)|LG Cup]]
+| 1996–present
+| align="center"| 31
+| [[Wang Xinghao]]
+|-
+| [[Chunlan Cup]]
+| 1998–present
+| align="center"| 15
+| [[Yang Kaiwen]]
+|-
+| World Oza
+| 2002–2009
+| align="center"| 4
+| ''Defunct''
+|-
+| [[BC Card Cup World Baduk Championship|BC Card Cup]]
+| 2009–2012
+| align="center"| 4
+| ''Defunct''
+|-
+| [[Bailing Cup]]
+| 2012–2019
+| align="center"| 4
+| ''Defunct''
+|-
+| [[MLily Cup]]
+| 2013–present
+| align="center"| 5
+| [[Li Xuanhao]]
+|-
+| {{ill|Xinao Cup|zh|新奥杯世界围棋公开赛}}
+| 2016–2017
+| align="center"| 1
+| ''Defunct''
+|-
+| {{ill|Tianfu Cup|zh|“天府杯”世界围棋职业锦标赛}}
+| 2018
+| align="center"| 1
+| ''Defunct''
+|-
+| [[Quzhou-Lanke Cup World Go Open|Quzhou-Lanke Cup]]
+| 2023–present
+| align="center"| 4
+| [[Shin Jin-seo|Shin Jinseo]]
+|-
+| {{ill|Nanyang Cup|zh|南洋杯世界围棋大师赛}}
+| 2024–present
+| align="center"| 1
+| [[Shin Jin-seo|Shin Jinseo]]
+|-
+| {{ill|Beihai Xinyi Cup|zh|“北海新绎杯”世界围棋公开赛}}
+| 2025–present
+| align="center"| 1
+| [[Wang Xinghao]]
+|-
+| Shinhan Bank Cup
+| 2025–present
+| align="center"| 1
+| [[Park Junghwan]]
+|-
+! colspan="2"|Total
+! 144
+! —
+|}
+
+== Champions ==
+{| class="wikitable"
+|-
+!No.
+! Competition
+! Closing date
+! Champion
+! Association
+|-
+| align="center"| 1
+| 1st [[Fujitsu Cup]]
+| 3 September 1988
+| [[Masaki Takemiya|Takemiya Masaki]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]
+|-
+! colspan="5" |
+|-
+| align="center"| 2
+| 2nd [[Fujitsu Cup]]
+| 5 August 1989
+| [[Masaki Takemiya|Takemiya Masaki]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]
+|-
+| align="center"| 3
+| 1st [[Ing Cup]]
+| 5 September 1989
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 4
+| 3rd [[Fujitsu Cup]]
+| 4 August 1990
+| [[Rin Kaiho]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]
+|-
+! colspan="5" |
+|-
+| align="center"| 5
+| 4th [[Fujitsu Cup]]
+| 3 August 1991
+| [[Cho Chikun]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]{{refn|group=note|name=Cho|Born in South Korea, Cho Chikun was attached to Nihon Ki-in.}}
+|-
+! colspan="5" |
+|-
+| align="center"| 6
+| 3rd [[Tongyang Cup]]
+| 27 January 1992
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 7
+| 5th [[Fujitsu Cup]]
+| 1 August 1992
+| [[Hideo Otake|Otake Hideo]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]
+|-
+! colspan="5" |
+|-
+| align="center"| 8
+| 2nd [[Ing Cup]]
+| 20 May 1993
+| [[Seo Bong-soo|Seo Bongsoo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 9
+| 4th [[Tongyang Cup]]
+| 8 June 1993
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 10
+| 6th [[Fujitsu Cup]]
+| 7 August 1993
+| [[Yoo Chang-hyuk|Yoo Changhyuk]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 11
+| 5th [[Tongyang Cup]]
+| 22 June 1994
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 12
+| 7th [[Fujitsu Cup]]
+| 6 August 1994
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 13
+| 6th [[Tongyang Cup]]
+| 24 May 1995
+| [[Ma Xiaochun]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 14
+| 8th [[Fujitsu Cup]]
+| 5 August 1995
+| [[Ma Xiaochun]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 15
+| 7th [[Tongyang Cup]]
+| 20 March 1996
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 16
+| 9th [[Fujitsu Cup]]
+| 3 August 1996
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 17
+| 3rd [[Ing Cup]]
+| 6 November 1996
+| [[Yoo Chang-hyuk|Yoo Changhyuk]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 18
+| 1st [[Samsung Fire Cup]]
+| 29 November 1996
+| [[Norimoto Yoda|Yoda Norimoto]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]
+|-
+! colspan="5" |
+|-
+| align="center"| 19
+| 8th [[Tongyang Cup]]
+| 18 April 1997
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 20
+| 1st [[LG Cup (Go)|LG Cup]]
+| 19 May 1997
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 21
+| 10th [[Fujitsu Cup]]
+| 2 August 1997
+| [[Koichi Kobayashi|Kobayashi Koichi]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]
+|-
+| align="center"| 22
+| 2nd [[Samsung Fire Cup]]
+| 28 November 1997
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 23
+| 2nd [[LG Cup (Go)|LG Cup]]
+| 23 March 1998
+| [[Ō Rissei]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]{{refn|group=note|name=Rissei|Born in Taiwan, Ō Rissei was attached to Nihon Ki-in.}}
+|-
+| align="center"| 24
+| 9th [[Tongyang Cup]]
+| 13 May 1998
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 25
+| 11th [[Fujitsu Cup]]
+| 1 August 1998
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 26
+| 3rd [[Samsung Fire Cup]]
+| 8 February 1999
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 27
+| 3rd [[LG Cup (Go)|LG Cup]]
+| 10 May 1999
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 28
+| 1st [[Chunlan Cup]]
+| 29 June 1999
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 29
+| 12th [[Fujitsu Cup]]
+| 7 August 1999
+| [[Yoo Chang-hyuk|Yoo Changhyuk]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 30
+| 4th [[Samsung Fire Cup]]
+| 7 December 1999
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 31
+| 4th [[LG Cup (Go)|LG Cup]]
+| 10 May 2000
+| [[Yu Bin (Go player)|Yu Bin]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 32
+| 2nd [[Chunlan Cup]]
+| 22 June 2000
+| [[Ō Rissei]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]{{refn|group=note|name=Rissei}}
+|-
+| align="center"| 33
+| 13th [[Fujitsu Cup]]
+| 12 August 2000
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 34
+| 5th [[Samsung Fire Cup]]
+| 14 December 2000
+| [[Yoo Chang-hyuk|Yoo Changhyuk]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 35
+| 4th [[Ing Cup]]
+| 16 February 2001
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 36
+| 5th [[LG Cup (Go)|LG Cup]]
+| 19 May 2001
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 37
+| 3rd [[Chunlan Cup]]
+| 26 June 2001
+| [[Yoo Chang-hyuk|Yoo Changhyuk]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 38
+| 14th [[Fujitsu Cup]]
+| 4 August 2001
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 39
+| 6th [[Samsung Fire Cup]]
+| 14 December 2001
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 40
+| 6th [[LG Cup (Go)|LG Cup]]
+| 1 April 2002
+| [[Yoo Chang-hyuk|Yoo Changhyuk]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 41
+| 15th [[Fujitsu Cup]]
+| 3 August 2002
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 42
+| 7th [[Samsung Fire Cup]]
+| 14 January 2003
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 43
+| 1st World Oza
+| 29 January 2003
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 44
+| 4th [[Chunlan Cup]]
+| 18 March 2003
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 45
+| 7th [[LG Cup (Go)|LG Cup]]
+| 27 March 2003
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 46
+| 16th [[Fujitsu Cup]]
+| 7 July 2003
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 47
+| 8th [[Samsung Fire Cup]]
+| 11 December 2003
+| [[Cho Chikun]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]{{refn|group=note|name=Cho}}
+|-
+! colspan="5" |
+|-
+| align="center"| 48
+| 8th [[LG Cup (Go)|LG Cup]]
+| 1 April 2004
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 49
+| 17th [[Fujitsu Cup]]
+| 5 July 2004
+| [[Park Yeong-hun|Park Yeonghun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 50
+| 9th [[Samsung Fire Cup]]
+| 9 December 2004
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 51
+| 2nd World Oza
+| 8 January 2005
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 52
+| 5th [[Ing Cup]]
+| 5 March 2005
+| [[Chang Hao (Go player)|Chang Hao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 53
+| 5th [[Chunlan Cup]]
+| 18 March 2005
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 54
+| 9th [[LG Cup (Go)|LG Cup]]
+| 20 April 2005
+| [[Cho U]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]{{refn|group=note|Born in Taiwan, Cho U was attached to Nihon Ki-in.}}
+|-
+| align="center"| 55
+| 18th [[Fujitsu Cup]]
+| 4 July 2005
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 56
+| 10th [[Samsung Fire Cup]]
+| 13 January 2006
+| [[Luo Xihe]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 57
+| 10th [[LG Cup (Go)|LG Cup]]
+| 21 April 2006
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 58
+| 19th [[Fujitsu Cup]]
+| 3 July 2006
+| [[Park Jung-sang|Park Jungsang]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 59
+| 3rd World Oza
+| 9 January 2007
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 60
+| 11th [[Samsung Fire Cup]]
+| 24 January 2007
+| [[Chang Hao (Go player)|Chang Hao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 61
+| 11th [[LG Cup (Go)|LG Cup]]
+| 22 March 2007
+| [[Chou Chun-hsun|Chou Chunhsun]]
+| {{flagicon|ROC}} [[Taiwan Chi Yuan Culture Foundation|Taiwan]]
+|-
+| align="center"| 62
+| 6th [[Chunlan Cup]]
+| 25 March 2007
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 63
+| 20th [[Fujitsu Cup]]
+| 9 July 2007
+| [[Park Yeong-hun|Park Yeonghun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 64
+| 12th [[Samsung Fire Cup]]
+| 24 January 2008
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 65
+| 12th [[LG Cup (Go)|LG Cup]]
+| 28 February 2008
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 66
+| 21st [[Fujitsu Cup]]
+| 7 July 2008
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 67
+| 4th World Oza
+| 8 January 2009
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 68
+| 13th [[Samsung Fire Cup]]
+| 21 January 2009
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 69
+| 13th [[LG Cup (Go)|LG Cup]]
+| 25 February 2009
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 70
+| 6th [[Ing Cup]]
+| 23 April 2009
+| [[Choi Cheol-han|Choi Cheolhan]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 71
+| 1st [[BC Card Cup World Baduk Championship|BC Card Cup]]
+| 4 May 2009
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 72
+| 7th [[Chunlan Cup]]
+| 24 June 2009
+| [[Chang Hao (Go player)|Chang Hao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 73
+| 22nd [[Fujitsu Cup]]
+| 6 July 2009
+| [[Kang Dong-yun|Kang Dongyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 74
+| 14th [[Samsung Fire Cup]]
+| 17 December 2009
+| [[Kong Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 75
+| 14th [[LG Cup (Go)|LG Cup]]
+| 24 February 2010
+| [[Kong Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 76
+| 2nd [[BC Card Cup World Baduk Championship|BC Card Cup]]
+| 27 April 2010
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 77
+| 23rd [[Fujitsu Cup]]
+| 5 July 2010
+| [[Kong Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 78
+| 15th [[Samsung Fire Cup]]
+| 10 December 2010
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 79
+| 15th [[LG Cup (Go)|LG Cup]]
+| 23 February 2011
+| [[Piao Wenyao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 80
+| 3rd [[BC Card Cup World Baduk Championship|BC Card Cup]]
+| 28 April 2011
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 81
+| 8th [[Chunlan Cup]]
+| 30 June 2011
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 82
+| 24th [[Fujitsu Cup]]
+| 14 August 2011
+| [[Park Junghwan]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 83
+| 16th [[Samsung Fire Cup]]
+| 7 December 2011
+| [[Won Seong-jin|Won Seongjin]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 84
+| 16th [[LG Cup (Go)|LG Cup]]
+| 15 February 2012
+| [[Jiang Weijie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 85
+| 4th [[BC Card Cup World Baduk Championship|BC Card Cup]]
+| 16 May 2012
+| [[Paek Hong-suk|Paek Hongsuk]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 86
+| 17th [[Samsung Fire Cup]]
+| 13 December 2012
+| [[Lee Sedol]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 87
+| 1st [[Bailing Cup]]
+| 19 January 2013
+| [[Zhou Ruiyang]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 88
+| 17th [[LG Cup (Go)|LG Cup]]
+| 20 February 2013
+| [[Shi Yue (Go player)|Shi Yue]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 89
+| 7th [[Ing Cup]]
+| 6 March 2013
+| [[Fan Tingyu]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 90
+| 9th [[Chunlan Cup]]
+| 20 June 2013
+| [[Chen Yaoye]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 91
+| 1st [[MLily Cup]]
+| 6 December 2013
+| [[Mi Yuting]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 92
+| 18th [[Samsung Fire Cup]]
+| 11 December 2013
+| [[Tang Weixing]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 93
+| 18th [[LG Cup (Go)|LG Cup]]
+| 13 February 2014
+| [[Tuo Jiaxi]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 94
+| 19th [[Samsung Fire Cup]]
+| 10 December 2014
+| [[Kim Ji-seok (Go player)|Kim Jiseok]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 95
+| 2nd [[Bailing Cup]]
+| 14 January 2015
+| [[Ke Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 96
+| 19th [[LG Cup (Go)|LG Cup]]
+| 12 February 2015
+| [[Park Junghwan]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 97
+| 10th [[Chunlan Cup]]
+| 3 June 2015
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 98
+| 20th [[Samsung Fire Cup]]
+| 9 December 2015
+| [[Ke Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 99
+| 2nd [[MLily Cup]]
+| 5 January 2016
+| [[Ke Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 100
+| 20th [[LG Cup (Go)|LG Cup]]
+| 4 February 2016
+| [[Kang Dong-yun|Kang Dongyun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 101
+| 8th [[Ing Cup]]
+| 26 October 2016
+| [[Tang Weixing]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 102
+| 21st [[Samsung Fire Cup]]
+| 8 December 2016
+| [[Ke Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 103
+| 3rd [[Bailing Cup]]
+| 16 December 2016
+| [[Chen Yaoye]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 104
+| 21st [[LG Cup (Go)|LG Cup]]
+| 8 February 2017
+| [[Dang Yifei]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 105
+| 11th [[Chunlan Cup]]
+| 26 June 2017
+| [[Tan Xiao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 106
+| 22nd [[Samsung Fire Cup]]
+| 7 December 2017
+| [[Gu Zihao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 107
+| {{ill|Xinao Cup|zh|新奥杯世界围棋公开赛}}
+| 26 December 2017
+| [[Ke Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 108
+| 3rd [[MLily Cup]]
+| 2 January 2018
+| [[Park Junghwan]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 109
+| 22nd [[LG Cup (Go)|LG Cup]]
+| 8 February 2018
+| [[Xie Erhao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 110
+| 23rd [[Samsung Fire Cup]]
+| 5 December 2018
+| [[Ke Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 111
+| {{ill|Tianfu Cup|zh|“天府杯”世界围棋职业锦标赛}}
+| 26 December 2018
+| [[Chen Yaoye]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 112
+| 4th [[Bailing Cup]]
+| 17 January 2019
+| [[Ke Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 113
+| 23rd [[LG Cup (Go)|LG Cup]]
+| 14 February 2019
+| [[Yang Dingxin]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 114
+| 12th [[Chunlan Cup]]
+| 27 June 2019
+| [[Park Junghwan]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 115
+| 24th [[Samsung Fire Cup]]
+| 6 September 2019
+| [[Tang Weixing]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 116
+| 24th [[LG Cup (Go)|LG Cup]]
+| 12 February 2020
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 117
+| 25th [[Samsung Fire Cup]]
+| 3 November 2020
+| [[Ke Jie]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 118
+| 25th [[LG Cup (Go)|LG Cup]]
+| 4 February 2021
+| [[Shin Min-jun|Shin Minjun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 119
+| 4th [[MLily Cup]]
+| 5 May 2021
+| [[Mi Yuting]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 120
+| 13th [[Chunlan Cup]]
+| 15 September 2021
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 121
+| 26th [[Samsung Fire Cup]]
+| 3 November 2021
+| [[Park Junghwan]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 122
+| 26th [[LG Cup (Go)|LG Cup]]
+| 9 February 2022
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 123
+| 27th [[Samsung Fire Cup]]
+| 8 November 2022
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+! colspan="5" |
+|-
+| align="center"| 124
+| 27th [[LG Cup (Go)|LG Cup]]
+| 1 February 2023
+| [[Ding Hao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 125
+| 1st [[Quzhou-Lanke Cup World Go Open|Quzhou-Lanke Cup]]
+| 17 June 2023
+| [[Gu Zihao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 126
+| 14th [[Chunlan Cup]]
+| 19 July 2023
+| [[Byun Sang-il|Byun Sangil]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 127
+| 9th [[Ing Cup]]
+| 23 August 2023
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 128
+| 28th [[Samsung Fire Cup]]
+| 28 November 2023
+| [[Ding Hao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 129
+| 28th [[LG Cup (Go)|LG Cup]]
+| 31 January 2024
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 130
+| 5th [[MLily Cup]]
+| 4 May 2024
+| [[Li Xuanhao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 131
+| 2nd [[Quzhou-Lanke Cup World Go Open|Quzhou-Lanke Cup]]
+| 21 August 2024
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 132
+| 10th [[Ing Cup]]
+| 8 September 2024
+| [[Ryo Ichiriki|Ichiriki Ryo]]
+| {{flagicon|JPN}} [[Nihon Ki-in|Japan]]
+|-
+| align="center"| 133
+| 29th [[Samsung Fire Cup]]
+| 22 November 2024
+| [[Ding Hao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 134
+| 29th [[LG Cup (Go)|LG Cup]]
+| 23 January 2025
+| [[Byun Sang-il|Byun Sangil]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 135
+| {{ill|Nanyang Cup|zh|南洋杯世界围棋大师赛}}
+| 28 February 2025
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 136
+| {{ill|Beihai Xinyi Cup|zh|“北海新绎杯”世界围棋公开赛}}
+| 18 April 2025
+| [[Wang Xinghao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 137
+| 15th [[Chunlan Cup]]
+| 23 June 2025
+| [[Yang Kaiwen]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 138
+| 3rd [[Quzhou-Lanke Cup World Go Open|Quzhou-Lanke Cup]]
+| 15 October 2025
+| [[Dang Yifei]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 139
+| 30th [[Samsung Fire Cup]]
+| 17 November 2025
+| [[Liao Yuanhe]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+! colspan="5" |
+|-
+| align="center"| 140
+| 30th [[LG Cup (Go)|LG Cup]]
+| 15 January 2026
+| [[Shin Min-jun|Shin Minjun]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 141
+| Shinhan Bank Cup
+| 27 February 2026
+| [[Park Junghwan]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 142
+| 31st [[LG Cup (Go)|LG Cup]]
+| 16 June 2026
+| [[Wang Xinghao]]
+| {{flagicon|CHN}} [[Chinese Weiqi Association|China]]
+|-
+| align="center"| 143
+| 4th [[Quzhou-Lanke Cup World Go Open|Quzhou-Lanke Cup]]
+| 15 October 2026
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|-
+| align="center"| 144
+| 31st [[Samsung Fire Cup]]
+| 20 November 2026
+| [[Byun Sang-il|Byun Sangil]]
+| {{flagicon|KOR}} [[Korea Baduk Association|South Korea]]
+|}
+
+== Statistics ==
+=== Performance by player ===
+{| class="wikitable sortable"
+|-
+! Rank || Player || Association || Titles 
+|-
+| align="center"| 1
+| [[Lee Chang-ho|Lee Changho]]
+| {{flagicon|South Korea}} [[Korea Baduk Association|South Korea]]
+| align="center"| 17
+|-
+| align="center"| 2
+| [[Lee Sedol]]
+| {{flagicon|South Korea}} [[Korea Baduk Association|South Korea]]
+| align="center"| 14
+|-
+| rowspan="2" align="center"| 3
+| [[Cho Hun-hyun|Cho Hunhyun]]
+| {{flagicon|South Korea}} [[Korea Baduk Association|South Korea]]
+| align="center"| 9
+|-
+| [[Shin Jin-seo|Shin Jinseo]]
+| {{flagicon|South Korea}} [[Korea Baduk Association|South Korea]]
+| align="center"| 9
+|-
+| rowspan="2" align="center"| 5
+| [[Gu Li (Go player)|Gu Li]]
+| {{flagicon|China}} [[Chinese Weiqi Association|China]]
+| align="center"| 8
+|-
+| [[Ke Jie]]
+| {{flagicon|China}} [[Chinese Weiqi Association|China]]
+| align="center"| 8
+|-
+| rowspan="2" align="center"| 7
+| [[Yoo Chang-hyuk|Yoo Changhyuk]]
+| {{flagicon|South Korea}} [[Korea Baduk Association|South Korea]]
+| align="center"| 6
+|-
+| [[Park Junghwan]]
+| {{flagicon|South Korea}} [[Korea Baduk Association|South Korea]]
+| align="center"| 6
+|-
+| rowspan="6" align="center"| 9
+| [[Chang Hao (Go player)|Chang Hao]]
+| {{flagicon|China}} [[Chinese Weiqi Association|China]]
+| align="center"| 3
+|-
+| [[Kong Jie]]
+| {{flagicon|China}} [[Chinese Weiqi Association|China]]
+| align="center"| 3
+|-
+| [[Tang Weixing]]
+| {{flagicon|China}} [[Chinese Weiqi Association|China]]
+| align="center"| 3
+|-
+| [[Chen Yaoye]]
+| {{flagicon|China}} [[Chinese Weiqi Association|China]]
+| align="center"| 3
+|-
+| [[Ding Hao]]
+| {{flagicon|China}} [[Chinese Weiqi Association|China]]
+| align="center"| 3
+|-
+| [[Byun Sang-il|Byun Sangil]]
+| {{flagicon|South Korea}} [[Korea Baduk Association|South Korea]]
+| align="center"| 3
+|}
+
+=== Performance by association ===
+{| class="wikitable sortable" style="text-align:center;"
+|-
+! Rank
+! Association
+! Titles
+|-
+| 1
+| align="left"| {{flagu|South Korea}} ([[Korea Baduk Association]])
+| 76
+|-
+| 2
+| align="left"| {{flagu|China}} ([[Chinese Weiqi Association]])
+| 55
+|-
+| 3
+| align="left"| {{flagu|Japan}} ([[Nihon Ki-in]])
+| 12
+|-
+| 4
+| align="left"| {{flagu|Taiwan}} ([[Taiwan Chi Yuan Culture Foundation]])
+| 1
+|-
+! colspan="2"| Total
+! 144
+|}
+
+== See also ==
+* [[List of Go players]]
+* [[List of professional Go tournaments]]
+* [[World Amateur Go Championship]]
+
+== Notes ==
+{{reflist|group=note}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://gobase.org/games/nn/ International Go tournaments] at GoBase
+
+{{Go (game)}}
+{{Main world championships}}
+{{Current International Go title holders}}
+
+[[Category:Gaming-related lists|Go top title holders]]
+[[Category:Go-related lists|Top title holders in Go]]
+[[Category:Go competitions|*]]
+[[Category:Go players|*]]

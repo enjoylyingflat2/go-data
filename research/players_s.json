@@ -1,0 +1,1161 @@
+[
+ {
+  "slug": "go-seigen",
+  "name_zh_tw": "吳清源",
+  "name_zh_cn": "吴清源",
+  "name_en": "Go Seigen",
+  "name_en_note": "GoRatings 頁面拼法未查證，此為國際通用拼法",
+  "name_ja": "呉清源",
+  "name_ko": "오청원",
+  "born": "1914-06-12",
+  "died": "2014-11-30",
+  "association": "日本棋院",
+  "region": "JP",
+  "gender": "M",
+  "era": "1930–1960 年代",
+  "world_titles": {
+   "count": 0,
+   "list": [],
+   "note": "活躍時期尚未創立現代職業世界圍棋大賽"
+  },
+  "major_titles": "鎌倉十番棋等多次擂爭十番棋全勝（降格當時日本所有頂尖高手）；第 1、3 期日本最強決定戰冠軍",
+  "style_tags": [
+   "新布局開創者（來源：中文維基百科吳清源條目）",
+   "追求棋盤自由、靈活轉身、不拘泥老定式（來源：中文維基百科吳清源條目）",
+   "直覺強大、落子節奏快（來源：風圍棋專文）"
+  ],
+  "why": "與木谷實共創「新布局」解放現代圍棋思維，並在擂爭十番棋擊敗所有同時期日本頂尖棋士，被尊為「昭和棋聖」。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E5%90%B3%E6%B8%85%E6%BA%90",
+   "https://www.npa.gov.tw/ch/app/data/doc?module=wg070&detailNo=801674240607649792&type=s"
+  ]
+ },
+ {
+  "slug": "honinbo-shusai",
+  "name_zh_tw": "本因坊秀哉",
+  "name_zh_cn": "本因坊秀哉",
+  "name_en": "Honinbo Shusai",
+  "name_en_note": "GoRatings 頁面拼法未查證，此為國際通用拼法",
+  "name_ja": "本因坊秀哉",
+  "name_ko": "혼인보 슈사이",
+  "born": "1874-06-24",
+  "died": "1940-01-18",
+  "association": "日本棋院（原第二十一世本因坊）",
+  "region": "JP",
+  "gender": "M",
+  "era": "1900–1930 年代",
+  "world_titles": {
+   "count": 0,
+   "list": [],
+   "note": "活躍時期尚未創立現代職業世界圍棋大賽"
+  },
+  "major_titles": "第二十一世本因坊、名人",
+  "style_tags": [
+   "待考（本次檢索未取得足夠棋風文字出處，僅確認其被稱為「不敗的名人」；來源：中文維基百科吳清源條目）"
+  ],
+  "why": "最後一位世襲本因坊，1938 年將本因坊名銜讓渡日本棋院改為實力制頭銜戰，促成現代職業棋戰與封手制度建立。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E6%9C%AC%E5%9B%A0%E5%9D%8A%E7%A7%80%E5%93%89",
+   "https://zh.wikipedia.org/zh-tw/%E5%90%B3%E6%B8%85%E6%BA%90"
+  ]
+ },
+ {
+  "slug": "sakata-eio",
+  "name_zh_tw": "坂田榮男",
+  "name_zh_cn": "坂田荣男",
+  "name_en": "Sakata Eio",
+  "name_ja": "坂田栄男",
+  "name_ko": "사카타 에이오",
+  "born": "1920-02-15",
+  "died": "2010-10-22",
+  "association": "日本棋院",
+  "region": "JP",
+  "gender": "M",
+  "era": "1950–1970 年代",
+  "world_titles": {
+   "count": 0,
+   "list": [],
+   "note": "全盛期早於 1988 年現代世界大賽創立"
+  },
+  "major_titles": "生涯共獲 64 座冠軍、第二十三世名譽本因坊（各頭銜細目待考）",
+  "style_tags": [
+   "「剃刀坂田」（來源：中文維基百科藤澤秀行條目提及）"
+  ],
+  "why": "戰後日本棋壇霸主，以 64 座冠軍與第二十三世名譽本因坊締造吳清源之後的「坂田時代」。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E5%9D%82%E7%94%B0%E8%8D%A3%E7%94%B7",
+   "https://www.goratings.org/en/players/592.html",
+   "https://zh.wikipedia.org/zh-tw/%E8%97%A4%E6%BE%A4%E7%A7%80%E8%A1%8C?oldformat=true"
+  ]
+ },
+ {
+  "slug": "rin-kaiho",
+  "name_zh_tw": "林海峰",
+  "name_zh_cn": "林海峰",
+  "name_en": "Rin Kaiho",
+  "name_en_note": "英文維基世界冠軍表拼法為 Rin Kaiho；GoRatings 專頁未直接檢索確認",
+  "name_ja": "林海峰",
+  "name_ko": "린하이펑",
+  "born": "1942-05-06",
+  "died": null,
+  "association": "日本棋院（台灣成長、中華民國國籍旅日棋士）",
+  "region": "JP",
+  "gender": "M",
+  "era": "1960–1990 年代",
+  "world_titles": {
+   "count": 1,
+   "list": [
+    "1990 第3屆富士通杯"
+   ]
+  },
+  "major_titles": "日本「六超」最年長成員，曾奪名人、本因坊、十段、天元、碁聖等頭銜（累計總冠數待考）",
+  "style_tags": [
+   "「二枚腰」（韌性極強、屢次絕境逆轉；來源：中文維基百科林海峰條目、星陣圍棋）",
+   "「不死鳥」「長青樹」（來源：中文維基百科林海峰條目）"
+  ],
+  "why": "吳清源大弟子、日本「六超」長青樹，1990 年奪富士通杯世界冠軍，串聯起吳清源與張栩等台灣旅日棋脈。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-cn/%E6%9E%97%E6%B5%B7%E5%B3%AF?oldformat=true",
+   "https://blog.19x19.com/archives/2025_01_07_20_42_00_1025",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "otake-hideo",
+  "name_zh_tw": "大竹英雄",
+  "name_zh_cn": "大竹英雄",
+  "name_en": "Otake Hideo",
+  "name_ja": "大竹英雄",
+  "name_ko": "오타케 히데오",
+  "born": "1942-05-12",
+  "died": null,
+  "association": "日本棋院",
+  "region": "JP",
+  "gender": "M",
+  "era": "1970–1990 年代",
+  "world_titles": {
+   "count": 1,
+   "list": [
+    "1992 第5屆富士通杯"
+   ]
+  },
+  "major_titles": "日本「六超」之一，曾奪名人、碁聖、十段等頭銜（具體總冠數與期數待考）",
+  "style_tags": [
+   "「美學棋士」（極注重棋形美感，認為難看的棋形不能下、會玷污棋譜；來源：中文維基百科大竹英雄條目）"
+  ],
+  "why": "與林海峰並稱「竹林」、同列日本「六超」，以「大竹美學」獨樹一幟並曾奪第 5 屆富士通杯世界冠軍。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%AB%B9%E8%8B%B1%E9%9B%84",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions",
+   "https://www.goratings.org/en/players/592.html"
+  ]
+ },
+ {
+  "slug": "cho-chikun",
+  "name_zh_tw": "趙治勳",
+  "name_zh_cn": "赵治勋",
+  "name_en": "Cho Chikun",
+  "name_en_note": "英文維基拼法為 Cho Chikun；GoRatings 專頁未直接檢索確認",
+  "name_ja": "趙治勲",
+  "name_ko": "조치훈",
+  "born": "1956-06-20",
+  "died": null,
+  "association": "日本棋院（韓國出身旅日棋士）",
+  "region": "JP",
+  "gender": "M",
+  "era": "1980–2000 年代",
+  "world_titles": {
+   "count": 2,
+   "list": [
+    "1991 第4屆富士通杯",
+    "2003 第8屆三星火災杯"
+   ]
+  },
+  "major_titles": "日本圍棋史上首位達成七大頭銜大滿貫棋士（總冠數與各頭銜詳細期數待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取「鑽地鼠／七番勝負之魔」等棋風評述原文出處）"
+  ],
+  "why": "日本棋史首位集齊七大頭銜的大滿貫棋士，並兩度奪得世界個人冠軍，是日本「六超」時代最具勝負執念的傳奇。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E8%B6%99%E6%B2%BB%E5%8B%B3",
+   "https://ja.wikipedia.org/wiki/%E8%B6%99%E6%B2%BB%E5%8B%B3",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "kobayashi-koichi",
+  "name_zh_tw": "小林光一",
+  "name_zh_cn": "小林光一",
+  "name_en": "Kobayashi Koichi",
+  "name_ja": "小林光一",
+  "name_ko": "고바야시 고이치",
+  "born": "1952-09-10",
+  "died": null,
+  "association": "日本棋院",
+  "region": "JP",
+  "gender": "M",
+  "era": "1980–1990 年代",
+  "world_titles": {
+   "count": 1,
+   "list": [
+    "1997 第10屆富士通杯"
+   ]
+  },
+  "major_titles": "日本頭銜總數 60 座（截至 2016 年資料）；名譽棋聖（8 連霸）、名譽名人（7 連霸）、名譽碁聖（9 期）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取「地鐵流／小林流」棋風文字出處）"
+  ],
+  "why": "木谷實門下七大弟子之一，創下棋聖 8 連霸與名人 7 連霸並手握 60 座頭銜，與趙治勳共同統治日本棋壇全盛期。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%85%89%E4%B8%80",
+   "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%85%89%E4%B8%80",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions",
+   "https://www.goratings.org/en/players/592.html"
+  ]
+ },
+ {
+  "slug": "cho-hunhyun",
+  "name_zh_tw": "曹薰鉉",
+  "name_zh_cn": "曹薰铉",
+  "name_en": "Cho Hunhyun",
+  "name_en_note": "英文維基世界冠軍表拼法為 Cho Hunhyun；GoRatings 專頁未直接檢索確認",
+  "name_ja": "曹薫鉉",
+  "name_ko": "조훈현",
+  "born": "1953-03-10",
+  "died": null,
+  "association": "韓國棋院",
+  "region": "KR",
+  "gender": "M",
+  "era": "1970–2000 年代",
+  "world_titles": {
+   "count": 9,
+   "list": [
+    "1989 第1屆應氏杯",
+    "1994 第5屆東洋證券杯",
+    "1994 第7屆富士通杯",
+    "1997 第8屆東洋證券杯",
+    "1999 第1屆春蘭杯",
+    "2000 第13屆富士通杯",
+    "2001 第14屆富士通杯",
+    "2001 第6屆三星火災杯",
+    "2003 第7屆三星火災杯"
+   ]
+  },
+  "major_titles": "9 歲入段，韓國現代圍棋第一代開創者，被尊為「圍棋皇帝」（韓國國內頭銜總數待考）",
+  "style_tags": [
+   "「柔風快槍」（來源：中文維基百科曹薰鉉條目）"
+  ],
+  "why": "1989 年勇奪首屆應氏杯點燃韓國圍棋熱潮，生涯 9 奪世界冠軍並一手栽培出李昌鎬，奠定韓國圍棋霸業。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E6%9B%B9%E8%96%B0%E9%93%89",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions",
+   "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%98%8C%E9%8E%AC"
+  ]
+ },
+ {
+  "slug": "nie-weiping",
+  "name_zh_tw": "聶衛平",
+  "name_zh_cn": "聂卫平",
+  "name_en": "Nie Weiping",
+  "name_ja": "聶衛平",
+  "name_ko": "녜웨이핑",
+  "born": "1952-08-17",
+  "died": "2026-01-14",
+  "association": "中國圍棋協會（名譽主席、前國家隊總教練）",
+  "region": "CN",
+  "gender": "M",
+  "era": "1970–1990 年代",
+  "world_titles": {
+   "count": 0,
+   "list": [],
+   "note": "曾進世界大賽決賽未奪冠（具體亞軍屆次待考）"
+  },
+  "major_titles": "三度率隊於中日圍棋擂台賽擊敗日本超一流棋手，獲授「棋聖」；1999 年創辦聶衛平圍棋道場（國內頭銜細目待考）",
+  "style_tags": [
+   "「聶旋風」（來源：香港01 報導；大局觀等詳細棋風文字出處待考）"
+  ],
+  "why": "在中日圍棋擂台賽掀起「聶旋風」並獲封「棋聖」，晚年辦學培育古力、柯潔等名將，是現代中國圍棋崛起的象徵人物。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E8%81%82%E5%8D%AB%E5%B9%B3",
+   "https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60312938/%E6%A3%8B%E5%9C%A3-%E8%81%82%E5%8D%AB%E5%B9%B3%E4%BA%8E%E5%8C%97%E4%BA%AC%E7%97%85%E9%80%9D-%E6%9B%BE%E5%B1%A1%E6%8C%AB%E6%97%A5%E6%9C%AC%E8%B6%85%E4%B8%80%E6%B5%81%E6%A3%8B%E6%89%8B%E5%88%9B%E9%80%A0%E8%BF%9E%E8%83%9C%E7%A5%9E%E8%AF%9D",
+   "https://www.storm.mg/article/11095650",
+   "https://www.goratings.org/en/players/30.html"
+  ]
+ },
+ {
+  "slug": "ma-xiaochun",
+  "name_zh_tw": "馬曉春",
+  "name_zh_cn": "马晓春",
+  "name_en": "Ma Xiaochun",
+  "name_ja": "馬暁春",
+  "name_ko": "마샤오춘",
+  "born": "1964-08-26",
+  "died": null,
+  "association": "中國圍棋協會（中國棋院）",
+  "region": "CN",
+  "gender": "M",
+  "era": "1980–2000 年代",
+  "world_titles": {
+   "count": 2,
+   "list": [
+    "1995 第6屆東洋證券杯",
+    "1995 第8屆富士通杯"
+   ]
+  },
+  "major_titles": "1983 年升為九段，中國首位圍棋世界冠軍（名人戰連霸等國內細目待考）",
+  "style_tags": [
+   "待考（通稱「妖刀」，本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "1995 年連奪東洋證券杯與富士通杯，成為中國圍棋歷史上第一位世界冠軍。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%99%93%E6%98%A5",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions",
+   "https://www.goratings.org/en/players/30.html"
+  ]
+ },
+ {
+  "slug": "lee-changho",
+  "name_zh_tw": "李昌鎬",
+  "name_zh_cn": "李昌镐",
+  "name_en": "Lee Changho",
+  "name_ja": "李昌鎬",
+  "name_ko": "이창호",
+  "born": "1975-07-29",
+  "died": null,
+  "association": "韓國棋院",
+  "region": "KR",
+  "gender": "M",
+  "era": "1990–2010 年代",
+  "world_titles": {
+   "count": 17,
+   "list": [
+    "1992 第3屆東洋證券杯",
+    "1993 第4屆東洋證券杯",
+    "1996 第7屆東洋證券杯",
+    "1996 第9屆富士通杯",
+    "1997 第1屆LG杯",
+    "1997 第2屆三星火災杯",
+    "1998 第9屆東洋證券杯",
+    "1998 第11屆富士通杯",
+    "1999 第3屆三星火災杯",
+    "1999 第3屆LG杯",
+    "1999 第4屆三星火災杯",
+    "2001 第4屆應氏杯",
+    "2001 第5屆LG杯",
+    "2003 第1屆世界王座戰（豐田杯）",
+    "2003 第4屆春蘭杯",
+    "2004 第8屆LG杯",
+    "2005 第5屆春蘭杯"
+   ]
+  },
+  "major_titles": "1986 年 11 歲入段，韓國圍棋第二代掌門人（國內頭銜總數待考）",
+  "style_tags": [
+   "待考（通稱「石佛」、擅長官子與厚實平衡，本次檢索未直接擷取棋風原文出處）"
+  ],
+  "why": "生涯 17 座世界個人冠軍高居人類圍棋史第一，統治世界棋壇十餘年，重新定義現代官子與平衡圍棋哲學。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%98%8C%E9%8E%AC",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "yoo-changhyuk",
+  "name_zh_tw": "劉昌赫",
+  "name_zh_cn": "刘昌赫",
+  "name_en": "Yoo Changhyuk",
+  "name_ja": "劉昌赫",
+  "name_ko": "유창혁",
+  "born": "1966-04-25",
+  "died": null,
+  "association": "韓國棋院",
+  "region": "KR",
+  "gender": "M",
+  "era": "1990–2000 年代",
+  "world_titles": {
+   "count": 6,
+   "list": [
+    "1993 第6屆富士通杯",
+    "1996 第3屆應氏杯",
+    "1999 第12屆富士通杯",
+    "2000 第5屆三星火災杯",
+    "2001 第3屆春蘭杯",
+    "2002 第6屆LG杯"
+   ]
+  },
+  "major_titles": "與曹薰鉉、李昌鎬、徐奉洙並稱「韓國四大天王」（國內頭銜細目待考）",
+  "style_tags": [
+   "棋風華麗、極具攻擊性，綽號「天下第一攻擊手」（來源：中文維基百科劉昌赫條目）"
+  ],
+  "why": "「韓國四大天王」核心成員，以華麗凌厲的攻擊棋風拿下 6 座世界冠軍，包攬富士通、應氏、三星、春蘭、LG 等大賽冠軍。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E5%88%98%E6%98%8C%E8%B5%AB",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions",
+   "https://www.goratings.org/en/players/30.html"
+  ]
+ },
+ {
+  "slug": "o-rissei",
+  "name_zh_tw": "王立誠",
+  "name_zh_cn": "王立诚",
+  "name_en": "O Rissei",
+  "name_en_note": "英文維基世界冠軍表拼法為 Ō Rissei；GoRatings 專頁未直接檢索確認",
+  "name_ja": "王立誠",
+  "name_ko": "왕리청",
+  "born": "1958-11-07",
+  "died": null,
+  "association": "日本棋院（台灣南投出身旅日棋士）",
+  "region": "JP",
+  "gender": "M",
+  "era": "1990–2000 年代",
+  "world_titles": {
+   "count": 2,
+   "list": [
+    "1998 第2屆LG杯",
+    "2000 第2屆春蘭杯"
+   ]
+  },
+  "major_titles": "曾奪日本棋聖、十段、王座等頭銜（具體期數待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "台灣南投出身的旅日強豪，連奪 LG 杯與春蘭杯兩座世界冠軍，是世紀之交日本與台灣圍棋的重要支柱。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%AB%8B%E8%AF%9A",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "chang-hao",
+  "name_zh_tw": "常昊",
+  "name_zh_cn": "常昊",
+  "name_en": "Chang Hao",
+  "name_en_note": "英文維基世界冠軍表拼法為 Chang Hao；GoRatings 專頁未直接檢索確認",
+  "name_ja": "常昊",
+  "name_ko": "창하오",
+  "born": "1976-11-07",
+  "died": null,
+  "association": "中國圍棋協會（現任主席）",
+  "region": "CN",
+  "gender": "M",
+  "era": "1990–2010 年代",
+  "world_titles": {
+   "count": 3,
+   "list": [
+    "2005 第5屆應氏杯",
+    "其餘 2 冠（三星杯、春蘭杯）具體屆次與年份待考"
+   ],
+   "note": "第5屆應氏杯已查證；總冠數 3 冠之其餘兩冠細目未於本回合片段完整抓出，標示待考"
+  },
+  "major_titles": "9 歲 9 個月入段創中國當時最年輕紀錄；現任中國圍棋協會主席（國內頭銜細目待考）",
+  "style_tags": [
+   "綽號「韌聖」（來源：中文維基百科常昊條目）"
+  ],
+  "why": "2005 年奪得第 5 屆應氏杯為中國打破應氏杯零冠魔咒，率「小龍輩」走出低谷，現出任中國圍棋協會主席。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E5%B8%B8%E6%98%8A",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions",
+   "https://zh.wikipedia.org/zh-tw/%E6%9D%A8%E9%BC%8E%E6%96%B0"
+  ]
+ },
+ {
+  "slug": "gu-li",
+  "name_zh_tw": "古力",
+  "name_zh_cn": "古力",
+  "name_en": "Gu Li",
+  "name_en_note": "英文維基世界冠軍表拼法為 Gu Li；GoRatings 專頁未直接檢索確認",
+  "name_ja": "古力",
+  "name_ko": "구리",
+  "born": "1983-02-03",
+  "died": null,
+  "association": "中國圍棋協會（現任副主席、重慶市圍棋協會會長）",
+  "region": "CN",
+  "gender": "M",
+  "era": "2000–2010 年代",
+  "world_titles": {
+   "count": 8,
+   "list": [
+    "2006 第10屆LG杯",
+    "其餘 7 冠逐屆明細待考"
+   ],
+   "note": "維基百科確認生涯 8 次世界冠軍，並列中國第一"
+  },
+  "major_titles": "師從聶衛平，與李世乭並稱「絕代雙驕」並進行 2014 年「李古十番棋」（國內頭銜細目待考）",
+  "style_tags": [
+   "綽號「大象／虎王」（來源：中文維基百科圍棋棋士列表；力戰棋風原文出處待考）"
+  ],
+  "why": "生涯 8 座世界冠軍並列中國紀錄，與李世乭並稱「絕代雙驕」並上演世紀十番棋，引領中國圍棋強勢反攻韓國。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E5%8F%A4%E5%8A%9B",
+   "https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E4%B8%96%E4%B9%AD",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "lee-sedol",
+  "name_zh_tw": "李世乭",
+  "name_zh_cn": "李世石",
+  "name_en": "Lee Sedol",
+  "name_en_note": "英文維基世界冠軍表拼法為 Lee Sedol；GoRatings 專頁未直接檢索確認",
+  "name_ja": "李世乭",
+  "name_ko": "이세돌",
+  "born": "1983-03-02",
+  "died": null,
+  "association": "韓國棋院（已退役，退役日期待考）",
+  "region": "KR",
+  "gender": "M",
+  "era": "2000–2010 年代",
+  "world_titles": {
+   "count": 14,
+   "list": [
+    "2002 第15屆富士通杯",
+    "2003 第7屆LG杯",
+    "2003 第16屆富士通杯",
+    "2004 第9屆三星火災杯",
+    "2005 第2屆世界王座戰（豐田杯）",
+    "2005 第18屆富士通杯",
+    "2011 BC卡杯",
+    "2011 春蘭杯",
+    "2012 三星杯",
+    "其餘 5 冠逐屆明細待考"
+   ],
+   "note": "維基百科確認生涯 14 次世界大賽冠軍（高居史上第二）"
+  },
+  "major_titles": "韓國圍棋第三代掌門人；2014 年李古十番棋 6-2 勝古力；2016 年 AlphaGo 人機大戰 1-4，為唯一在正式對局擊敗 AlphaGo 的人類棋士",
+  "style_tags": [
+   "綽號「飛禽島少年」「不敗少年」「殭屍流」（來源：中文維基百科李世乭條目）"
+  ],
+  "why": "以 14 座世界冠軍名列歷史第二，並於 2016 年人機大戰第四局擊敗 AlphaGo，成為人類圍棋面對 AI 時代的永恆座標。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E4%B8%96%E4%B9%AD",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "park-junghwan",
+  "name_zh_tw": "朴廷桓",
+  "name_zh_cn": "朴廷桓",
+  "name_en": "Park Junghwan",
+  "name_ja": "朴廷桓",
+  "name_ko": "박정환",
+  "born": "1993-01-11",
+  "died": null,
+  "association": "韓國棋院",
+  "region": "KR",
+  "gender": "M",
+  "era": "2010–2020 年代",
+  "world_titles": {
+   "count": 6,
+   "list": [
+    "2021 第26屆三星杯（屆次查證；年份細目待補核）",
+    "2026 第1屆新韓銀行世界棋仙戰（2026-02-27，2:1 勝王星昊）",
+    "其餘 4 冠（含 2011 首冠等）逐屆明細待考"
+   ],
+   "note": "維基百科與野狐圍棋確認為六冠王，首冠至末冠橫跨 15 年"
+  },
+  "major_titles": "接班李世乭的韓國圍棋第四代掌門人，世界大賽首冠至末冠跨度長達 15 年（國內頭銜細目待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "韓國圍棋第四代掌門人，走過多次決賽失利後於 2026 年以 33 歲高齡再奪新韓銀行世界棋仙戰成就六冠，寫下橫跨 15 年的常青傳奇。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E6%9C%B4%E5%BB%B7%E6%A1%93",
+   "https://www.foxwq.com/news/16614.html?lang=tw",
+   "https://zh.wikipedia.org/wiki/%E6%96%B0%E9%9F%A9%E9%93%B6%E8%A1%8C%E4%B8%96%E7%95%8C%E6%A3%8B%E4%BB%99%E6%88%98",
+   "https://www.goratings.org/en/history/"
+  ]
+ },
+ {
+  "slug": "iyama-yuta",
+  "name_zh_tw": "井山裕太",
+  "name_zh_cn": "井山裕太",
+  "name_en": "Iyama Yuta",
+  "name_ja": "井山裕太",
+  "name_ko": "이야마 유타",
+  "born": "1989-05-24",
+  "died": null,
+  "association": "日本棋院（關西總本部）",
+  "region": "JP",
+  "gender": "M",
+  "era": "2010–2020 年代",
+  "world_titles": {
+   "count": 0,
+   "list": []
+  },
+  "major_titles": "截至 2025 年累計 78 座日本國內頭銜（日本歷史第一）；日本史上首位同時包攬七大頭銜（「七冠」）；本因坊 11 連霸（2023 年遭一力遼終結）；2025 年僅餘碁聖一冠",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "日本史上首位同時統治七大頭銜並以 78 座國內頭銜高居日本圍棋史第一的現代霸主。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-hans/%E4%BA%95%E5%B1%B1%E8%A3%95%E5%A4%AA",
+   "https://sports.sina.cn/2026-07-04/detail-inifrxry9273654.d.html?vt=4",
+   "https://www.goratings.org/en/players/601.html"
+  ]
+ },
+ {
+  "slug": "ke-jie",
+  "name_zh_tw": "柯潔",
+  "name_zh_cn": "柯洁",
+  "name_en": "Ke Jie",
+  "name_ja": "柯潔",
+  "name_ko": "커제",
+  "born": "1997-08-02",
+  "died": null,
+  "association": "中國圍棋協會（中國棋院）",
+  "region": "CN",
+  "gender": "M",
+  "era": "2010–2020 年代",
+  "world_titles": {
+   "count": 8,
+   "list": [
+    "2015 第2屆百靈杯",
+    "2015 第20屆三星杯",
+    "2016 第2屆夢百合杯",
+    "2016 第21屆三星杯",
+    "2017 第1屆新奧杯",
+    "2018 第23屆三星杯",
+    "2019 第4屆百靈杯",
+    "2020 第25屆三星杯"
+   ],
+   "note": "野狐圍棋確認八冠年份與賽事名稱，個別屆數已對照維基；2025 年 1 月第 29 屆 LG 杯決賽爭議屈居亞軍"
+  },
+  "major_titles": "23 歲成史上最年輕八冠王、並列中國紀錄；兩次農心杯終結者；人類首位野狐 10 段",
+  "style_tags": [
+   "棋風好戰、善尋變化（來源：中文維基百科柯潔條目）"
+  ],
+  "why": "以 23 歲成為史上最年輕八冠王並並列中國紀錄，在 2017 年烏鎮人機大戰與 2025 年 LG 杯規則風波中皆居棋壇焦點。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E6%9F%AF%E6%B4%81",
+   "https://www.foxwq.com/news/listid/id/11469.html?lang=zh",
+   "https://zh.wikipedia.org/zh-tw/%E5%8D%9E%E7%9B%B8%E5%A3%B9",
+   "https://www.goratings.org/en/history/"
+  ]
+ },
+ {
+  "slug": "shin-jinseo",
+  "name_zh_tw": "申真諝",
+  "name_zh_cn": "申真谞",
+  "name_en": "Shin Jinseo",
+  "name_ja": "申眞諝",
+  "name_ko": "신진서",
+  "born": "2000-03-17",
+  "died": null,
+  "association": "韓國棋院",
+  "region": "KR",
+  "gender": "M",
+  "era": "2020 年代",
+  "world_titles": {
+   "count": 9,
+   "list": [
+    "2021 第13屆春蘭杯（年份查證，屆次待補核）",
+    "2025 第1屆南洋杯（2:0 勝王星昊）",
+    "2026 第4屆衢州爛柯杯",
+    "其餘 6 冠（2020–2024 間 LG、三星、應氏、第2屆爛柯等）逐屆明細待考"
+   ],
+   "note": "截至 2026-12-14 中方與維基公認九冠（追平曹薰鉉，2020 起年年奪冠；韓媒因計算口徑另稱十冠），且已打入 2026 年底春蘭杯決賽"
+  },
+  "major_titles": "韓國圍棋第五代掌門人、首位 00 後世界冠軍；GoRatings 自 2019 年末長居世界第一並成唯一突破 3800 分棋手；杭州亞運男團金牌",
+  "style_tags": [
+   "全面、下棋很有氣勢（來源：中文維基百科許皓鋐條目轉引賴均輔評語；「申工智能」等通稱文字出處待考）"
+  ],
+  "why": "首位 00 後世界冠軍與韓國第五代掌門人，自 2020 年起連續六年奪得世界冠軍累積 9 冠，以 GoRatings 突破 3800 分樹立 AI 時代人類實力標竿。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E7%94%B3%E7%9C%9F%E8%B0%9E",
+   "https://www.foxwq.com/news/16944.html?lang=tw",
+   "https://www.foxwq.com/news/16948.html?lang=tw",
+   "https://www.foxwq.com/news/listid/id/17029.html?lang=zh",
+   "https://www.goratings.org/en/history/"
+  ]
+ },
+ {
+  "slug": "cho-u",
+  "name_zh_tw": "張栩",
+  "name_zh_cn": "张栩",
+  "name_en": "Cho U",
+  "name_en_note": "英文維基世界冠軍表拼法為 Cho U；GoRatings 專頁未直接檢索確認",
+  "name_ja": "張栩",
+  "name_ko": "장쉬",
+  "born": "1980-01-20",
+  "died": null,
+  "association": "日本棋院（台灣台北市出身旅日棋士）",
+  "region": "JP",
+  "gender": "M",
+  "era": "2000–2010 年代",
+  "world_titles": {
+   "count": 1,
+   "list": [
+    "2005 第9屆LG杯"
+   ]
+  },
+  "major_titles": "日本「平成四天王」之一，曾獲亞洲電視快棋賽、NHK 杯、NEC 杯及日本七大頭銜大滿貫（五冠同時在位等具體期數待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "台北出身的旅日名將，2005 年摘下第 9 屆 LG 杯為日本守住世界大賽尊嚴，並為「平成四天王」領袖人物。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E6%A0%A9",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "xie-yimin",
+  "name_zh_tw": "謝依旻",
+  "name_zh_cn": "谢依旻",
+  "name_en": "Xie Yimin",
+  "name_en_note": "GoRatings 專頁拼法未查證，此為國際通用拼法",
+  "name_ja": "謝依旻",
+  "name_ko": "셰이민",
+  "born": "1989-11-16",
+  "died": null,
+  "association": "日本棋院（台灣苗栗縣出身旅日棋士）",
+  "region": "JP",
+  "gender": "F",
+  "era": "2000–2020 年代",
+  "world_titles": {
+   "count": 0,
+   "list": [],
+   "note": "女子世界賽最佳名次待考"
+  },
+  "major_titles": "日本棋院七段，職業生涯累計獲得 27 次女流頭銜（各頭銜細目及最新紀錄比較待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "台灣苗栗出身的旅日女棋士，以累計 27 座女流頭銜開創日本女子圍棋傳奇王朝。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E8%AC%9D%E4%BE%9D%E6%97%BB"
+  ]
+ },
+ {
+  "slug": "rui-naiwei",
+  "name_zh_tw": "芮迺偉",
+  "name_zh_cn": "芮乃伟",
+  "name_en": "Rui Naiwei",
+  "name_ja": "芮廼偉",
+  "name_ko": "루이나이웨이",
+  "born": "1963-12-28",
+  "died": null,
+  "association": "中國圍棋協會（曾任韓國棋院客座棋士）",
+  "region": "CN",
+  "gender": "F",
+  "era": "1980–2020 年代",
+  "world_titles": {
+   "count": "待考（公開世界個人賽 0 冠；女子世界個人賽多冠，具體屆數與列表待考）",
+   "list": []
+  },
+  "major_titles": "吳清源弟子；曾獲女子圍棋金牌及多座女子世界與國內外頭銜（含韓國國手戰等細目待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "吳清源關門弟子、世界圍棋史最具代表性的女性九段強豪，以正面抗衡頂尖男棋手的戰績大幅拉升女子圍棋高度。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E8%8A%AE%E8%BF%BA%E4%BC%9F",
+   "https://zh.wikipedia.org/zh-tw/%E5%90%B3%E6%B8%85%E6%BA%90",
+   "https://www.goratings.org/en/ladies/"
+  ]
+ },
+ {
+  "slug": "choi-jeong",
+  "name_zh_tw": "崔精",
+  "name_zh_cn": "崔精",
+  "name_en": "Choi Jeong",
+  "name_ja": "崔精",
+  "name_ko": "최정",
+  "born": "1996-10-07",
+  "died": null,
+  "association": "韓國棋院",
+  "region": "KR",
+  "gender": "F",
+  "era": "2010–2020 年代",
+  "world_titles": {
+   "count": 9,
+   "list": [
+    "穹窿山兵聖杯 4 座（年份屆次待考）",
+    "吳清源杯 3 座（年份屆次待考）",
+    "扇興杯 2 座（年份屆次待考）"
+   ],
+   "note": "以上為女子世界個人賽 9 冠（另 5 亞）；公開世界賽 0 冠（三星杯亞軍等細目待補檢索確認）"
+  },
+  "major_titles": "韓國棋院九段，長期穩居女子世界頂尖（韓國國內女子頭銜細目待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "豪取 9 座女子世界大賽冠軍的當代韓國女子圍棋女王，徹底確立女子棋手在世界棋壇的頂尖競爭力。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E5%B4%94%E7%B2%BE",
+   "https://zh.wikipedia.org/wiki/%E5%9C%8D%E6%A3%8B%E6%A3%8B%E5%A3%AB%E5%88%97%E8%A1%A8",
+   "https://www.goratings.org/en/ladies/"
+  ]
+ },
+ {
+  "slug": "yu-zhiying",
+  "name_zh_tw": "於之瑩",
+  "name_zh_cn": "於之莹",
+  "name_en": "Yu Zhiying",
+  "name_ja": "於之瑩",
+  "name_ko": "위즈잉",
+  "born": "1997-11-23",
+  "died": null,
+  "association": "中國圍棋協會（中國棋院）",
+  "region": "CN",
+  "gender": "F",
+  "era": "2010–2020 年代",
+  "world_titles": {
+   "count": "待考（公開世界個人賽 0 冠；女子世界冠軍如兵聖杯、扇興杯等具體座數與年份待考）",
+   "list": []
+  },
+  "major_titles": "2010 年入段、2023 年 11 月升為八段；2013–2014 年曾居 GoRatings 女子第一（國內頭銜細目待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "2010 年代中國女子圍棋核心領袖，長期與崔精分庭抗禮，引領中國女子圍棋征戰國際大賽。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E6%96%BC%E4%B9%8B%E8%8E%B9",
+   "https://www.goratings.org/en/ladies/",
+   "https://www.goratings.org/en/players/1143.html"
+  ]
+ },
+ {
+  "slug": "xu-haohong",
+  "name_zh_tw": "許皓鋐",
+  "name_zh_cn": "许皓鋐",
+  "name_en": "Xu Haohong",
+  "name_ja": "許皓鋐",
+  "name_ko": "쉬하오훙",
+  "born": "2001-04-30",
+  "died": null,
+  "association": "海峰棋院（台灣職業九段）",
+  "region": "TW",
+  "gender": "M",
+  "era": "2020 年代",
+  "world_titles": {
+   "count": 0,
+   "list": [],
+   "note": "2025 年 LG 盃四強；杭州亞運男子個人金牌細目待二次檢索補引正式連結"
+  },
+  "major_titles": "2013 年 11 歲 8 個月入段；2019 年起執台灣棋界牛耳；2022 年台灣九大冠奪六冠創紀錄；2025 年包辦棋王、天元、十段、國手四冠並居獎金榜首（新台幣 494.3 萬元）",
+  "style_tags": [
+   "棋風全面、能依對手與局勢靈活調整（來源：中文維基百科許皓鋐條目引周俊勳評語）",
+   "穩重、序盤落子速度快、計算精準、特別擅長官子（來源：中文維基百科許皓鋐條目引張栩評語）",
+   "棋風全面、類似申真諝、下棋很有氣勢（來源：中文維基百科許皓鋐條目引賴均輔評語）"
+  ],
+  "why": "當代台灣圍棋第一人，不僅統治台灣國內頭銜並創單年六冠紀錄，更於國際大賽挺進四強，代表台灣棋手抗衡中韓頂尖強豪。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E8%A8%B1%E7%9A%93%E9%8B%90",
+   "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%A9%A9%E6%B7%B5",
+   "https://www.goratings.org/en/players/1692.html"
+  ]
+ },
+ {
+  "slug": "ichiriki-ryo",
+  "name_zh_tw": "一力遼",
+  "name_zh_cn": "一力辽",
+  "name_en": "Ichiriki Ryo",
+  "name_ja": "一力遼",
+  "name_ko": "이치리키 료",
+  "born": "1997-06-10",
+  "died": null,
+  "association": "日本棋院（東京本院）",
+  "region": "JP",
+  "gender": "M",
+  "era": "2020 年代",
+  "world_titles": {
+   "count": 1,
+   "list": [
+    "2024 第10屆應氏杯"
+   ]
+  },
+  "major_titles": "2022 年首奪棋聖、2023 年終結井山裕太本因坊 11 連霸；截至 2026 年 12 月同時持有棋聖、名人、本因坊三大頭銜，為現任日本第一人",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "接棒井山裕太成為日本第一人，並於 2024 年勇奪第 10 屆應氏杯，終結日本近二十年主要世界個人大賽冠軍荒。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E4%B8%80%E5%8A%9B%E8%BE%BD",
+   "https://www.playgo.gg/zh-TW/pro-games/ichiriki-ryo",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions",
+   "https://www.goratings.org/en/players/601.html"
+  ]
+ },
+ {
+  "slug": "gu-zihao",
+  "name_zh_tw": "辜梓豪",
+  "name_zh_cn": "辜梓豪",
+  "name_en": "Gu Zihao",
+  "name_ja": "辜梓豪",
+  "name_ko": "구쯔하오",
+  "born": "1998-03-13",
+  "died": null,
+  "association": "中國圍棋協會（中國棋院）",
+  "region": "CN",
+  "gender": "M",
+  "era": "2010–2020 年代",
+  "world_titles": {
+   "count": 2,
+   "list": [
+    "2017 第22屆三星杯（2:1 勝唐韋星）",
+    "2023 第1屆衢州爛柯杯（2:1 逆轉申真諝）"
+   ]
+  },
+  "major_titles": "2021 年中國天元戰冠軍（2:1 勝楊鼎新）、2026 年晉城公開賽亞軍（其餘國內頭銜待考）",
+  "style_tags": [
+   "綽號「惡霸」、野狐網名「印城之霸」（來源：中文維基百科辜梓豪條目；詳細力戰棋風文字出處待考）"
+  ],
+  "why": "中國「98 後」代表性世界雙冠王，2023 年首屆爛柯杯決賽逆轉申真諝成為中韓抗衡經典名局。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E8%BE%9C%E6%A2%93%E8%B1%AA",
+   "https://zh.wikipedia.org/wiki/%E7%94%B3%E7%9C%9F%E8%B0%9E",
+   "https://zh.wikipedia.org/zh-tw/%E6%9D%A8%E9%BC%8E%E6%96%B0",
+   "https://www.goratings.org/en/players/601.html"
+  ]
+ },
+ {
+  "slug": "yang-dingxin",
+  "name_zh_tw": "楊鼎新",
+  "name_zh_cn": "杨鼎新",
+  "name_en": "Yang Dingxin",
+  "name_ja": "楊鼎新",
+  "name_ko": "양딩신",
+  "born": "1998-10-19",
+  "died": null,
+  "association": "中國圍棋協會（中國棋院）",
+  "region": "CN",
+  "gender": "M",
+  "era": "2010–2020 年代",
+  "world_titles": {
+   "count": 1,
+   "list": [
+    "2019 第23屆LG杯（2:1 逆轉時越）"
+   ]
+  },
+  "major_titles": "9 歲 9 個月入段追平中國最年輕紀錄；2012 理光杯創中國國內最年輕冠軍紀錄；2014 倡棋杯、2020 天元、西南棋王賽三冠；2019 第 21 屆農心杯七連勝",
+  "style_tags": [
+   "綽號「鼎爺」，曾以「先撈後洗」奪西南王（來源：中文維基百科楊鼎新條目及所引報導）"
+  ],
+  "why": "少年天才出身的中國「98 後」核心棋手，手握 LG 杯世界冠軍與農心杯七連勝等重要戰功。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E6%9D%A8%E9%BC%8E%E6%96%B0",
+   "https://www.goratings.org/en/history/"
+  ]
+ },
+ {
+  "slug": "byun-sangil",
+  "name_zh_tw": "卞相壹",
+  "name_zh_cn": "卞相壹",
+  "name_en": "Byun Sangil",
+  "name_ja": "卞相壹",
+  "name_ko": "변상일",
+  "born": "1997-01-14",
+  "died": null,
+  "association": "韓國棋院",
+  "region": "KR",
+  "gender": "M",
+  "era": "2020 年代",
+  "world_titles": {
+   "count": 3,
+   "list": [
+    "2023 第14屆春蘭杯（2:0 勝李軒豪）",
+    "2025 第29屆LG杯（決賽規則爭議勝柯潔）",
+    "2026 第31屆三星杯（2026-11-20，2:1 逆轉李欽誠）"
+   ]
+  },
+  "major_titles": "2013、2014 年韓國新人王戰冠軍；2022 杭州亞運男團金牌；2026 年連入爛柯杯與三星杯決賽（1 冠 1 亞）",
+  "style_tags": [
+   "善戰、逆境韌性強、擅長在劣勢中攪局製造複雜劫爭（來源：野狐圍棋 2026 三星杯決賽戰報）"
+  ],
+  "why": "韓國中堅三冠王，從春蘭杯登頂、2025 LG 杯規則風波，到 2026 三星杯逆轉封王，為 2020 年代最具話題性與韌性的韓國名將之一。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E5%8D%9E%E7%9B%B8%E5%A3%B9",
+   "https://www.foxwq.com/news/listid?id=16998&uid={uidkey}",
+   "https://kuku.baidu.com/landing/tscp_doc/6bfee302f6f437a7fc7b62f110ab3b35",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "ding-hao",
+  "name_zh_tw": "丁浩",
+  "name_zh_cn": "丁浩",
+  "name_en": "Ding Hao",
+  "name_ja": "丁浩",
+  "name_ko": "딩하오",
+  "born": "2000-06-13",
+  "died": null,
+  "association": "中國圍棋協會（中國棋院）",
+  "region": "CN",
+  "gender": "M",
+  "era": "2020 年代",
+  "world_titles": {
+   "count": 3,
+   "list": [
+    "2023 第27屆LG杯（2:0 勝楊鼎新）",
+    "2023 第28屆三星杯（2:1 勝謝爾豪）",
+    "2024 第29屆三星杯（2:1 勝黨毅飛）"
+   ]
+  },
+  "major_titles": "中國首位 00 後世界冠軍、現役中國「三冠王」；2019 CCTV 快棋賽、2021 倡棋杯、2026 衛冕晉城公開賽，等級分多次居中國第一",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "中國第一位 00 後世界冠軍並締造三星杯二連霸成就三冠王，率領中國新生代抗衡申真諝時代。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E4%B8%81%E6%B5%A9_(%E5%9B%B4%E6%A3%8B%E6%A3%8B%E6%89%8B)",
+   "https://www.womenofchina.com/KIYStstsobaoLVdWQ.html",
+   "https://www.goratings.org/en/history/"
+  ]
+ },
+ {
+  "slug": "wang-xinghao",
+  "name_zh_tw": "王星昊",
+  "name_zh_cn": "王星昊",
+  "name_en": "Wang Xinghao",
+  "name_ja": "王星昊",
+  "name_ko": "왕싱하오",
+  "born": "2004-02-02",
+  "died": null,
+  "association": "中國圍棋協會（中國棋院）",
+  "region": "CN",
+  "gender": "M",
+  "era": "2020 年代",
+  "world_titles": {
+   "count": 2,
+   "list": [
+    "2025 第1屆北海新繹杯（2025-04-18，2:0 勝李欽誠）",
+    "2026 第31屆LG杯（2026-06-16，2:1 逆轉申旻埈）"
+   ]
+  },
+  "major_titles": "2025 首奪中國天元戰冠軍並於 2026 年成功衛冕；2023 中國新秀爭霸賽全勝奪冠；另獲 2025 南洋杯亞軍、2026 新韓銀行世界棋仙戰亞軍",
+  "style_tags": [
+   "死活功底扎實、官子細膩、心理素質冷靜強大（來源：澎湃新聞 2026 LG 杯奪冠報導引胡煜清評語與賽局評述）"
+  ],
+  "why": "2004 年出生的中國新領軍人物，2025–2026 年連奪北海新繹杯與 LG 杯成就世界雙冠並蟬聯天元，已站上世界最頂尖行列。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%98%9F%E6%98%8A",
+   "https://www.thepaper.cn/newsDetail_forward_33391657",
+   "https://www.foxwq.com/news/listid/id/17029.html?lang=zh",
+   "https://en.wikipedia.org/wiki/List_of_world_Go_champions"
+  ]
+ },
+ {
+  "slug": "joanne-missingham",
+  "name_zh_tw": "黑嘉嘉",
+  "name_zh_cn": "黑嘉嘉",
+  "name_en": "Joanne Missingham",
+  "name_ja": "黒嘉嘉",
+  "name_ko": "헤이자자",
+  "born": "1994-05-26",
+  "died": null,
+  "association": "台灣棋院（職業棋士，最新段位與現役狀態待考）",
+  "region": "TW",
+  "gender": "F",
+  "era": "2010–2020 年代",
+  "world_titles": {
+   "count": 0,
+   "list": [],
+   "note": "女子世界賽亞軍等佳績細目待二次檢索確認"
+  },
+  "major_titles": "台灣女子圍棋最強戰多次冠軍等（具體期數與年份待考）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "台灣最具國際能見度的女子職業棋士，兼具女子世界亞軍級實力與強大大眾推廣影響力。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E9%BB%91%E5%98%89%E5%98%89",
+   "https://www.goratings.org/en/players/1143.html"
+  ]
+ },
+ {
+  "slug": "zhou-junxun",
+  "name_zh_tw": "周俊勳",
+  "name_zh_cn": "周俊勋",
+  "name_en": "Zhou Junxun",
+  "name_ja": "周俊勲",
+  "name_ko": "저우쥔쉰",
+  "born": "1980-02-23",
+  "died": null,
+  "association": "台灣棋院／中國圍棋會一品（兼中國圍棋協會九段）",
+  "region": "TW",
+  "gender": "M",
+  "era": "1990–2010 年代",
+  "world_titles": {
+   "count": 1,
+   "list": [
+    "第11屆LG杯（2007 年；本次搜尋未直接抓到第 11 屆決賽原文片段，屆次年份待二次檢索確認）"
+   ]
+  },
+  "major_titles": "台灣 1979 年實施職業圍棋制度以來首位職業九段；曾締造台灣番棋 20 連勝紀錄（後為陳詩淵中止）",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "台灣職業圍棋首位九段與首位代表台灣奪得世界個人冠軍（LG 杯）的「紅面棋王」，並長期深耕台灣棋手培育。",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/%E5%91%A8%E4%BF%8A%E5%8B%B3",
+   "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%A9%A9%E6%B7%B5",
+   "https://www.goratings.org/en/players/1143.html"
+  ]
+ },
+ {
+  "slug": "chen-shiyuan",
+  "name_zh_tw": "陳詩淵",
+  "name_zh_cn": "陳詩淵",
+  "name_en": "Chen Shiyuan",
+  "name_ja": "陳詩淵",
+  "name_ko": "천스위안",
+  "born": "1985-10-28",
+  "died": null,
+  "association": "台灣棋院／海峰棋院（權甲龍圍棋道場出身）",
+  "region": "TW",
+  "gender": "M",
+  "era": "2000–2010 年代",
+  "world_titles": {
+   "count": 0,
+   "list": [],
+   "note": "曾獲中日精英職業圍棋賽冠軍（屬邀請賽性質）"
+  },
+  "major_titles": "台灣棋院王座五連霸獲「名譽王座」（第 4–8 期）；國手通算 10 期；2012 年同時囊括棋王、天元、海峰盃、國手、王座五大頭銜創當時紀錄",
+  "style_tags": [
+   "待考（本次檢索未直接擷取棋風文字出處）"
+  ],
+  "why": "留韓權甲龍道場返台後開創台灣棋壇統治期，締造名譽王座與單年五大冠紀錄，並以獎金回饋推動台灣棋界盃賽。",
+  "sources": [
+   "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%A9%A9%E6%B7%B5",
+   "https://www.goratings.org/en/players/1143.html"
+  ]
+ },
+ {
+  "slug": "tang-tianyuan",
+  "name_zh_tw": "唐天源",
+  "name_en": "Tang Tianyuan",
+  "region": "CN",
+  "gender": "M",
+  "association": "中國圍棋協會",
+  "era": "2020 年代",
+  "why": "職業棋手兼 B 站圍棋 UP 主「棋手唐天源」，以職業視角做大賽解說、復盤與定式課程，約 3 萬粉絲。",
+  "sources": [
+   "https://space.bilibili.com/271617622"
+  ],
+  "kind": "personality"
+ },
+ {
+  "slug": "cho-yeonwoo",
+  "name_zh_tw": "趙涓祐",
+  "name_en": "Cho Yeonwoo",
+  "region": "KR",
+  "gender": "F",
+  "association": "韓國棋院",
+  "era": "2020 年代",
+  "why": "韓國女子職業棋手，經營韓國訂閱數名列前茅的圍棋 YouTube 頻道（約 20 萬訂閱），以輕鬆有趣的實戰解說與教學聞名。",
+  "sources": [],
+  "kind": "personality"
+ },
+ {
+  "slug": "park-jieun",
+  "name_zh_tw": "朴志恩",
+  "name_en": "Park Jieun",
+  "region": "KR",
+  "gender": "F",
+  "association": "韓國棋院",
+  "era": "2000–2010 年代",
+  "why": "韓國女子九段，五度奪得女子世界賽冠軍，2000 年代韓國女子圍棋的代表人物。",
+  "sources": [],
+  "kind": "personality"
+ }
+]

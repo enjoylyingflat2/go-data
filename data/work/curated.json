@@ -1,0 +1,1501 @@
+[
+{
+"id": "1313",
+"slug": "shin-jinseo",
+"zh": "申真諝",
+"en": "Shin Jinseo",
+"region": "KR",
+"rank": 1,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1399",
+"slug": "xu-jiayang",
+"zh": "許嘉陽",
+"en": "Xu Jiayang",
+"region": "CN",
+"rank": 2,
+"why": [
+"top60"
+]
+},
+{
+"id": "1290",
+"slug": "byun-sangil",
+"zh": "卞相壹",
+"en": "Byun Sangil",
+"region": "KR",
+"rank": 3,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1746",
+"slug": "wang-xinghao",
+"zh": "王星昊",
+"en": "Wang Xinghao",
+"region": "CN",
+"rank": 4,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1511",
+"slug": "ding-hao",
+"zh": "丁浩",
+"en": "Ding Hao",
+"region": "CN",
+"rank": 5,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1540",
+"slug": "shibano-toramaru",
+"zh": "芝野虎丸",
+"en": "Shibano Toramaru",
+"region": "JP",
+"rank": 6,
+"why": [
+"top60"
+]
+},
+{
+"id": "1090",
+"slug": "park-junghwan",
+"zh": "朴廷桓",
+"en": "Park Junghwan",
+"region": "KR",
+"rank": 7,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1253",
+"slug": "gu-zihao",
+"zh": "辜梓豪",
+"en": "Gu Zihao",
+"region": "CN",
+"rank": 8,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1314",
+"slug": "shin-minjun",
+"zh": "申旻埈",
+"en": "Shin Minjun",
+"region": "KR",
+"rank": 9,
+"why": [
+"top60"
+]
+},
+{
+"id": "1135",
+"slug": "dang-yifei",
+"zh": "黨毅飛",
+"en": "Dang Yifei",
+"region": "CN",
+"rank": 10,
+"why": [
+"top60"
+]
+},
+{
+"id": "1195",
+"slug": "ke-jie",
+"zh": "柯潔",
+"en": "Ke Jie",
+"region": "CN",
+"rank": 11,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1363",
+"slug": "zhao-chenyu",
+"zh": "趙晨宇",
+"en": "Zhao Chenyu",
+"region": "CN",
+"rank": 12,
+"why": [
+"top60"
+]
+},
+{
+"id": "1423",
+"slug": "li-weiqing",
+"zh": "李維清",
+"en": "Li Weiqing",
+"region": "CN",
+"rank": 13,
+"why": [
+"top60"
+]
+},
+{
+"id": "1193",
+"slug": "yang-dingxin",
+"zh": "楊鼎新",
+"en": "Yang Dingxin",
+"region": "CN",
+"rank": 14,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1283",
+"slug": "yang-kaiwen",
+"zh": "楊楷文",
+"en": "Yang Kaiwen",
+"region": "CN",
+"rank": 15,
+"why": [
+"top60"
+]
+},
+{
+"id": "1282",
+"slug": "li-qincheng",
+"zh": "李欽誠",
+"en": "Li Qincheng",
+"region": "CN",
+"rank": 16,
+"why": [
+"top60"
+]
+},
+{
+"id": "1275",
+"slug": "fan-yin",
+"zh": "范胤",
+"en": "Fan Yin",
+"region": "CN",
+"rank": 17,
+"why": [
+"top60"
+]
+},
+{
+"id": "1082",
+"slug": "lian-xiao",
+"zh": "連笑",
+"en": "Lian Xiao",
+"region": "CN",
+"rank": 18,
+"why": [
+"top60"
+]
+},
+{
+"id": "601",
+"slug": "iyama-yuta",
+"zh": "井山裕太",
+"en": "Iyama Yuta",
+"region": "JP",
+"rank": 19,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "2204",
+"slug": "fukuoka-kotaro",
+"zh": "福岡航太朗",
+"en": "Fukuoka Kotaro",
+"region": "JP",
+"rank": 20,
+"why": [
+"top60"
+]
+},
+{
+"id": "1231",
+"slug": "ichiriki-ryo",
+"zh": "一力遼",
+"en": "Ichiriki Ryo",
+"region": "JP",
+"rank": 21,
+"why": [
+"top60",
+"featured"
+]
+},
+{
+"id": "1779",
+"slug": "tu-xiaoyu",
+"zh": "屠曉宇",
+"en": "Tu Xiaoyu",
+"region": "CN",
+"rank": 22,
+"why": [
+"top60"
+]
+},
+{
+"id": "964",
+"slug": "jiang-weijie",
+"zh": "江維傑",
+"en": "Jiang Weijie",
+"region": "CN",
+"rank": 23,
+"why": [
+"top60"
+]
+},
+{
+"id": "1232",
+"slug": "huang-yunsong",
+"zh": "黃雲嵩",
+"en": "Huang Yunsong",
+"region": "CN",
+"rank": 24,
+"why": [
+"top60"
+]
+},
+{
+"id": "1507",
+"slug": "xie-ke",
+"zh": "謝科",
+"en": "Xie Ke",
+"region": "CN",
+"rank": 25,
+"why": [
+"top60"
+]
+},
+{
+"id": "1451",
+"slug": "hsu-chia-yuan",
+"zh": "許家元",
+"en": "Hsu Chia Yuan",
+"region": "JP",
+"rank": 26,
+"why": [
+"top60"
+]
+},
+{
+"id": "433",
+"slug": "tuo-jiaxi",
+"zh": "柁嘉熹",
+"en": "Tuo Jiaxi",
+"region": "CN",
+"rank": 27,
+"why": [
+"top60"
+]
+},
+{
+"id": "449",
+"slug": "shi-yue",
+"zh": "時越",
+"en": "Shi Yue",
+"region": "CN",
+"rank": 28,
+"why": [
+"top60"
+]
+},
+{
+"id": "1194",
+"slug": "fan-tingyu",
+"zh": "范廷鈺",
+"en": "Fan Tingyu",
+"region": "CN",
+"rank": 29,
+"why": [
+"top60"
+]
+},
+{
+"id": "1114",
+"slug": "yu-chengchi",
+"zh": "余正麒",
+"en": "Yu Chengchi",
+"region": "JP",
+"rank": 30,
+"why": [
+"top60"
+]
+},
+{
+"id": "1132",
+"slug": "kang-yootaek",
+"zh": "姜儒澤",
+"en": "Kang Yootaek",
+"region": "KR",
+"rank": 31,
+"why": [
+"top60"
+]
+},
+{
+"id": "1582",
+"slug": "liu-yuhang",
+"zh": "劉宇航",
+"en": "Liu Yuhang",
+"region": "CN",
+"rank": 32,
+"why": [
+"top60"
+]
+},
+{
+"id": "1494",
+"slug": "yi-lingtao",
+"zh": "伊凌濤",
+"en": "Yi Lingtao",
+"region": "CN",
+"rank": 33,
+"why": [
+"top60"
+]
+},
+{
+"id": "1276",
+"slug": "xie-erhao",
+"zh": "謝爾豪",
+"en": "Xie Erhao",
+"region": "CN",
+"rank": 34,
+"why": [
+"top60"
+]
+},
+{
+"id": "2032",
+"slug": "jin-yucheng",
+"zh": "金禹丞",
+"en": "Jin Yucheng",
+"region": "CN",
+"rank": 35,
+"why": [
+"top60"
+]
+},
+{
+"id": "995",
+"slug": "tan-xiao",
+"zh": "檀嘯",
+"en": "Tan Xiao",
+"region": "CN",
+"rank": 36,
+"why": [
+"top60"
+]
+},
+{
+"id": "340",
+"slug": "hong-seongji",
+"zh": "洪性志",
+"en": "Hong Seongji",
+"region": "KR",
+"rank": 37,
+"why": [
+"top60"
+]
+},
+{
+"id": "313",
+"slug": "kang-dongyun",
+"zh": "姜東潤",
+"en": "Kang Dongyun",
+"region": "KR",
+"rank": 38,
+"why": [
+"top60"
+]
+},
+{
+"id": "1364",
+"slug": "kim-myounghoon",
+"zh": "金明訓",
+"en": "Kim Myounghoon",
+"region": "KR",
+"rank": 39,
+"why": [
+"top60"
+]
+},
+{
+"id": "1166",
+"slug": "lee-jihyun-m",
+"zh": "李志賢(男)",
+"en": "Lee Jihyun (m)",
+"region": "KR",
+"rank": 40,
+"why": [
+"top60"
+]
+},
+{
+"id": "2128",
+"slug": "han-woojin",
+"zh": "韓友賑",
+"en": "Han Woojin",
+"region": "KR",
+"rank": 41,
+"why": [
+"top60"
+]
+},
+{
+"id": "1312",
+"slug": "xia-chenkun",
+"zh": "夏晨琨",
+"en": "Xia Chenkun",
+"region": "CN",
+"rank": 42,
+"why": [
+"top60"
+]
+},
+{
+"id": "297",
+"slug": "chen-yaoye",
+"zh": "陳耀燁",
+"en": "Chen Yaoye",
+"region": "CN",
+"rank": 43,
+"why": [
+"top60"
+]
+},
+{
+"id": "1187",
+"slug": "hirata-tomoya",
+"zh": "平田智也",
+"en": "Hirata Tomoya",
+"region": "JP",
+"rank": 44,
+"why": [
+"top60"
+]
+},
+{
+"id": "862",
+"slug": "kim-jiseok",
+"zh": "金志錫",
+"en": "Kim Jiseok",
+"region": "KR",
+"rank": 45,
+"why": [
+"top60"
+]
+},
+{
+"id": "1692",
+"slug": "xu-haohong",
+"zh": "許皓鋐",
+"en": "Xu Haohong",
+"region": "TW",
+"rank": 46,
+"why": [
+"top60",
+"tw10",
+"featured"
+]
+},
+{
+"id": "1298",
+"slug": "park-minkyu",
+"zh": "朴珉奎",
+"en": "Park Minkyu",
+"region": "KR",
+"rank": 47,
+"why": [
+"top60"
+]
+},
+{
+"id": "1609",
+"slug": "onishi-ryuhei",
+"zh": "大西龍平",
+"en": "Onishi Ryuhei",
+"region": "JP",
+"rank": 48,
+"why": [
+"top60"
+]
+},
+{
+"id": "1155",
+"slug": "mi-yuting",
+"zh": "羋昱廷",
+"en": "Mi Yuting",
+"region": "CN",
+"rank": 49,
+"why": [
+"top60"
+]
+},
+{
+"id": "1101",
+"slug": "tao-xinran",
+"zh": "陶欣然",
+"en": "Tao Xinran",
+"region": "CN",
+"rank": 50,
+"why": [
+"top60"
+]
+},
+{
+"id": "1595",
+"slug": "wang-shiyi",
+"zh": "王世一",
+"en": "Wang Shiyi",
+"region": "CN",
+"rank": 51,
+"why": [
+"top60"
+]
+},
+{
+"id": "1197",
+"slug": "na-hyun",
+"zh": "羅玄",
+"en": "Na Hyun",
+"region": "KR",
+"rank": 52,
+"why": [
+"top60"
+]
+},
+{
+"id": "1051",
+"slug": "zhang-tao",
+"zh": "張濤",
+"en": "Zhang Tao",
+"region": "CN",
+"rank": 53,
+"why": [
+"top60"
+]
+},
+{
+"id": "1346",
+"slug": "sada-atsushi",
+"zh": "佐田篤史",
+"en": "Sada Atsushi",
+"region": "JP",
+"rank": 54,
+"why": [
+"top60"
+]
+},
+{
+"id": "1175",
+"slug": "li-xuanhao",
+"zh": "李軒豪",
+"en": "Li Xuanhao",
+"region": "CN",
+"rank": 55,
+"why": [
+"top60"
+]
+},
+{
+"id": "1544",
+"slug": "seol-hyunjun",
+"zh": "偰玹準",
+"en": "Seol Hyunjun",
+"region": "KR",
+"rank": 56,
+"why": [
+"top60"
+]
+},
+{
+"id": "1660",
+"slug": "koike-yoshihiro",
+"zh": "小池芳弘",
+"en": "Koike Yoshihiro",
+"region": "JP",
+"rank": 57,
+"why": [
+"top60"
+]
+},
+{
+"id": "182",
+"slug": "kono-rin",
+"zh": "河野臨",
+"en": "Kono Rin",
+"region": "JP",
+"rank": 58,
+"why": [
+"top60"
+]
+},
+{
+"id": "1269",
+"slug": "motoki-katsuya",
+"zh": "本木克彌",
+"en": "Motoki Katsuya",
+"region": "JP",
+"rank": 59,
+"why": [
+"top60"
+]
+},
+{
+"id": "1403",
+"slug": "han-seungjoo",
+"zh": "韓昇周",
+"en": "Han Seungjoo",
+"region": "KR",
+"rank": 60,
+"why": [
+"top60"
+]
+},
+{
+"id": "1926",
+"slug": "kim-eunji",
+"zh": "金恩持",
+"en": "Kim Eunji",
+"region": "KR",
+"rank": 67,
+"why": [
+"women15"
+]
+},
+{
+"id": "1754",
+"slug": "ueno-asami",
+"zh": "上野愛咲美",
+"en": "Ueno Asami",
+"region": "JP",
+"rank": 71,
+"why": [
+"women15"
+]
+},
+{
+"id": "1223",
+"slug": "choi-jeong",
+"zh": "崔精",
+"en": "Choi Jeong",
+"region": "KR",
+"rank": 126,
+"why": [
+"women15",
+"featured"
+]
+},
+{
+"id": "2137",
+"slug": "nakamura-sumire",
+"zh": "仲邑菫",
+"en": "Nakamura Sumire",
+"region": "JP",
+"rank": 182,
+"why": [
+"women15"
+]
+},
+{
+"id": "1225",
+"slug": "yu-zhiying",
+"zh": "於之瑩",
+"en": "Yu Zhiying",
+"region": "CN",
+"rank": 185,
+"why": [
+"women15",
+"featured"
+]
+},
+{
+"id": "1224",
+"slug": "fujisawa-rina",
+"zh": "藤澤里菜",
+"en": "Fujisawa Rina",
+"region": "JP",
+"rank": 195,
+"why": [
+"women15"
+]
+},
+{
+"id": "1315",
+"slug": "oh-yujin",
+"zh": "吳侑珍",
+"en": "Oh Yujin",
+"region": "KR",
+"rank": 207,
+"why": [
+"women15"
+]
+},
+{
+"id": "2027",
+"slug": "wu-yiming",
+"zh": "吳依銘",
+"en": "Wu Yiming",
+"region": "CN",
+"rank": 208,
+"why": [
+"women15"
+]
+},
+{
+"id": "2146",
+"slug": "ueno-risa",
+"zh": "上野梨紗",
+"en": "Ueno Risa",
+"region": "JP",
+"rank": 248,
+"why": [
+"women15"
+]
+},
+{
+"id": "981",
+"slug": "li-he",
+"zh": "李赫",
+"en": "Li He",
+"region": "CN",
+"rank": 269,
+"why": [
+"women15"
+]
+},
+{
+"id": "1646",
+"slug": "zhou-hongyu",
+"zh": "周泓余",
+"en": "Zhou Hongyu",
+"region": "CN",
+"rank": 270,
+"why": [
+"women15"
+]
+},
+{
+"id": "1255",
+"slug": "kim-chaeyoung",
+"zh": "金彩瑛",
+"en": "Kim Chaeyoung",
+"region": "KR",
+"rank": 290,
+"why": [
+"women15"
+]
+},
+{
+"id": "2228",
+"slug": "jeong-yujin",
+"zh": "鄭有珍",
+"en": "Jeong Yujin",
+"region": "KR",
+"rank": 307,
+"why": [
+"women15"
+]
+},
+{
+"id": "1864",
+"slug": "tang-jiawen",
+"zh": "唐嘉雯",
+"en": "Tang Jiawen",
+"region": "CN",
+"rank": 310,
+"why": [
+"women15"
+]
+},
+{
+"id": "994",
+"slug": "mukai-chiaki",
+"zh": "向井千瑛",
+"en": "Mukai Chiaki",
+"region": "JP",
+"rank": 318,
+"why": [
+"women15"
+]
+},
+{
+"id": "1706",
+"slug": "lai-junfu",
+"zh": "賴均輔",
+"en": "Lai Junfu",
+"region": "TW",
+"rank": 61,
+"why": [
+"tw10"
+]
+},
+{
+"id": "1534",
+"slug": "chen-qirui",
+"zh": "陳祈睿",
+"en": "Chen Qirui",
+"region": "TW",
+"rank": 186,
+"why": [
+"tw10"
+]
+},
+{
+"id": "2077",
+"slug": "xu-jingen",
+"zh": "徐靖恩",
+"en": "Xu Jingen",
+"region": "TW",
+"rank": 231,
+"why": [
+"tw10"
+]
+},
+{
+"id": "1695",
+"slug": "jian-jingting",
+"zh": "簡靖庭",
+"en": "Jian Jingting",
+"region": "TW",
+"rank": 268,
+"why": [
+"tw10"
+]
+},
+{
+"id": "1304",
+"slug": "wang-yuanjun",
+"zh": "王元均",
+"en": "Wang Yuanjun",
+"region": "TW",
+"rank": 275,
+"why": [
+"tw10"
+]
+},
+{
+"id": "1603",
+"slug": "lin-shixun",
+"zh": "林士勛",
+"en": "Lin Shixun",
+"region": "TW",
+"rank": 313,
+"why": [
+"tw10"
+]
+},
+{
+"id": "1327",
+"slug": "lin-junyan",
+"zh": "林君諺",
+"en": "Lin Junyan",
+"region": "TW",
+"rank": 348,
+"why": [
+"tw10"
+]
+},
+{
+"id": "1761",
+"slug": "lin-yancheng",
+"zh": "林彥丞",
+"en": "Lin Yancheng",
+"region": "TW",
+"rank": 532,
+"why": [
+"tw10"
+]
+},
+{
+"id": "1768",
+"slug": "yang-zixuan",
+"zh": "楊子萱",
+"en": "Yang Zixuan",
+"region": "TW",
+"rank": 574,
+"why": [
+"tw10"
+]
+},
+{
+"id": "108",
+"slug": "chang-hsu",
+"zh": "張栩",
+"en": "Chang Hsu",
+"region": "JP",
+"rank": 68,
+"why": [
+"featured"
+]
+},
+{
+"id": "30",
+"slug": "yoo-changhyuk",
+"zh": "劉昌赫",
+"en": "Yoo Changhyuk",
+"region": "KR",
+"rank": 160,
+"why": [
+"featured"
+]
+},
+{
+"id": "18",
+"slug": "lee-changho",
+"zh": "李昌鎬",
+"en": "Lee Changho",
+"region": "KR",
+"rank": 168,
+"why": [
+"featured"
+]
+},
+{
+"id": "98",
+"slug": "cho-chi-hun",
+"zh": "趙治勳",
+"en": "Cho Chi Hun",
+"region": "JP",
+"rank": 217,
+"why": [
+"featured"
+]
+},
+{
+"id": "71",
+"slug": "wang-li-chen",
+"zh": "王立誠",
+"en": "Wang Li Chen",
+"region": "JP",
+"rank": 246,
+"why": [
+"featured"
+]
+},
+{
+"id": "960",
+"slug": "hsieh-yi-min",
+"zh": "謝依旻",
+"en": "Hsieh Yi Min",
+"region": "JP",
+"rank": 355,
+"why": [
+"featured"
+]
+},
+{
+"id": "149",
+"slug": "cho-hunhyun",
+"zh": "曹薰鉉",
+"en": "Cho Hunhyun",
+"region": "KR",
+"rank": 415,
+"why": [
+"featured"
+]
+},
+{
+"id": "115",
+"slug": "rui-naiwei",
+"zh": "芮迺偉",
+"en": "Rui Naiwei",
+"region": "CN",
+"rank": 460,
+"why": [
+"featured"
+]
+},
+{
+"id": "50",
+"slug": "kobayashi-koichi",
+"zh": "小林光一",
+"en": "Kobayashi Koichi",
+"region": "JP",
+"rank": 475,
+"why": [
+"featured"
+]
+},
+{
+"id": "36",
+"slug": "lin-hai-fong",
+"zh": "林海峰",
+"en": "Lin Hai Fong",
+"region": "JP",
+"rank": 775,
+"why": [
+"featured"
+]
+},
+{
+"id": "179",
+"slug": "gu-li",
+"zh": "古力",
+"en": "Gu Li",
+"region": "CN",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "5",
+"slug": "lee-sedol",
+"zh": "李世乭",
+"en": "Lee Sedol",
+"region": "KR",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "11",
+"slug": "ma-xiaochun",
+"zh": "馬曉春",
+"en": "Ma Xiaochun",
+"region": "CN",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "155",
+"slug": "chang-hao",
+"zh": "常昊",
+"en": "Chang Hao",
+"region": "CN",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "136",
+"slug": "zhou-junxun",
+"zh": "周俊勳",
+"en": "Zhou Junxun",
+"region": "TW",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "241",
+"slug": "chen-shiyuan",
+"zh": "陳詩淵",
+"en": "Chen Shiyuan",
+"region": "TW",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "124",
+"slug": "nie-weiping",
+"zh": "聶衛平",
+"en": "Nie Weiping",
+"region": "CN",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "1143",
+"slug": "joanne-missingham",
+"zh": "黑嘉嘉",
+"en": "Joanne Missingham",
+"region": "TW",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "158",
+"slug": "otake-hideo",
+"zh": "大竹英雄",
+"en": "Otake Hideo",
+"region": "JP",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "legend-go-seigen",
+"slug": "go-seigen",
+"zh": "吳清源",
+"en": "Go Seigen",
+"region": "JP",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "legend-honinbo-shusai",
+"slug": "honinbo-shusai",
+"zh": "本因坊秀哉",
+"en": "Honinbo Shusai",
+"region": "JP",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "592",
+"slug": "sakata-eio",
+"zh": "坂田榮男",
+"en": "Sakata Eio",
+"region": "JP",
+"rank": null,
+"why": [
+"featured"
+]
+},
+{
+"id": "1402",
+"slug": "zhan-ying",
+"zh": "戰鷹",
+"en": "Zhan Ying",
+"region": "CN",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "1658",
+"slug": "yu-lijun",
+"zh": "俞俐均",
+"en": "Yu Lijun",
+"region": "TW",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "250",
+"slug": "lee-hyeonwuk",
+"zh": "李賢旭",
+"en": "Lee Hyeonwuk",
+"region": "KR",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "410",
+"slug": "meng-tailing",
+"zh": "孟泰齡",
+"en": "Meng Tailing",
+"region": "CN",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "416",
+"slug": "yang-dong",
+"zh": "楊冬",
+"en": "Yang Dong",
+"region": "CN",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "1116",
+"slug": "liu-yaowen",
+"zh": "劉耀文",
+"en": "Liu Yaowen",
+"region": "TW",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "1533",
+"slug": "lin-lixiang",
+"zh": "林立祥",
+"en": "Lin Lixiang",
+"region": "TW",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "32",
+"slug": "michael-redmond",
+"zh": "麥克雷蒙",
+"en": "Michael Redmond",
+"region": "JP",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "1009",
+"slug": "yanagisawa-satoshi",
+"zh": "柳澤理志",
+"en": "Yanagisawa Satoshi",
+"region": "JP",
+"rank": 512,
+"why": [
+"popular"
+]
+},
+{
+"id": "1480",
+"slug": "fan-hui",
+"zh": "樊麾",
+"en": "Fan Hui",
+"region": "CN",
+"rank": null,
+"why": [
+"topic"
+]
+},
+{
+"id": "70",
+"slug": "wang-ming-wan",
+"zh": "王銘琬",
+"en": "Wang Ming Wan",
+"region": "JP",
+"rank": 405,
+"why": [
+"topic"
+]
+},
+{
+"id": "208",
+"slug": "kong-jie",
+"zh": "孔傑",
+"en": "Kong Jie",
+"region": "CN",
+"rank": null,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "897",
+"slug": "tang-weixing",
+"zh": "唐韋星",
+"en": "Tang Weixing",
+"region": "CN",
+"rank": 88,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "82",
+"slug": "takemiya-masaki",
+"zh": "武宮正樹",
+"en": "Takemiya Masaki",
+"region": "JP",
+"rank": 524,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "125",
+"slug": "park-yeonghun",
+"zh": "朴永訓",
+"en": "Park Yeonghun",
+"region": "KR",
+"rank": 221,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "90",
+"slug": "yoda-norimoto",
+"zh": "依田紀基",
+"en": "Yoda Norimoto",
+"region": "JP",
+"rank": 264,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "49",
+"slug": "seo-bongsoo",
+"zh": "徐奉洙",
+"en": "Seo Bongsoo",
+"region": "KR",
+"rank": 430,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "126",
+"slug": "park-cheongsang",
+"zh": "朴正祥",
+"en": "Park Cheongsang",
+"region": "KR",
+"rank": null,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "92",
+"slug": "yu-bin",
+"zh": "俞斌",
+"en": "Yu Bin",
+"region": "CN",
+"rank": null,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "43",
+"slug": "luo-xihe",
+"zh": "羅洗河",
+"en": "Luo Xihe",
+"region": "CN",
+"rank": 151,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "161",
+"slug": "choi-cheolhan",
+"zh": "崔哲瀚",
+"en": "Choi Cheolhan",
+"region": "KR",
+"rank": null,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "380",
+"slug": "piao-wenyao",
+"zh": "朴文垚",
+"en": "Piao Wenyao",
+"region": "CN",
+"rank": null,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "114",
+"slug": "weon-seongjin",
+"zh": "元晟溱",
+"en": "Weon Seongjin",
+"region": "KR",
+"rank": 76,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "315",
+"slug": "paek-hongseok",
+"zh": "白洪淅",
+"en": "Paek Hongseok",
+"region": "KR",
+"rank": 139,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "381",
+"slug": "zhou-ruiyang",
+"zh": "周睿羊",
+"en": "Zhou Ruiyang",
+"region": "CN",
+"rank": 85,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "1427",
+"slug": "liao-yuanhe",
+"zh": "廖元赫",
+"en": "Liao Yuanhe",
+"region": "CN",
+"rank": 74,
+"why": [
+"world_champ"
+]
+},
+{
+"id": "2338",
+"slug": "tang-tianyuan",
+"zh": "唐天源",
+"en": "Tang Tianyuan",
+"region": "CN",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "1741",
+"slug": "cho-yeonwoo",
+"zh": "趙涓祐",
+"en": "Cho Yeonwoo",
+"region": "KR",
+"rank": null,
+"why": [
+"popular"
+]
+},
+{
+"id": "legend-park-jieun",
+"slug": "park-jieun",
+"zh": "朴志恩",
+"en": "Park Jieun",
+"region": "KR",
+"rank": null,
+"why": [
+"women_champ"
+]
+}
+]
