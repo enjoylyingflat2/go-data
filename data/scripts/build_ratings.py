@@ -389,6 +389,18 @@ for x in featured_list:
         "games24": 0, "wins24": 0, "form": 0, "form_n": 0, "peak": 0, "peak_date": "", "delta30": 0, "last_game": "",
         "honors": 0, "honors_all": 0, "world_titles": 0, "featured": True, "legend": True, "curated": True, "wiki": {}, "profile": profile_of(x), "stats": None,
     })
+# master table (build_master.py) owns slugs (frozen, so URLs never change) and display names
+_mp = ROOT / "master" / "players_master.json"
+MASTERP = json.loads(_mp.read_text(encoding="utf-8")).get("players", {}) if _mp.exists() else {}
+for x in out_players:
+    m = MASTERP.get(x["id"])
+    if m:
+        x["slug"] = m["slug"]
+        if m.get("zh_tw") and not (feat_by_pid.get(x["id"]) or {}).get("name_zh_tw"):
+            x["name_zh"] = m["zh_tw"]
+        x["names"] = {k: m.get(k) for k in ("zh_cn", "ko", "ja") if m.get(k)}
+if len({x["slug"] for x in out_players}) != len(out_players):
+    raise SystemExit("ABORT: duplicate slugs after applying the master table")
 for x in out_players:   # no space inside Chinese names (e.g. "羅 玄" -> "羅玄")
     if x.get("name_zh"):
         x["name_zh"] = re.sub(r"(?<=[\u3400-\u9fff])\s+(?=[\u3400-\u9fff])", "", unicodedata.normalize("NFKC", x["name_zh"]))   # NFKC: compatibility ideographs (e.g. U+F90F) -> normal
