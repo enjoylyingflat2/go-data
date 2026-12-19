@@ -14,7 +14,7 @@ concurrency:
 jobs:
   schedule:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40   # the Korean site makes us pause now and then (about ten minutes in all)
     steps:
       - uses: actions/checkout@v4
         with: { ref: "${{ github.ref }}" }   # the branch as it is now, not as it was when this run was queued
