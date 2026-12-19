@@ -22,6 +22,11 @@
       "round": "敗部決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1603.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/D380ECD80FA00D80F1347B1D225A248C"
@@ -31,43 +36,87 @@
       "tier": "A",
       "time": null,
       "tournament": "tw_qiwang",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "2015",
       "winner": "1603"
     },
     {
-      "black": "1511",
-      "date": "2026-12-11",
+      "black": "1779",
+      "date": "2026-12-09",
       "edition": 16,
       "event_id": "2026-chunlan-cup-16",
       "moves": null,
       "name": "春蘭盃世界圍棋錦標賽",
       "players": [
         {
-          "id": "1511",
-          "name": "丁浩"
+          "id": "1779",
+          "name": "屠曉宇"
         },
         {
-          "id": "1282",
-          "name": "李欽誠"
+          "id": "1313",
+          "name": "申真諝"
         }
       ],
-      "result": "W+R",
-      "round": "準決賽",
+      "result": "W+",
+      "round": "八強",
       "sources": [
         {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1779.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
         }
       ],
       "status": "finished",
       "tier": "S",
-      "time": null,
+      "time": "10:30",
       "tournament": "chunlan_cup",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": "1282",
-      "winner": "1282"
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1313",
+      "winner": "1313"
+    },
+    {
+      "black": "1746",
+      "date": "2026-12-09",
+      "edition": 16,
+      "event_id": "2026-chunlan-cup-16",
+      "moves": null,
+      "name": "春蘭盃世界圍棋錦標賽",
+      "players": [
+        {
+          "id": "1746",
+          "name": "王星昊"
+        },
+        {
+          "id": "1314",
+          "name": "申旻埈"
+        }
+      ],
+      "result": "B+",
+      "round": "八強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1746.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": "10:30",
+      "tournament": "chunlan_cup",
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1314",
+      "winner": "1746"
     },
     {
       "black": "1746",
@@ -90,6 +139,16 @@
       "round": "準決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1746.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -97,11 +156,255 @@
       ],
       "status": "finished",
       "tier": "S",
-      "time": null,
+      "time": "10:30",
       "tournament": "chunlan_cup",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1313",
       "winner": "1313"
+    },
+    {
+      "black": "1511",
+      "date": "2026-12-11",
+      "edition": 16,
+      "event_id": "2026-chunlan-cup-16",
+      "moves": 268,
+      "name": "春蘭盃世界圍棋錦標賽",
+      "players": [
+        {
+          "id": "1511",
+          "name": "丁浩"
+        },
+        {
+          "id": "1282",
+          "name": "李欽誠"
+        }
+      ],
+      "result": "W+R",
+      "round": "準決賽",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1511.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": "10:30",
+      "tournament": "chunlan_cup",
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1282",
+      "winner": "1282"
+    },
+    {
+      "black": "1090",
+      "date": "2026-12-12",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 217,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1090",
+          "name": "朴廷桓"
+        },
+        {
+          "id": "1427",
+          "name": "廖元赫"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1090.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1427",
+      "winner": "1090"
+    },
+    {
+      "black": "1132",
+      "date": "2026-12-13",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 250,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1132",
+          "name": "姜儒澤"
+        },
+        {
+          "id": "1298",
+          "name": "朴珉奎"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1132.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1298",
+      "winner": "1298"
+    },
+    {
+      "black": "1173",
+      "date": "2026-12-13",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 215,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1173",
+          "name": "安成浚"
+        },
+        {
+          "id": "1405",
+          "name": "李昌錫"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1173.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1405",
+      "winner": "1173"
+    },
+    {
+      "black": "1313",
+      "date": "2026-12-13",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 212,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1313",
+          "name": "申真諝"
+        },
+        {
+          "id": "1236",
+          "name": "洪茂鎭"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1313.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1236",
+      "winner": "1236"
+    },
+    {
+      "black": "1638",
+      "date": "2026-12-13",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 123,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1638",
+          "name": "朴鍵昊"
+        },
+        {
+          "id": "1622",
+          "name": "安正己"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1638.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1622",
+      "winner": "1638"
     },
     {
       "black": "2371",
@@ -124,6 +427,11 @@
       "round": "最終預選",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2371.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -133,7 +441,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_honinbo",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1069",
       "winner": "2371"
     },
@@ -158,6 +466,11 @@
       "round": "預選 C",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1070.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -167,7 +480,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_gosei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "351",
       "winner": "351"
     },
@@ -287,12 +600,17 @@
         },
         {
           "id": "1317",
-          "name": "國澤大鬥"
+          "name": "國澤大斗"
         }
       ],
       "result": "W+R",
       "round": "預選（FT）",
       "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1830.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
@@ -303,7 +621,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1317",
       "winner": "1317"
     },
@@ -328,6 +646,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1328.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -337,7 +660,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "2622",
       "winner": "1328"
     },
@@ -362,6 +685,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1349.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -371,7 +699,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "62",
       "winner": "62"
     },
@@ -464,6 +792,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2326.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -473,7 +806,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1556",
       "winner": "2326"
     },
@@ -498,6 +831,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/881.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -507,7 +845,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1625",
       "winner": "881"
     },
@@ -600,6 +938,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2343.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -609,7 +952,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "335",
       "winner": "335"
     },
@@ -702,6 +1045,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/699.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -711,7 +1059,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "769",
       "winner": "769"
     },
@@ -736,6 +1084,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/801.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -745,7 +1098,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "703",
       "winner": "801"
     },
@@ -770,6 +1123,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/911.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -779,7 +1137,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "nihon_kiin_000532",
       "winner": "nihon_kiin_000532"
     },
@@ -940,6 +1298,11 @@
       "round": "預選",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1024.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -949,7 +1312,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_senko",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1555",
       "winner": "1555"
     },
@@ -1246,16 +1609,26 @@
       "round": "決賽第 1 局",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1926.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
         }
       ],
       "status": "finished",
       "tier": "B",
-      "time": null,
+      "time": "12:00",
       "tournament": "kr_women_guksu",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1223",
       "winner": "1223"
     },
@@ -1280,6 +1653,11 @@
       "round": "挑戰賽第 5 局",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1231.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1289,7 +1667,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_tengen",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "601",
       "winner": "601"
     },
@@ -1314,16 +1692,26 @@
       "round": "決賽第 2 局",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1223.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
         }
       ],
       "status": "finished",
       "tier": "B",
-      "time": null,
+      "time": "12:00",
       "tournament": "kr_women_guksu",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1926",
       "winner": "1926"
     },
@@ -1348,6 +1736,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1004.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1357,7 +1750,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1476",
       "winner": "1004"
     },
@@ -1382,6 +1775,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2623.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1391,7 +1789,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1005",
       "winner": "1005"
     },
@@ -1416,6 +1814,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2296.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1425,7 +1828,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1172",
       "winner": "2296"
     },
@@ -1450,6 +1853,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1204.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1459,7 +1867,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "kansai_kiin_fujisawananami",
       "winner": "kansai_kiin_fujisawananami"
     },
@@ -1484,6 +1892,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1989.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1493,7 +1906,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1395",
       "winner": "1395"
     },
@@ -1518,6 +1931,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1702.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1527,7 +1945,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1774",
       "winner": "1702"
     },
@@ -1552,6 +1970,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/838.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1561,7 +1984,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1808",
       "winner": "838"
     },
@@ -1586,6 +2009,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1822.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1595,7 +2023,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "237",
       "winner": "237"
     },
@@ -1620,6 +2048,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2064.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1629,7 +2062,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "851",
       "winner": "851"
     },
@@ -1654,6 +2087,11 @@
       "round": "預選",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2011.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1663,7 +2101,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_senko",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1973",
       "winner": "1973"
     },
@@ -1688,16 +2126,26 @@
       "round": "決賽第 3 局",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1926.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
         }
       ],
       "status": "finished",
       "tier": "B",
-      "time": null,
+      "time": "12:00",
       "tournament": "kr_women_guksu",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1223",
       "winner": "1926"
     },
@@ -1790,6 +2238,11 @@
       "round": "最終預選",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/175.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1799,7 +2252,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_honinbo",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1584",
       "winner": "175"
     },
@@ -1824,6 +2277,11 @@
       "round": "循環賽",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1451.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -1833,7 +2291,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_meijin",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1187",
       "winner": "1451"
     },
@@ -2130,6 +2588,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1065.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2139,7 +2602,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1456",
       "winner": "1456"
     },
@@ -2164,6 +2627,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1545.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2173,7 +2641,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1076",
       "winner": "1545"
     },
@@ -2266,6 +2734,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1654.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2275,7 +2748,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1119",
       "winner": "1119"
     },
@@ -2300,6 +2773,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1124.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2309,7 +2787,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "2207",
       "winner": "2207"
     },
@@ -2334,6 +2812,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/246.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2343,7 +2826,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1125",
       "winner": "1125"
     },
@@ -2368,6 +2851,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1144.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2377,7 +2865,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1577",
       "winner": "1144"
     },
@@ -2436,6 +2924,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/694.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2445,7 +2938,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1158",
       "winner": "1158"
     },
@@ -2708,6 +3201,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/870.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2717,7 +3215,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "254",
       "winner": "870"
     },
@@ -2742,6 +3240,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/273.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2751,7 +3254,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "991",
       "winner": "273"
     },
@@ -2810,6 +3313,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/917.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2819,7 +3327,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "770",
       "winner": "770"
     },
@@ -2844,6 +3352,11 @@
       "round": "挑戰者決定戰",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1224.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2853,7 +3366,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_women_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1003",
       "winner": "1224"
     },
@@ -2912,6 +3425,11 @@
       "round": "預選",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/283.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2921,7 +3439,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_legend",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1630",
       "winner": "283"
     },
@@ -2946,6 +3464,11 @@
       "round": "預選",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/875.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -2955,7 +3478,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_legend",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1773",
       "winner": "875"
     },
@@ -3184,6 +3707,11 @@
       "round": "預選",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/811.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -3193,7 +3721,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_legend",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "283",
       "winner": "283"
     },
@@ -3354,6 +3882,11 @@
       "round": "預選",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/875.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -3363,7 +3896,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_legend",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "926",
       "winner": "875"
     },
@@ -3898,6 +4431,11 @@
       "round": "第 1 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1252.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -3907,7 +4445,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_women_legend",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "286",
       "winner": "286"
     },
@@ -3966,6 +4504,11 @@
       "round": "第 1 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/553.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -3975,7 +4518,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_women_legend",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "707",
       "winner": "707"
     },
@@ -4034,6 +4577,11 @@
       "round": "32強",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1090.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
@@ -4053,7 +4601,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1282",
       "winner": "1282"
     },
@@ -4078,6 +4626,11 @@
       "round": "32強",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1290.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
@@ -4097,7 +4650,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1135",
       "winner": "1135"
     },
@@ -4122,6 +4675,11 @@
       "round": "32強",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/114.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
@@ -4141,7 +4699,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "2077",
       "winner": "2077"
     },
@@ -4166,6 +4724,11 @@
       "round": "32強",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/601.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
@@ -4185,7 +4748,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1193",
       "winner": "1193"
     },
@@ -4210,6 +4773,11 @@
       "round": "32強",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1231.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
@@ -4229,7 +4797,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "313",
       "winner": "313"
     },
@@ -4254,6 +4822,11 @@
       "round": "32強",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/449.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
@@ -4273,7 +4846,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1314",
       "winner": "1314"
     },
@@ -4298,6 +4871,11 @@
       "round": "32強",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1692.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
@@ -4317,7 +4895,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1364",
       "winner": "1364"
     },
@@ -4342,6 +4920,11 @@
       "round": "32強",
       "sources": [
         {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1619.html"
+        },
+        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "haifong",
           "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
@@ -4361,12 +4944,12 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
+      "updated": "2026-12-19T20:53:42+08:00",
       "white": "1540",
       "winner": "1540"
     },
     {
-      "black": null,
+      "black": "1592",
       "date": "2026-12-18",
       "edition": 6,
       "event_id": "2026-cn-womens-mingren-6",
@@ -4382,25 +4965,30 @@
           "name": "方若曦"
         }
       ],
-      "result": "方若曦 勝",
+      "result": "W+",
       "round": "準決賽",
       "sources": [
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "fox_news",
           "url": "https://www.foxwq.com/news/listid/id/17038.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1592.html"
         }
       ],
       "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "cn_women_mingren",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1647",
       "winner": "1647"
     },
     {
-      "black": null,
+      "black": "1682",
       "date": "2026-12-18",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -4416,25 +5004,30 @@
           "name": "酒井佑規"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1682.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1945",
+      "winner": "1945"
     },
     {
-      "black": null,
+      "black": "1707",
       "date": "2026-12-18",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -4447,28 +5040,33 @@
         },
         {
           "id": "2299",
-          "name": "表悠鬥"
+          "name": "表悠斗"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1707.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "2299",
+      "winner": "2299"
     },
     {
-      "black": null,
+      "black": "1754",
       "date": "2026-12-18",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -4484,22 +5082,27 @@
           "name": "辻篤仁"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1754.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "1877",
+      "winner": "1877"
     },
     {
       "black": null,
@@ -4536,7 +5139,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "1943",
       "date": "2026-12-18",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -4552,22 +5155,27 @@
           "name": "近藤登志希"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1943.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-19T20:53:42+08:00",
+      "white": "2247",
+      "winner": "1943"
     },
     {
       "black": null,
@@ -5060,7 +5668,7 @@
         },
         {
           "id": "2299",
-          "name": "表悠鬥"
+          "name": "表悠斗"
         }
       ],
       "result": null,
@@ -5194,7 +5802,7 @@
         },
         {
           "id": "2299",
-          "name": "表悠鬥"
+          "name": "表悠斗"
         }
       ],
       "result": null,
@@ -6745,7 +7353,7 @@
         },
         {
           "id": "2299",
-          "name": "表悠鬥"
+          "name": "表悠斗"
         }
       ],
       "result": null,
@@ -7301,7 +7909,7 @@
       "players": [
         {
           "id": "2299",
-          "name": "表悠鬥"
+          "name": "表悠斗"
         },
         {
           "id": "2372",
@@ -9257,7 +9865,7 @@
   ],
   "latest_result": "2026-12-18",
   "start": "2026-12-05",
-  "updated": "2026-12-19T19:35:23+08:00",
+  "updated": "2026-12-19T20:53:42+08:00",
   "windows": [
     {
       "date": "2026-12-02",
@@ -9296,6 +9904,132 @@
       "tournament": "cn_daqishi"
     },
     {
+      "date": "2026-12-05",
+      "edition": 9,
+      "end": "2026-12-05",
+      "event_id": "2026-wu-qingyuan-cup-9",
+      "name": "吳清源盃世界女子圍棋賽",
+      "round": "八強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A+",
+      "time": "12:30",
+      "tournament": "wu_qingyuan_cup"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": null,
+      "end": "2026-12-05",
+      "event_id": "kr_taebaek-unknown",
+      "name": "太白山盃圍棋公開賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "B",
+      "time": "12:30",
+      "tournament": "kr_taebaek"
+    },
+    {
+      "date": "2026-12-05",
+      "edition": null,
+      "end": "2026-12-05",
+      "event_id": "kr_taebaek-unknown",
+      "name": "太白山盃圍棋公開賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "B",
+      "time": "14:00",
+      "tournament": "kr_taebaek"
+    },
+    {
+      "date": "2026-12-06",
+      "edition": 9,
+      "end": "2026-12-06",
+      "event_id": "2026-wu-qingyuan-cup-9",
+      "name": "吳清源盃世界女子圍棋賽",
+      "round": "準決賽",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A+",
+      "time": "12:30",
+      "tournament": "wu_qingyuan_cup"
+    },
+    {
+      "date": "2026-12-06",
+      "edition": null,
+      "end": "2026-12-06",
+      "event_id": "kr_taebaek-unknown",
+      "name": "太白山盃圍棋公開賽",
+      "round": "八強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "B",
+      "time": "14:00",
+      "tournament": "kr_taebaek"
+    },
+    {
+      "date": "2026-12-06",
+      "edition": null,
+      "end": "2026-12-06",
+      "event_id": "kr_taebaek-unknown",
+      "name": "太白山盃圍棋公開賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "B",
+      "time": "09:00",
+      "tournament": "kr_taebaek"
+    },
+    {
+      "date": "2026-12-06",
+      "edition": null,
+      "end": "2026-12-06",
+      "event_id": "kr_taebaek-unknown",
+      "name": "太白山盃圍棋公開賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "B",
+      "time": "12:00",
+      "tournament": "kr_taebaek"
+    },
+    {
       "date": "2026-12-07",
       "edition": 16,
       "end": "2026-12-12",
@@ -9312,6 +10046,96 @@
       "tier": "S",
       "time": null,
       "tournament": "chunlan_cup"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": null,
+      "end": "2026-12-07",
+      "event_id": "kr_taebaek-unknown",
+      "name": "太白山盃圍棋公開賽",
+      "round": "決賽",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "B",
+      "time": "12:00",
+      "tournament": "kr_taebaek"
+    },
+    {
+      "date": "2026-12-07",
+      "edition": null,
+      "end": "2026-12-07",
+      "event_id": "kr_taebaek-unknown",
+      "name": "太白山盃圍棋公開賽",
+      "round": "準決賽",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "B",
+      "time": "09:00",
+      "tournament": "kr_taebaek"
+    },
+    {
+      "date": "2026-12-08",
+      "edition": 9,
+      "end": "2026-12-08",
+      "event_id": "2026-wu-qingyuan-cup-9",
+      "name": "吳清源盃世界女子圍棋賽",
+      "round": "決賽第 1 局",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A+",
+      "time": "12:30",
+      "tournament": "wu_qingyuan_cup"
+    },
+    {
+      "date": "2026-12-09",
+      "edition": 9,
+      "end": "2026-12-09",
+      "event_id": "2026-wu-qingyuan-cup-9",
+      "name": "吳清源盃世界女子圍棋賽",
+      "round": "決賽第 2 局",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A+",
+      "time": "12:30",
+      "tournament": "wu_qingyuan_cup"
+    },
+    {
+      "date": "2026-12-10",
+      "edition": 9,
+      "end": "2026-12-10",
+      "event_id": "2026-wu-qingyuan-cup-9",
+      "name": "吳清源盃世界女子圍棋賽",
+      "round": "決賽第 3 局",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A+",
+      "time": "12:30",
+      "tournament": "wu_qingyuan_cup"
     },
     {
       "date": "2026-12-12",
@@ -9383,6 +10207,222 @@
       ],
       "tier": "S",
       "time": null,
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": 2,
+      "end": "2026-12-18",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "09:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": 2,
+      "end": "2026-12-18",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-19",
+      "edition": 2,
+      "end": "2026-12-19",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "09:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-19",
+      "edition": 2,
+      "end": "2026-12-19",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-20",
+      "edition": 2,
+      "end": "2026-12-20",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "16強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "09:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-20",
+      "edition": 2,
+      "end": "2026-12-20",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "16強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-21",
+      "edition": 2,
+      "end": "2026-12-21",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "16強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "09:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-21",
+      "edition": 2,
+      "end": "2026-12-21",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "16強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": 2,
+      "end": "2026-12-22",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "八強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "09:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": 2,
+      "end": "2026-12-22",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "八強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": 2,
+      "end": "2026-12-23",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "準決賽",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "09:00",
+      "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": 2,
+      "end": "2026-12-23",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "準決賽",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "S",
+      "time": "13:00",
       "tournament": "shinhan_world_kiseon"
     },
     {

@@ -766,7 +766,9 @@
 "region": "KR",
 "dob": "1979-06-02",
 "slug": "han-chongjin",
-"aliases": []
+"aliases": [
+"韓鐘鎮"
+]
 },
 "123": {
 "id": "123",
@@ -836,7 +838,7 @@
 "89": {
 "id": "89",
 "en": "Yue Liang",
-"zh_tw": "嶽亮",
+"zh_tw": "岳亮",
 "zh_cn": "岳亮",
 "ko": "웨량",
 "ja": null,
@@ -857,7 +859,9 @@
 "region": "KR",
 "dob": "1980-01-20",
 "slug": "mok-jinseok",
-"aliases": []
+"aliases": [
+"睦鎮碩"
+]
 },
 "1082": {
 "id": "1082",
@@ -1013,7 +1017,9 @@
 "region": "KR",
 "dob": "1984-08-23",
 "slug": "park-cheongsang",
-"aliases": []
+"aliases": [
+"Park Jungsang"
+]
 },
 "53": {
 "id": "53",
@@ -1728,7 +1734,9 @@
 "region": "JP",
 "dob": "2009-03-02",
 "slug": "nakamura-sumire",
-"aliases": []
+"aliases": [
+"스미레"
+]
 },
 "90": {
 "id": "90",
@@ -4029,7 +4037,9 @@
 "region": "JP",
 "dob": "1963-05-25",
 "slug": "michael-redmond",
-"aliases": []
+"aliases": [
+"M.レドモンド"
+]
 },
 "128": {
 "id": "128",
@@ -4107,7 +4117,9 @@
 "region": "JP",
 "dob": "1981-10-22",
 "slug": "chang-li-yu",
-"aliases": []
+"aliases": [
+"張リユウ"
+]
 },
 "1065": {
 "id": "1065",
@@ -5919,7 +5931,7 @@
 "2299": {
 "id": "2299",
 "en": "Omote Yuto",
-"zh_tw": "表悠鬥",
+"zh_tw": "表悠斗",
 "zh_cn": "表 悠斗",
 "ko": "오모테 유토",
 "ja": "表悠斗",
@@ -6452,7 +6464,7 @@
 "1317": {
 "id": "1317",
 "en": "Kunisawa Hiroto",
-"zh_tw": "國澤大鬥",
+"zh_tw": "國澤大斗",
 "zh_cn": "国泽大斗",
 "ko": "Kunisawa Hiroto",
 "ja": "國澤大斗",
@@ -6681,7 +6693,9 @@
 "region": "JP",
 "dob": "1990-08-28",
 "slug": "meyer-francis",
-"aliases": []
+"aliases": [
+"M.フランシス"
+]
 },
 "1270": {
 "id": "1270",
@@ -8007,7 +8021,9 @@
 "region": "JP",
 "dob": "1992-09-22",
 "slug": "bian-wenkai",
-"aliases": []
+"aliases": [
+"卞聞ケイ"
+]
 },
 "1722": {
 "id": "1722",
@@ -11561,7 +11577,7 @@
 "174": {
 "id": "174",
 "en": "Fu Chong",
-"zh_tw": "付衝",
+"zh_tw": "付沖",
 "zh_cn": "付冲",
 "ko": "푸충",
 "ja": null,
@@ -12484,7 +12500,7 @@
 "113": {
 "id": "113",
 "en": "Zhang Dongyue",
-"zh_tw": "張東嶽",
+"zh_tw": "張東岳",
 "zh_cn": "张东岳",
 "ko": "장둥웨",
 "ja": "张东岳",
@@ -13519,7 +13535,9 @@
 "region": "JP",
 "dob": "1963-06-27",
 "slug": "cheng-ming-huang",
-"aliases": []
+"aliases": [
+"鄭銘コウ"
+]
 },
 "nihon_kiin_001030": {
 "id": "nihon_kiin_001030",
@@ -14213,7 +14231,7 @@
 "2273": {
 "id": "2273",
 "en": "Yue Jiayan",
-"zh_tw": "嶽佳妍",
+"zh_tw": "岳佳妍",
 "zh_cn": "岳佳妍",
 "ko": "웨자옌",
 "ja": "岳佳妍",
@@ -14754,7 +14772,9 @@
 "region": "CN",
 "dob": "2005-09-06",
 "slug": "li-xiaoxi-s",
-"aliases": []
+"aliases": [
+"리샤오시05"
+]
 },
 "2169": {
 "id": "2169",
@@ -17918,7 +17938,7 @@
 "1711": {
 "id": "1711",
 "en": "Thomas Debarre",
-"zh_tw": "託馬斯德巴雷",
+"zh_tw": "托馬斯・德巴雷",
 "zh_cn": "托马斯德巴雷",
 "ko": "Thomas Debarre",
 "ja": "托马斯德巴雷",
@@ -21337,7 +21357,7 @@
 "365": {
 "id": "365",
 "en": "Yue Song",
-"zh_tw": "嶽嵩",
+"zh_tw": "岳嵩",
 "zh_cn": "岳嵩",
 "ko": "웨쑹",
 "ja": null,
@@ -21722,7 +21742,9 @@
 "region": "TW",
 "dob": null,
 "slug": "huang-wei",
-"aliases": []
+"aliases": [
+"黃偉"
+]
 },
 "2009": {
 "id": "2009",
@@ -21735,7 +21757,9 @@
 "region": "TW",
 "dob": "1993-07-29",
 "slug": "zhan-yidian",
-"aliases": []
+"aliases": [
+"詹宜典"
+]
 },
 "1560": {
 "id": "1560",
@@ -22073,7 +22097,9 @@
 "region": "TW",
 "dob": null,
 "slug": "chen-yingjia",
-"aliases": []
+"aliases": [
+"陳映嘉"
+]
 },
 "558": {
 "id": "558",
@@ -22138,7 +22164,9 @@
 "region": "TW",
 "dob": null,
 "slug": "zheng-yuhao",
-"aliases": []
+"aliases": [
+"鄭予皓"
+]
 },
 "2407": {
 "id": "2407",
@@ -22268,7 +22296,9 @@
 "region": "TW",
 "dob": "2005-02-19",
 "slug": "huang-xiupu",
-"aliases": []
+"aliases": [
+"黃袖圃"
+]
 },
 "1559": {
 "id": "1559",
@@ -23464,7 +23494,9 @@
 "region": "TW",
 "dob": "1992-11-10",
 "slug": "lin-shengyi",
-"aliases": []
+"aliases": [
+"林聖弈"
+]
 },
 "835": {
 "id": "835",
@@ -24023,7 +24055,9 @@
 "region": "TW",
 "dob": "2009-01-20",
 "slug": "wu-yanchen",
-"aliases": []
+"aliases": [
+"吳彥諶"
+]
 },
 "2479": {
 "id": "2479",
@@ -24881,7 +24915,9 @@
 "region": "TW",
 "dob": "1991-10-24",
 "slug": "peng-zunde",
-"aliases": []
+"aliases": [
+"彭鐏德"
+]
 },
 "1459": {
 "id": "1459",
@@ -25622,7 +25658,9 @@
 "region": "TW",
 "dob": null,
 "slug": "wu-juncheng",
-"aliases": []
+"aliases": [
+"吳君成"
+]
 },
 "1671": {
 "id": "1671",
@@ -29982,7 +30020,7 @@
 "kba_10001367": {
 "id": "kba_10001367",
 "en": "악지우",
-"zh_tw": "嶽祉佑",
+"zh_tw": "岳祉佑",
 "zh_cn": "岳祉佑",
 "ko": "악지우",
 "ja": "岳祉佑",
@@ -29990,7 +30028,9 @@
 "region": "KR",
 "dob": "2009-05-27",
 "slug": "player-kba_10001367",
-"aliases": []
+"aliases": [
+"岳智友"
+]
 }
 }
 }

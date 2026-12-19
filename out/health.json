@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T19:35:23+08:00",
+  "at": "2026-12-19T20:53:42+08:00",
   "conflicts": [],
   "offline": false,
   "overdue": [],
@@ -10,7 +10,7 @@
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-19T19:35:23+08:00",
+      "last_success": "2026-12-19T20:53:42+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -29,7 +29,7 @@
         "ratio": 0.2
       },
       "count": 10,
-      "last_success": "2026-12-19T19:35:23+08:00",
+      "last_success": "2026-12-19T20:53:42+08:00",
       "latest": "2026-12-19",
       "matched_events": 10,
       "matched_players": 18,
@@ -46,20 +46,20 @@
     },
     "goratings": {
       "ambiguous": 0,
-      "baseline": {},
-      "checked": 0,
-      "count": 0,
-      "last_success": null,
-      "latest": null,
-      "problems": [
-        "戰績檔無法讀取或日期異常，暫時無法核對新結果。",
-        "本次沒有讀到資料，保留上次紀錄。"
-      ],
-      "progress": null,
+      "baseline": {
+        "count": 204898,
+        "ratio": 0.0
+      },
+      "checked": 87,
+      "count": 204898,
+      "last_success": "2026-12-19T20:53:42+08:00",
+      "latest": "2026-12-18",
+      "problems": [],
+      "progress": "2026-12-18",
       "severe": false,
-      "since_failure": "2026-12-19T19:35:23+08:00",
+      "since_failure": null,
       "stale_days": 5,
-      "status": "error",
+      "status": "ok",
       "unmatched": 0
     },
     "haifong": {
@@ -68,7 +68,7 @@
         "ratio": 0.0
       },
       "count": 26,
-      "last_success": "2026-12-19T19:35:23+08:00",
+      "last_success": "2026-12-19T20:53:42+08:00",
       "latest": "2026-12-18",
       "matched_events": 26,
       "matched_players": 52,
@@ -83,14 +83,16 @@
     },
     "kba": {
       "baseline": {},
-      "count": 11,
+      "count": 52,
       "last_success": null,
-      "latest": "2026-12-18",
-      "matched_events": 11,
-      "matched_players": 22,
-      "player_names": 22,
+      "latest": "2026-12-23",
+      "matched_events": 52,
+      "matched_players": 52,
+      "player_names": 52,
       "problems": [
-        "未能讀取來源網頁，請檢查網站是否可開啟。"
+        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=14",
+        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=4",
+        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=9"
       ],
       "progress": "2026-12-18",
       "severe": false,
@@ -105,7 +107,7 @@
         "ratio": 0.025454545454545455
       },
       "count": 275,
-      "last_success": "2026-12-19T19:35:23+08:00",
+      "last_success": "2026-12-19T20:53:42+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 511,
