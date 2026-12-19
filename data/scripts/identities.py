@@ -60,13 +60,18 @@ MISLINKED = {"https://open.cyberoro.com/gibo/201011/" + file
              for file in ("101112-league-kimju.sgf", "101124-asa-zhang.x.sgf")}
 
 
+MAX_ODD = 100   # records the source got wrong; more than this means something else is broken
+
+
 def deduplicate(rows, merged):
+    """One row per game. A mistake in the source costs at most that game's link, never the whole update."""
     ids = {i: m["id"] for i, m in merged.items()}
-    linked, unlinked = {}, {}
+    linked, unlinked, odd = {}, {}, set()
     for day, b, w, win, url, rb, rw in rows:
         key = (day, ids.get(b, b), ids.get(w, w), win)
         if key[1] == key[2]:
-            raise ValueError(f"Self game: {key}")
+            odd.add(f"same player twice: {key}")
+            continue
         if url in MISLINKED:
             url = None
         row = [*key, url, rb, rw]
@@ -75,7 +80,10 @@ def deduplicate(rows, merged):
             continue
         old = linked.get(url)
         if old and old[1:4] != row[1:4]:
-            raise ValueError(f"Inconsistent game record: {url} {old} {row}")
+            odd.add(f"one address, two games: {url} {old[:4]} {row[:4]}")
+            if old[0] != day or {*old[1:3]} != {*row[1:3]}:     # another game: count it, without the link
+                unlinked[key] = [*key, None, rb, rw]
+            continue        # the same two players on the same day: the two pages disagree, the first one counts
         if old and old[0] != day:
             stamp = re.search(r"/(\d{6})[-_]", url)
             if stamp and stamp[1] == old[0].replace("-", "")[2:]:
@@ -83,6 +91,10 @@ def deduplicate(rows, merged):
             if old[0] > day and not (stamp and stamp[1] == day.replace("-", "")[2:]):
                 continue
         linked[url] = row
+    for text in sorted(odd):
+        print("::warning::" + text)
+    if len(odd) > MAX_ODD:
+        raise ValueError(f"{len(odd)} inconsistent game records")
     # Opposite pages may omit a link. Distinct game URLs still count separately.
     for row in linked.values():
         unlinked.pop(tuple(row[:4]), None)

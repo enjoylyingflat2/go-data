@@ -31,11 +31,12 @@ jobs:
           GO_OUT: out
           SKIP_WHR: "1"     # the full backtest (WHR) is slow; run it manually when the model changes
         run: |
-          python -X utf8 data/scripts/parse_goratings.py
-          python -X utf8 data/scripts/fetch_names.py
-          python -X utf8 data/scripts/build_master.py   # aborts the run if names/slugs are inconsistent
-          python -X utf8 data/scripts/build_world.py
-          python -X utf8 data/scripts/build_ratings.py
+          # build_master aborts the run if names/slugs are inconsistent. The reason shows on the run page without signing in.
+          set -o pipefail
+          for f in parse_goratings fetch_names build_master build_world build_ratings; do
+            python -X utf8 "data/scripts/$f.py" 2>&1 | tee step.log || { echo "::error::$f: $(tail -n 1 step.log)"; exit 1; }
+          done
+          rm step.log
       - name: Check before publishing (new games really arrived, nothing shrank)
         env: { GO_OUT: out }
         run: python -X utf8 data/scripts/check_update.py
