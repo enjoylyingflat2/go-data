@@ -1,16 +1,19 @@
 {
-  "at": "2026-12-19T21:19:27+08:00",
+  "at": "2026-12-19T23:11:35+08:00",
   "conflicts": [],
   "offline": false,
   "overdue": [],
+  "ratings_success": "2026-12-19T20:53:42+08:00",
+  "schedule_success": "2026-12-19T23:11:35+08:00",
   "sources": {
     "fox_monthly": {
+      "age_days": -10,
       "baseline": {
         "count": 9,
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-19T21:19:27+08:00",
+      "last_success": "2026-12-19T23:11:35+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -24,12 +27,13 @@
       "unmatched": 0
     },
     "fox_news": {
+      "age_days": 0,
       "baseline": {
         "count": 10,
         "ratio": 0.2
       },
       "count": 10,
-      "last_success": "2026-12-19T21:19:27+08:00",
+      "last_success": "2026-12-19T23:11:35+08:00",
       "latest": "2026-12-19",
       "matched_events": 10,
       "matched_players": 18,
@@ -45,6 +49,7 @@
       "unmatched": 2
     },
     "goratings": {
+      "age_days": 1,
       "ambiguous": 0,
       "baseline": {
         "count": 204898,
@@ -63,12 +68,13 @@
       "unmatched": 0
     },
     "haifong": {
+      "age_days": 1,
       "baseline": {
         "count": 26,
         "ratio": 0.0
       },
       "count": 26,
-      "last_success": "2026-12-19T21:19:27+08:00",
+      "last_success": "2026-12-19T23:11:35+08:00",
       "latest": "2026-12-18",
       "matched_events": 26,
       "matched_players": 52,
@@ -82,33 +88,35 @@
       "unmatched": 0
     },
     "kba": {
+      "age_days": 1,
       "baseline": {
         "count": 163,
-        "ratio": 0.07975460122699386
+        "ratio": 0.06134969325153374
       },
       "count": 163,
-      "last_success": "2026-12-19T21:19:27+08:00",
+      "last_success": "2026-12-19T23:11:35+08:00",
       "latest": "2026-12-23",
       "matched_events": 163,
-      "matched_players": 260,
+      "matched_players": 263,
       "player_names": 274,
       "problems": [
-        "13 筆棋手或賽事名稱待確認。"
+        "10 筆棋手或賽事名稱待確認。"
       ],
       "progress": "2026-12-18",
       "severe": false,
       "since_failure": null,
       "stale_days": 7,
       "status": "warning",
-      "unmatched": 13
+      "unmatched": 10
     },
     "nihonkiin": {
+      "age_days": 2,
       "baseline": {
         "count": 275,
         "ratio": 0.02181818181818182
       },
       "count": 275,
-      "last_success": "2026-12-19T21:19:27+08:00",
+      "last_success": "2026-12-19T23:11:35+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 512,
@@ -181,18 +189,6 @@
       "url": "https://www.baduk.or.kr/record/diary.asp"
     },
     {
-      "candidates": [
-        "2379",
-        "kba_10001185"
-      ],
-      "date": "2026-12-06",
-      "fetched_at": "2026-12-19T21:06:31+08:00",
-      "kind": "player",
-      "name": "임경찬",
-      "source": "kba",
-      "url": "https://www.baduk.or.kr/record/diary.asp"
-    },
-    {
       "candidates": [],
       "date": "2026-12-06",
       "fetched_at": "2026-12-19T21:06:31+08:00",
@@ -216,30 +212,6 @@
       "fetched_at": "2026-12-19T21:06:31+08:00",
       "kind": "player",
       "name": "김시황",
-      "source": "kba",
-      "url": "https://www.baduk.or.kr/record/diary.asp"
-    },
-    {
-      "candidates": [
-        "2379",
-        "kba_10001185"
-      ],
-      "date": "2026-12-06",
-      "fetched_at": "2026-12-19T21:06:31+08:00",
-      "kind": "player",
-      "name": "임경찬",
-      "source": "kba",
-      "url": "https://www.baduk.or.kr/record/diary.asp"
-    },
-    {
-      "candidates": [
-        "2379",
-        "kba_10001185"
-      ],
-      "date": "2026-12-06",
-      "fetched_at": "2026-12-19T21:06:31+08:00",
-      "kind": "player",
-      "name": "임경찬",
       "source": "kba",
       "url": "https://www.baduk.or.kr/record/diary.asp"
     },
