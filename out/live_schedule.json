@@ -119,50 +119,6 @@
       "winner": "1746"
     },
     {
-      "black": "1746",
-      "date": "2026-12-11",
-      "edition": 16,
-      "event_id": "2026-chunlan-cup-16",
-      "moves": null,
-      "name": "春蘭盃世界圍棋錦標賽",
-      "players": [
-        {
-          "id": "1746",
-          "name": "王星昊"
-        },
-        {
-          "id": "1313",
-          "name": "申真諝"
-        }
-      ],
-      "result": "W+R",
-      "round": "準決賽",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1746.html"
-        },
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": "10:30",
-      "tournament": "chunlan_cup",
-      "updated": "2026-12-19T20:53:42+08:00",
-      "white": "1313",
-      "winner": "1313"
-    },
-    {
       "black": "1511",
       "date": "2026-12-11",
       "edition": 16,
@@ -212,6 +168,89 @@
       "winner": "1282"
     },
     {
+      "black": "1746",
+      "date": "2026-12-11",
+      "edition": 16,
+      "event_id": "2026-chunlan-cup-16",
+      "moves": 162,
+      "name": "春蘭盃世界圍棋錦標賽",
+      "players": [
+        {
+          "id": "1746",
+          "name": "王星昊"
+        },
+        {
+          "id": "1313",
+          "name": "申真諝"
+        }
+      ],
+      "result": "W+R",
+      "round": "準決賽",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1746.html"
+        },
+        {
+          "fetched_at": "2026-12-19T20:56:51+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T20:53:42+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": "10:30",
+      "tournament": "chunlan_cup",
+      "updated": "2026-12-19T20:56:51+08:00",
+      "white": "1313",
+      "winner": "1313"
+    },
+    {
+      "black": "1403",
+      "date": "2026-12-11",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 308,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1403",
+          "name": "韓昇周"
+        },
+        {
+          "id": "2383",
+          "name": "金昇珍"
+        }
+      ],
+      "result": "B+0.5",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:56:51+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:56:51+08:00",
+      "white": "2383",
+      "winner": "1403"
+    },
+    {
       "black": "1090",
       "date": "2026-12-12",
       "edition": null,
@@ -249,6 +288,108 @@
       "updated": "2026-12-19T20:53:42+08:00",
       "white": "1427",
       "winner": "1090"
+    },
+    {
+      "black": "1176",
+      "date": "2026-12-12",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 164,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1176",
+          "name": "金庭賢"
+        },
+        {
+          "id": "1620",
+          "name": "朴河旼"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:56:51+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:56:51+08:00",
+      "white": "1620",
+      "winner": "1620"
+    },
+    {
+      "black": "1627",
+      "date": "2026-12-12",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 190,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1627",
+          "name": "崔宰榮"
+        },
+        {
+          "id": "1235",
+          "name": "金真輝"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:56:51+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:56:51+08:00",
+      "white": "1235",
+      "winner": "1235"
+    },
+    {
+      "black": "1731",
+      "date": "2026-12-12",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 329,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1731",
+          "name": "宋圭相"
+        },
+        {
+          "id": "1257",
+          "name": "姜昇旼"
+        }
+      ],
+      "result": "W+8.5",
+      "round": "第 2 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T20:56:51+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-19T20:56:51+08:00",
+      "white": "1257",
+      "winner": "1257"
     },
     {
       "black": "1132",
@@ -9865,7 +10006,7 @@
   ],
   "latest_result": "2026-12-18",
   "start": "2026-12-05",
-  "updated": "2026-12-19T20:53:42+08:00",
+  "updated": "2026-12-19T20:56:51+08:00",
   "windows": [
     {
       "date": "2026-12-02",

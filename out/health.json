@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T20:53:42+08:00",
+  "at": "2026-12-19T20:56:51+08:00",
   "conflicts": [],
   "offline": false,
   "overdue": [],
@@ -10,7 +10,7 @@
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-19T20:53:42+08:00",
+      "last_success": "2026-12-19T20:56:51+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -29,7 +29,7 @@
         "ratio": 0.2
       },
       "count": 10,
-      "last_success": "2026-12-19T20:53:42+08:00",
+      "last_success": "2026-12-19T20:56:51+08:00",
       "latest": "2026-12-19",
       "matched_events": 10,
       "matched_players": 18,
@@ -68,7 +68,7 @@
         "ratio": 0.0
       },
       "count": 26,
-      "last_success": "2026-12-19T20:53:42+08:00",
+      "last_success": "2026-12-19T20:56:51+08:00",
       "latest": "2026-12-18",
       "matched_events": 26,
       "matched_players": 52,
@@ -83,16 +83,16 @@
     },
     "kba": {
       "baseline": {},
-      "count": 52,
+      "count": 55,
       "last_success": null,
       "latest": "2026-12-23",
-      "matched_events": 52,
-      "matched_players": 52,
-      "player_names": 52,
+      "matched_events": 55,
+      "matched_players": 58,
+      "player_names": 58,
       "problems": [
-        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=14",
-        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=4",
-        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=9"
+        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=10",
+        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=15",
+        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=5"
       ],
       "progress": "2026-12-18",
       "severe": false,
@@ -107,7 +107,7 @@
         "ratio": 0.025454545454545455
       },
       "count": 275,
-      "last_success": "2026-12-19T20:53:42+08:00",
+      "last_success": "2026-12-19T20:56:51+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 511,
