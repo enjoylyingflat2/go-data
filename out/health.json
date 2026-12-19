@@ -1,0 +1,211 @@
+{
+  "at": "2026-12-19T19:35:23+08:00",
+  "conflicts": [],
+  "offline": false,
+  "overdue": [],
+  "sources": {
+    "fox_monthly": {
+      "baseline": {
+        "count": 9,
+        "ratio": 0.0
+      },
+      "count": 9,
+      "last_success": "2026-12-19T19:35:23+08:00",
+      "latest": "2026-12-29",
+      "matched_events": 9,
+      "matched_players": 0,
+      "player_names": 0,
+      "problems": [],
+      "progress": "2026-12-29",
+      "severe": false,
+      "since_failure": null,
+      "stale_days": 7,
+      "status": "ok",
+      "unmatched": 0
+    },
+    "fox_news": {
+      "baseline": {
+        "count": 10,
+        "ratio": 0.2
+      },
+      "count": 10,
+      "last_success": "2026-12-19T19:35:23+08:00",
+      "latest": "2026-12-19",
+      "matched_events": 10,
+      "matched_players": 18,
+      "player_names": 20,
+      "problems": [
+        "2 筆棋手或賽事名稱待確認。"
+      ],
+      "progress": "2026-12-19",
+      "severe": false,
+      "since_failure": null,
+      "stale_days": 10,
+      "status": "warning",
+      "unmatched": 2
+    },
+    "goratings": {
+      "ambiguous": 0,
+      "baseline": {},
+      "checked": 0,
+      "count": 0,
+      "last_success": null,
+      "latest": null,
+      "problems": [
+        "戰績檔無法讀取或日期異常，暫時無法核對新結果。",
+        "本次沒有讀到資料，保留上次紀錄。"
+      ],
+      "progress": null,
+      "severe": false,
+      "since_failure": "2026-12-19T19:35:23+08:00",
+      "stale_days": 5,
+      "status": "error",
+      "unmatched": 0
+    },
+    "haifong": {
+      "baseline": {
+        "count": 26,
+        "ratio": 0.0
+      },
+      "count": 26,
+      "last_success": "2026-12-19T19:35:23+08:00",
+      "latest": "2026-12-18",
+      "matched_events": 26,
+      "matched_players": 52,
+      "player_names": 52,
+      "problems": [],
+      "progress": "2026-12-18",
+      "severe": false,
+      "since_failure": null,
+      "stale_days": 14,
+      "status": "ok",
+      "unmatched": 0
+    },
+    "kba": {
+      "baseline": {},
+      "count": 11,
+      "last_success": null,
+      "latest": "2026-12-18",
+      "matched_events": 11,
+      "matched_players": 22,
+      "player_names": 22,
+      "problems": [
+        "未能讀取來源網頁，請檢查網站是否可開啟。"
+      ],
+      "progress": "2026-12-18",
+      "severe": false,
+      "since_failure": null,
+      "stale_days": 7,
+      "status": "warning",
+      "unmatched": 0
+    },
+    "nihonkiin": {
+      "baseline": {
+        "count": 275,
+        "ratio": 0.025454545454545455
+      },
+      "count": 275,
+      "last_success": "2026-12-19T19:35:23+08:00",
+      "latest": "2026-12-24",
+      "matched_events": 275,
+      "matched_players": 511,
+      "player_names": 518,
+      "problems": [
+        "7 筆棋手或賽事名稱待確認。"
+      ],
+      "progress": "2026-12-17",
+      "severe": false,
+      "since_failure": null,
+      "stale_days": 8,
+      "status": "warning",
+      "unmatched": 7
+    }
+  },
+  "status": "warning",
+  "unmatched": [
+    {
+      "candidates": [],
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "二十四世本因坊秀芳",
+      "source": "nihonkiin",
+      "url": "https://www.nihonkiin.or.jp/match/2week.html"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "山際庸平",
+      "source": "nihonkiin",
+      "url": "https://www.nihonkiin.or.jp/match/2week.html"
+    },
+    {
+      "candidates": [
+        "1164",
+        "2153"
+      ],
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "李小溪",
+      "source": "fox_news",
+      "url": "https://www.foxwq.com/news/listid/id/17038.html"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "何琼英",
+      "source": "fox_news",
+      "url": "https://www.foxwq.com/news/listid/id/17037.html"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "クヤンアンハ",
+      "source": "nihonkiin",
+      "url": "https://www.nihonkiin.or.jp/match/2week.html"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-23",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "高嶋湧吾",
+      "source": "nihonkiin",
+      "url": "https://www.nihonkiin.or.jp/match/2week.html"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-23",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "高嶋武",
+      "source": "nihonkiin",
+      "url": "https://www.nihonkiin.or.jp/match/2week.html"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-24",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "西川貴敏",
+      "source": "nihonkiin",
+      "url": "https://www.nihonkiin.or.jp/match/2week.html"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-24",
+      "fetched_at": "2026-12-19T19:35:23+08:00",
+      "kind": "player",
+      "name": "高山邊楓実",
+      "source": "nihonkiin",
+      "url": "https://www.nihonkiin.or.jp/match/2week.html"
+    }
+  ]
+}
