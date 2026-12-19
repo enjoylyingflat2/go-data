@@ -1,0 +1,16 @@
+{
+  "events": {
+    "신한은행 세계": "shinhan_world_kiseon", "춘란배": "chunlan_cup", "농심신라면배": "nongshim_cup", "농심 신라면배": "nongshim_cup", "농심백산수배": "nongshim_baishanshui_cup", "농심 백산수배": "nongshim_baishanshui_cup",
+    "오청원배": "wu_qingyuan_cup", "삼성화재배": "samsung_cup", "LG배": "lg_cup", "응씨배": "ing_cup", "몽백합배": "mlily_cup", "란커배": "quzhou_lanke_cup", "취저우 란커배": "quzhou_lanke_cup", "난양배": "nanyang_cup",
+    "북해신역배": "beihai_xinyi_cup", "IBK기업은행배": "ibk_world_women_masters", "센코컵": "senko_cup_world_women", "센코배": "senko_cup_world_women", "황룡사": "huanglongshi_cup", "국수산맥": "kuksu_mountains_cup", "세계 페어바둑": "world_pair_go",
+    "GS칼텍스배": "kr_gs_caltex_cup", "SG배": "kr_myungin", "쏘팔코사놀 최고기사": "kr_supreme_player", "맥심커피배": "kr_maxim_cup", "맥심배": "kr_maxim_cup", "KBS바둑왕전": "kr_kbs_cup", "KBS 바둑왕전": "kr_kbs_cup",
+    "용성전": "kr_ryusei", "하림배": "kr_women_guksu", "해성 여자기성전": "kr_women_kisei", "효림배": "kr_hyorim", "김인국수배": "kr_kiminkuksu", "태백산배": "kr_taebaek",
+    "하나은행 한국바둑리그": "kr_kb_league", "하나은행 바둑리그": "kr_kb_league", "중국 여자 갑조리그": "cn_women_weijia", "중국 갑조리그": "cn_weijia", "중국갑조리그": "cn_weijia"
+  },
+  "extra": {
+    "kr_hyorim": ["孝林盃韓國未來女棋王戰", "B", "효림배 미래 여제 최강전"],
+    "kr_kiminkuksu": ["金寅國手盃韓國新銳最強戰", "B", "김인국수배 신예바둑 최강전"],
+    "kr_taebaek": ["太白山盃圍棋公開賽", "B", "태백산배 바둑 오픈 토너먼트"]
+  },
+  "not_listed": ["한국 프로기사협회 리그", "하나은행 퓨처스 한국바둑리그", "퓨처스리그", "쏘팔코사놀 레전드리그", "레전드리그", "개막식", "시상식", "폐막식", "추첨식", "선수선발식", "대표 선발전", "선발전", "입단대회"]
+}

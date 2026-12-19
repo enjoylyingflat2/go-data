@@ -1,5 +1,6 @@
 """Reconcile observations without choosing a winner by source priority."""
-from collections import defaultdict
+import re
+from collections import Counter, defaultdict
 from datetime import timedelta
 
 from registry import dump
@@ -21,14 +22,39 @@ def reference(db, row):
     return cur.lastrowid, {k: row[k] for k in ("source", "url", "fetched_at")}
 
 
+def bases_order(bases, stage):
+    return next(i for i, b in enumerate(bases) if b["_stage"] == stage)
+
+
+def drop_filled_slots(groups):
+    """An announced but unnamed game disappears once another source names a game of that event and day."""
+    named = defaultdict(list)
+    for key, items in groups.items():
+        if key[3]:
+            named[key[:2]].append({b["_source"] for *_, b in items if b})
+    for k, games in named.items():
+        slots = sorted(key for key in groups if not key[3] and key[:2] == k)
+        for key in slots:
+            source = groups[key][0][3]["_source"]
+            fresh = next((g for g in games if source not in g), None)
+            if fresh is not None:
+                games.remove(fresh)
+                del groups[key]
+
+
 def reconcile(db, reg, rows, ratings, today):
     lo, hi = [(today + timedelta(days=d)).isoformat() for d in (-14, 60)]
     groups = defaultdict(list)
     by_pair = defaultdict(set)
     windows, issues, conflicts = [], [], []
-    for row in rows:
+    resolved = [(row, *reg.resolve(row)) for row in rows]
+    # Sources word the same round differently (32強 / 1回戦 / 32강). Two players meet once a day in one event, so the pair
+    # identifies the game; only when a single source lists them twice that day does the round decide.
+    often = Counter((row["source"], tid, row["date"], tuple(sorted(pair))) for row, tid, pair, missing in resolved
+                    if not missing and all(pair) and not row["end"])
+    twice = {k[1:] for k, n in often.items() if n > 1}
+    for row, tid, pair, missing in resolved:
         ref, origin = reference(db, row)
-        tid, pair, missing = reg.resolve(row)
         if missing:
             for m in missing:
                 db.execute("INSERT INTO unmatched VALUES (?,?,?,?)", (ref, m["kind"], m["name"], dump(m["candidates"])))
@@ -43,13 +69,19 @@ def reconcile(db, reg, rows, ratings, today):
         if row["end"]:
             db.execute("INSERT INTO windows VALUES(?,?,?,?,?)", (eid, row["date"], row["end"], stage, ref))
             if row["end"] >= lo and row["date"] <= hi:
-                windows.append(dict(**base, end=row["end"], sources=[origin]))
+                windows.append(dict(**base, end=row["end"], time=row.get("time"), sources=[origin]))
             continue
-        key = (eid, row["date"], stage, tuple(sorted(pair)) if all(pair) else (), row["slot"])
+        if all(pair):
+            who = tuple(sorted(pair))
+            key = (tid, row["date"], stage if (tid, row["date"], who) in twice else "", who, 0)
+        else:
+            key = (tid, row["date"], stage, (), row["slot"])
+        base.update(_eid=eid, _stage=stage, _time=row.get("time"), _moves=row.get("moves"), _source=row["source"])
         if all(pair):
             by_pair[key_for(row["date"], pair)].add(key)
         groups[key].append((ref, origin, facts(row, pair), base))
 
+    drop_filled_slots(groups)
     checked = 0
     ambiguous = 0
     for r in ratings:
@@ -67,9 +99,15 @@ def reconcile(db, reg, rows, ratings, today):
 
     games = []
     for key, items in sorted(groups.items()):
-        eid, day, stage, pair, slot = key
+        tid, day, _, pair, slot = key
         gid = dump(key)
-        base = items[0][3]
+        bases = [b for *_, b in items if b]
+        pick = next((b for b in bases if b["edition"]), bases[0])
+        stage = max((b["_stage"] for b in bases), key=lambda s: (bool(re.search("局", s)), bool(s), -bases_order(bases, s)))
+        eid = pick["_eid"]
+        base = {k: v for k, v in pick.items() if not k.startswith("_")} | {"round": stage}
+        base["time"] = next((b["_time"] for b in bases if b["_time"]), None)
+        base["moves"] = next((b["_moves"] for b in bases if b["_moves"]), None)
         claims = [dict(**origin, **claim) for _, origin, claim, _ in items]
         values = {k: {c[k] for c in claims if c[k]} for k in ("black", "winner", "margin")}
         disputed = [k for k, v in values.items() if len(v) > 1]
@@ -100,5 +138,5 @@ def reconcile(db, reg, rows, ratings, today):
             games.append(dict(**base, players=[dict(id=p, name=reg.players[p]) for p in (first, second) if p],
                               black=black, white=white, winner=winner, result=result, status=status,
                               sources=sources, updated=max(s["fetched_at"] for s in sources)))
-    games.sort(key=lambda g: (g["date"], ["S", "A", "A+", "B", "C"].index(g["tier"]), g["event_id"], g["round"]))
+    games.sort(key=lambda g: (g["date"], ["S", "A+", "A", "B", "C"].index(g["tier"]), g["event_id"], g["time"] or "", g["round"]))
     return dict(games=games, windows=windows, start=lo, end=hi), issues, conflicts, checked, ambiguous

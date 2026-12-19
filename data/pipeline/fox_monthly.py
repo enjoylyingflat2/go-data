@@ -30,5 +30,7 @@ def parse(page, today):
         edition = re.match(r"(?:第?([首一二三四五六七八九十\d]+)届|(\d{4})(?:年度|年)?)", row[1])
         name = row[1][edition.end():] if edition else row[1]
         stage = re.search(r"(第.阶段.*|预选.*|本赛.*|总决赛.*)$", name)
+        if re.search(r"业余|全民|新闻媒体|文化|智力运动|旅游|少儿|青少年", name):
+            continue   # amateur and promotional events are not listed on the site
         yield observation(start, name[:stage.start()] if stage else name, stage[0] if stage else "",
                           end=end, edition=number(edition[1] or edition[2]) if edition else None)

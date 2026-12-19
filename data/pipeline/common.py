@@ -22,20 +22,25 @@ class Reader:
         self.cache = {}
         self.last = 0
 
-    def get(self, url, fixture):
+    def post(self, url, data):
+        return self.get(url, "", data)
+
+    def get(self, url, fixture, data=None):
         if self.samples:
             return (self.samples / (fixture + ".html")).read_text(encoding="utf8")
-        if url in self.cache:
-            return self.cache[url]
+        key = (url, str(data))
+        if key in self.cache:
+            return self.cache[key]
         for attempt in range(3):
             time.sleep(max(0, self.last + 1.2 * (2 ** attempt) - time.monotonic()))
             try:
-                response = requests.get(url, timeout=(5, 20), headers={
+                send = requests.get if data is None else lambda u, **kw: requests.post(u, data=data, **kw)
+                response = send(url, timeout=(5, 20), headers={
                     "User-Agent": "Mozilla/5.0 (compatible; go-schedule-bot/1.0)"
                 })
                 response.raise_for_status()
-                self.cache[url] = response.content.decode("utf-8-sig")
-                return self.cache[url]
+                self.cache[key] = response.content.decode("utf-8-sig")
+                return self.cache[key]
             except requests.RequestException:
                 if attempt == 2:
                     raise

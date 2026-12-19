@@ -8,7 +8,7 @@ on:
     - cron: "30 20 * * *"   # 04:30 Taiwan time every day
   workflow_dispatch: {}
   push:                     # a changed pipeline is tried out at once; only main publishes
-    paths: ["data/scripts/**", "data/pipeline/*", ".github/workflows/daily.yml"]
+    paths: ["data/scripts/**", ".github/workflows/daily.yml"]
 permissions:
   contents: write
 concurrency:

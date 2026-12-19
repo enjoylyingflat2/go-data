@@ -54,6 +54,7 @@ class Registry:
         self.names = defaultdict(set)
         self.japan = read(HERE / "japan.json")
         config = read(HERE / "events.json")
+        config["extra"].update(read(HERE / "korea.json")["extra"])
         self.editions = config["editions"]
         master = read(MASTER / "players_master.json")["players"]
         aliases = []
@@ -99,7 +100,7 @@ class Registry:
         for tid, (name, tier, local) in config["extra"].items():
             self.events[tid] = (name, tier)
             aliases.extend([(tid, name, "zh_tw", "events", 1),
-                            (tid, local, "ja" if tid.startswith("jp_") else "zh_cn", "events", 1)])
+                            (tid, local, {"jp": "ja", "kr": "ko"}.get(tid[:2], "zh_cn"), "events", 1)])
         aliases.extend((tid, alias, "zh", "events", 1) for alias, tid in config["aliases"].items())
         for tid, alias, *_ in aliases:
             self.names[norm(alias)].add(tid)
@@ -116,12 +117,17 @@ class Registry:
             missing.append(dict(kind=kind, name=name, candidates=sorted(ids)))
 
         event = row["event"]
-        ids = set(self.names.get(norm(event), ()))
+        ids = {event} if event in self.events else set(self.names.get(norm(event), ()))
         if row["source"] == "nihonkiin" and event in self.japan["events"]:
             ids.add(self.japan["events"][event])
         tid = lookup("event", event, ids)
-        pair = [lookup("player", player_name(n), self.people.get(norm(player_name(n)), ())) if n else None
-                for n in row["pair"]]
+        def person(raw):
+            # namesakes are written 이지현(남) or 리샤오시05 on the Korean site: the exact form first, then without the mark
+            full = player_name(raw)
+            plain = re.sub(r"\((?:여|남)\)$|\d\d$", "", full).strip()
+            return full, self.people.get(norm(full)) or self.people.get(norm(plain), ())
+
+        pair = [lookup("player", *person(n)) if n else None for n in row["pair"]]
         if pair[0] and pair[0] == pair[1]:
             missing.append(dict(kind="pair", name=" / ".join(row["pair"]), candidates=pair))
         return tid, pair, missing

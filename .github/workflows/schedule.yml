@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "15 1,4,7,10,13,16 * * *"   # 09:15, 12:15, 15:15, 18:15, 21:15, 00:15 Taiwan time
   workflow_dispatch: {}
+  push:                     # a changed importer is tried out at once; only main publishes
+    paths: ["data/pipeline/*", ".github/workflows/schedule.yml"]
 permissions:
   contents: write
 concurrency:

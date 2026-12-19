@@ -10,13 +10,14 @@ import fox_monthly
 import fox_news
 import goratings
 import haifong
+import kba
 import nihonkiin
 from common import Reader
 from merge import key_for, reconcile
 from registry import HERE, ROOT, Registry, dump
 
-SOURCES = {"nihonkiin": nihonkiin, "haifong": haifong, "fox_monthly": fox_monthly, "fox_news": fox_news}
-LIMITS = {"nihonkiin": 8, "haifong": 14, "fox_monthly": 7, "fox_news": 10, "goratings": 5}
+SOURCES = {"nihonkiin": nihonkiin, "haifong": haifong, "fox_monthly": fox_monthly, "fox_news": fox_news, "kba": kba}
+LIMITS = {"kba": 7, "nihonkiin": 8, "haifong": 14, "fox_monthly": 7, "fox_news": 10, "goratings": 5}
 TAIPEI = timezone(timedelta(hours=8))
 
 
@@ -174,10 +175,10 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
         missing = sum(bool(issues) for _, _, issues in resolved)
         latest = max((r["end"] or r["date"] for r in valid), default=None)
         progress = latest
-        if source == "nihonkiin":
+        if source in ("nihonkiin", "kba"):
             progress = max((r["date"] for r in valid if r["winner"] is not None), default=None)
             if valid and not progress:
-                problems.append("日本棋院只剩預告，沒有讀到任何賽果。")
+                problems.append("只讀到預告，沒有讀到任何賽果。")
         metrics[source] = assess(source, today, at, prior.get(source, {}), len(valid), latest,
                                  missing, sorted(set(problems)), progress)
         metrics[source].update(player_names=sum(bool(n) for r in valid for n in r["pair"]),
