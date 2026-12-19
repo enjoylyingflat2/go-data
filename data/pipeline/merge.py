@@ -199,7 +199,8 @@ def reconcile(db, reg, rows, ratings, today):
         sessions = {w["round"] for w in windows if w.get("time") and w["date"] == day == w["end"]
                     and w["event_id"] == base["event_id"] and w["edition"] == base["edition"]}
         if sessions and stage and stage not in sessions:
-            base["round"] = "輪次待確認"
+            # An empty seat has nothing but the round: the organiser's only round of that day is the right one.
+            base["round"] = next(iter(sessions)) if not pair and len(sessions) == 1 else "輪次待確認"
         if disputed:
             detail = dict(**base, fields=disputed, players=[display(p) for p in pair], claims=claims)
             if lo <= day <= hi:
