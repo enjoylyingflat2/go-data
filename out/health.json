@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T20:56:51+08:00",
+  "at": "2026-12-19T21:06:31+08:00",
   "conflicts": [],
   "offline": false,
   "overdue": [],
@@ -10,7 +10,7 @@
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-19T20:56:51+08:00",
+      "last_success": "2026-12-19T21:06:31+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -29,7 +29,7 @@
         "ratio": 0.2
       },
       "count": 10,
-      "last_success": "2026-12-19T20:56:51+08:00",
+      "last_success": "2026-12-19T21:06:31+08:00",
       "latest": "2026-12-19",
       "matched_events": 10,
       "matched_players": 18,
@@ -68,7 +68,7 @@
         "ratio": 0.0
       },
       "count": 26,
-      "last_success": "2026-12-19T20:56:51+08:00",
+      "last_success": "2026-12-19T21:06:31+08:00",
       "latest": "2026-12-18",
       "matched_events": 26,
       "matched_players": 52,
@@ -82,24 +82,25 @@
       "unmatched": 0
     },
     "kba": {
-      "baseline": {},
-      "count": 55,
-      "last_success": null,
+      "baseline": {
+        "count": 163,
+        "ratio": 0.07975460122699386
+      },
+      "count": 163,
+      "last_success": "2026-12-19T21:06:31+08:00",
       "latest": "2026-12-23",
-      "matched_events": 55,
-      "matched_players": 58,
-      "player_names": 58,
+      "matched_events": 163,
+      "matched_players": 260,
+      "player_names": 274,
       "problems": [
-        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=10",
-        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=15",
-        "無法開啟網頁 https://www.baduk.or.kr/record/diary.asp?pageNo=5"
+        "13 筆棋手或賽事名稱待確認。"
       ],
       "progress": "2026-12-18",
       "severe": false,
       "since_failure": null,
       "stale_days": 7,
       "status": "warning",
-      "unmatched": 0
+      "unmatched": 13
     },
     "nihonkiin": {
       "baseline": {
@@ -107,7 +108,7 @@
         "ratio": 0.025454545454545455
       },
       "count": 275,
-      "last_success": "2026-12-19T20:56:51+08:00",
+      "last_success": "2026-12-19T21:06:31+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 511,
@@ -125,6 +126,123 @@
   },
   "status": "warning",
   "unmatched": [
+    {
+      "candidates": [],
+      "date": "2026-12-05",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "윤서율",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-05",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "박태준",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-05",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "김태헌",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-05",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "지유환",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-05",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "전종찬",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-06",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "박태준",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [
+        "2379",
+        "kba_10001185"
+      ],
+      "date": "2026-12-06",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "임경찬",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-06",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "심효준",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-06",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "심효준",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-06",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "김시황",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [
+        "2379",
+        "kba_10001185"
+      ],
+      "date": "2026-12-06",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "임경찬",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [
+        "2379",
+        "kba_10001185"
+      ],
+      "date": "2026-12-06",
+      "fetched_at": "2026-12-19T21:06:31+08:00",
+      "kind": "player",
+      "name": "임경찬",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
     {
       "candidates": [],
       "date": "2026-12-17",
