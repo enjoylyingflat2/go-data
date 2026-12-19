@@ -1,0 +1,81 @@
+{"id":"asian_games_go","name_en":"Go at the Asian Games","name_ja":"アジア競技大会囲碁競技","name_ko":"아시안 게임 바둑","name_zh_cn":"亚洲运动会围棋比赛","name_zh_tw":"亞洲運動會圍棋比賽","tier":"A+"}
+{"id":"asian_tv_cup","name_en":"Asian TV Cup","name_ja":"テレビ囲碁アジア選手権戦","name_ko":"TV 바둑 아시아 선수권대회","name_zh_cn":"亚洲杯电视围棋快棋赛","name_zh_tw":"亞洲盃電視圍棋快棋賽","tier":"A+"}
+{"id":"bailing_cup","name_en":"Bailing Cup","name_ja":"百霊杯世界囲碁オープン戦","name_ko":"백령배 세계바둑오픈전","name_zh_cn":"百灵杯世界围棋锦标赛","name_zh_tw":"百靈盃世界圍棋錦標賽","tier":"S"}
+{"id":"bc_card_cup","name_en":"BC Card Cup","name_ja":"BCカード杯世界囲碁選手権","name_ko":"BC카드배 월드 바둑 챔피언십","name_zh_cn":"BC信用卡杯世界围棋公开赛","name_zh_tw":"BC卡盃世界圍棋公開賽","tier":"S"}
+{"id":"beihai_xinyi_cup","name_en":"Beihai Xinyi Cup World Go Open","name_ja":"北海新繹杯世界囲碁オープン戦","name_ko":"북해신역배 세계바둑오픈전","name_zh_cn":"北海新绎杯世界围棋公开赛","name_zh_tw":"北海新繹盃世界圍棋公開賽","tier":"S"}
+{"id":"bingsheng_cup","name_en":"Bingsheng Cup World Women's Go Championship","name_ja":"穹窿山兵聖杯世界女子囲碁選手権","name_ko":"궁륭산 병성배 세계여자바둑대회","name_zh_cn":"穹窿山兵圣杯世界女子围棋锦标赛","name_zh_tw":"穹窿山兵聖盃世界女子圍棋錦標賽","tier":"A+"}
+{"id":"chunlan_cup","name_en":"Chunlan Cup","name_ja":"春蘭杯世界囲碁選手権","name_ko":"춘란배 세계바둑선수권대회","name_zh_cn":"春兰杯世界围棋锦标赛","name_zh_tw":"春蘭盃世界圍棋錦標賽","tier":"S"}
+{"id":"cn_agon_cup","name_en":"Chinese Agon Kiriyama Cup","name_ja":"阿含・桐山杯中国囲碁早碁オープン戦","name_ko":"아함동산배 중국바둑속기오픈전","name_zh_cn":"阿含·桐山杯中国围棋快棋公开赛","name_zh_tw":"阿含・桐山盃中國圍棋快棋公開賽","tier":"B"}
+{"id":"cn_changqi_cup","name_en":"Changqi Cup","name_ja":"倡棋杯中国プロ囲碁選手権戦","name_ko":"창기배 중국프로바둑선수권대회","name_zh_cn":"倡棋杯中国职业围棋锦标赛","name_zh_tw":"倡棋盃中國職業圍棋錦標賽","tier":"A"}
+{"id":"cn_daqishi","name_en":"Chinese Daqishi","name_ja":"湾区杯中国囲碁大棋士戦","name_ko":"만구배 중국바둑 대기사전","name_zh_cn":"湾区杯中国围棋大棋士赛","name_zh_tw":"灣區盃中國圍棋大棋士賽","tier":"A"}
+{"id":"cn_guoshou","name_en":"Chinese Guoshou","name_ja":"中国囲碁国手戦","name_ko":"중국 국수전","name_zh_cn":"中国围棋国手赛","name_zh_tw":"中國圍棋國手戰","tier":"A"}
+{"id":"cn_jianqiao_cup","name_en":"Jianqiao Cup Chinese Women's Open","name_ja":"建橋杯中国女子囲碁オープン戦","name_ko":"건교배 중국여자바둑오픈전","name_zh_cn":"建桥杯中国女子围棋公开赛","name_zh_tw":"建橋盃中國女子圍棋公開賽","tier":"B"}
+{"id":"cn_mingren","name_en":"Chinese Mingren","name_ja":"中国囲碁名人戦","name_ko":"중국 명인전","name_zh_cn":"中国围棋名人战","name_zh_tw":"中國圍棋名人戰","tier":"A"}
+{"id":"cn_qisheng","name_en":"Chinese Qisheng","name_ja":"中国囲碁棋聖戦","name_ko":"중국 기성전","name_zh_cn":"中国围棋棋圣战","name_zh_tw":"中國圍棋棋聖戰","tier":"A"}
+{"id":"cn_ryusei","name_en":"Chinese Ryusei","name_ja":"中国囲碁竜星戦","name_ko":"중국 용성전","name_zh_cn":"中国围棋龙星战","name_zh_tw":"中國圍棋龍星戰","tier":"B"}
+{"id":"cn_tianyuan","name_en":"Chinese Tianyuan","name_ja":"中国囲碁天元戦","name_ko":"중국 천원전","name_zh_cn":"中国围棋天元战","name_zh_tw":"中國圍棋天元戰","tier":"A"}
+{"id":"cn_wangzhongwang","name_en":"Chinese King of Kings","name_ja":"嵊州杯中国囲碁王中王争覇戦","name_ko":"승주배 중국바둑 왕중왕전","name_zh_cn":"嵊州杯中国围棋王中王争霸赛","name_zh_tw":"嵊州盃中國圍棋王中王爭霸賽","tier":"A"}
+{"id":"cn_weifu_cup","name_en":"Weifu Fangkai Cup","name_ja":"威孚房開杯中国囲碁棋王争覇戦","name_ko":"위부방개배 중국바둑기왕쟁패전","name_zh_cn":"威孚房开杯中国围棋棋王争霸赛","name_zh_tw":"威孚房開盃中國圍棋棋王爭霸賽","tier":"B"}
+{"id":"cn_weijia","name_en":"Chinese Weiqi League (Jia League)","name_ja":"中国囲碁甲級リーグ","name_ko":"중국 갑조리그","name_zh_cn":"中国围棋甲级联赛","name_zh_tw":"中國圍棋甲級聯賽","tier":"C"}
+{"id":"cn_women_weijia","name_en":"Chinese Women's Weiqi League","name_ja":"中国女子囲碁甲級リーグ","name_ko":"중국 여자갑조리그","name_zh_cn":"中国女子围棋甲级联赛","name_zh_tw":"中國女子圍棋甲級聯賽","tier":"C"}
+{"id":"fujitsu_cup","name_en":"Fujitsu Cup","name_ja":"世界囲碁選手権富士通杯","name_ko":"후지쓰배 세계바둑선수권대회","name_zh_cn":"富士通杯世界职业围棋锦标赛","name_zh_tw":"富士通盃世界職業圍棋錦標賽","tier":"S"}
+{"id":"huanglongshi_cup","name_en":"Huanglongshi Cup","name_ja":"黄龍士杯世界女子囲碁戦","name_ko":"황룡사배 세계여자바둑대회","name_zh_cn":"黄龙士杯世界女子围棋赛","name_zh_tw":"黃龍士盃世界女子圍棋賽","tier":"A+"}
+{"id":"ibk_world_women_masters","name_en":"IBK Cup World Women's Go Masters","name_ja":"IBK企業銀行杯女子囲碁世界マスターズ","name_ko":"IBK기업은행배 여자바둑 세계 마스터스","name_zh_cn":"IBK企业银行杯世界女子围棋大师赛","name_zh_tw":"IBK企業銀行盃女子圍棋世界大師賽","tier":"A+"}
+{"id":"ing_cup","name_en":"Ing Cup","name_ja":"応氏杯世界プロ囲碁選手権戦","name_ko":"응씨배 세계프로바둑선수권대회","name_zh_cn":"应氏杯世界职业围棋锦标赛","name_zh_tw":"應氏盃世界職業圍棋錦標賽","tier":"S"}
+{"id":"jeonggwanjang_cup","name_en":"Jeonggwanjang Cup","name_ja":"正官庄杯世界女子囲碁最強戦","name_ko":"정관장배 세계여자바둑최강전","name_zh_cn":"正官庄杯世界女子围棋擂台赛","name_zh_tw":"正官庄盃世界女子圍棋最強戰","tier":"A+"}
+{"id":"jp_agon_cup","name_en":"Japanese Agon Kiriyama Cup","name_ja":"阿含・桐山杯全日本早碁オープン戦","name_ko":"아함동산배 전일본속기오픈전","name_zh_cn":"阿含·桐山杯全日本快棋公开赛","name_zh_tw":"阿含・桐山盃全日本快棋公開賽","tier":"B"}
+{"id":"jp_gosei","name_en":"Japanese Gosei","name_ja":"碁聖戦","name_ko":"일본 기성전(碁聖)","name_zh_cn":"日本碁圣战","name_zh_tw":"日本碁聖戰","tier":"A"}
+{"id":"jp_honinbo","name_en":"Japanese Honinbo","name_ja":"本因坊戦","name_ko":"일본 본인방전","name_zh_cn":"日本本因坊战","name_zh_tw":"日本本因坊戰","tier":"A"}
+{"id":"jp_judan","name_en":"Japanese Judan","name_ja":"十段戦","name_ko":"일본 십단전","name_zh_cn":"日本十段战","name_zh_tw":"日本十段戰","tier":"A"}
+{"id":"jp_kisei","name_en":"Japanese Kisei","name_ja":"棋聖戦","name_ko":"일본 기성전","name_zh_cn":"日本棋圣战","name_zh_tw":"日本棋聖戰","tier":"A"}
+{"id":"jp_meijin","name_en":"Japanese Meijin","name_ja":"名人戦","name_ko":"일본 명인전","name_zh_cn":"日本名人战","name_zh_tw":"日本名人戰","tier":"A"}
+{"id":"jp_nhk_cup","name_en":"NHK Cup","name_ja":"NHK杯テレビ囲碁トーナメント","name_ko":"NHK배 TV 바둑 토너먼트","name_zh_cn":"NHK杯电视围棋淘汰赛","name_zh_tw":"NHK盃電視圍棋淘汰賽","tier":"B"}
+{"id":"jp_oza","name_en":"Japanese Oza","name_ja":"王座戦","name_ko":"일본 왕좌전","name_zh_cn":"日本王座战","name_zh_tw":"日本王座戰","tier":"A"}
+{"id":"jp_ryusei","name_en":"Japanese Ryusei","name_ja":"竜星戦","name_ko":"일본 용성전","name_zh_cn":"日本龙星战","name_zh_tw":"日本龍星戰","tier":"B"}
+{"id":"jp_tengen","name_en":"Japanese Tengen","name_ja":"天元戦","name_ko":"일본 천원전","name_zh_cn":"日本天元战","name_zh_tw":"日本天元戰","tier":"A"}
+{"id":"jp_women_honinbo","name_en":"Japanese Women's Honinbo","name_ja":"女流本因坊戦","name_ko":"일본 여류본인방전","name_zh_cn":"日本女流本因坊战","name_zh_tw":"日本女流本因坊戰","tier":"B"}
+{"id":"jp_women_kisei","name_en":"Japanese Women's Kisei","name_ja":"ドコモ杯女流棋聖戦","name_ko":"일본 여류기성전","name_zh_cn":"日本女流棋圣战","name_zh_tw":"日本女流棋聖戰","tier":"B"}
+{"id":"kr_gs_caltex_cup","name_en":"GS Caltex Cup","name_ja":"GSカルテックス杯プロ棋戦","name_ko":"GS칼텍스배 프로기전","name_zh_cn":"韩国GS加德士杯","name_zh_tw":"GS加德士盃職業圍棋賽","tier":"A"}
+{"id":"kr_hana_bank_cup","name_en":"Hana Bank Cup","name_ja":"ハナ銀行杯","name_ko":"하나은행 바둑 SUPER MATCH","name_zh_cn":"韩亚银行杯","name_zh_tw":"韓亞銀行盃","tier":"A"}
+{"id":"kr_kb_league","name_en":"KB Baduk League","name_ja":"KB国民銀行韓国囲碁リーグ","name_ko":"KB국민은행 바둑리그","name_zh_cn":"韩国围棋联赛","name_zh_tw":"KB國民銀行韓國圍棋聯賽","tier":"C"}
+{"id":"kr_kbs_cup","name_en":"KBS Cup","name_ja":"KBS杯囲碁王戦","name_ko":"KBS 바둑왕전","name_zh_cn":"KBS围棋王战","name_zh_tw":"KBS圍棋王戰","tier":"B"}
+{"id":"kr_maxim_cup","name_en":"Maxim Cup","name_ja":"マキシムコーヒー杯入神最強戦","name_ko":"맥심커피배 입신최강전","name_zh_cn":"韩国麦馨杯九段最强战","name_zh_tw":"麥馨盃入神最強戰","tier":"A"}
+{"id":"kr_myungin","name_en":"Korean Myungin","name_ja":"韓国名人戦","name_ko":"SG배 한국일보 명인전","name_zh_cn":"韩国名人战","name_zh_tw":"韓國名人戰","tier":"A"}
+{"id":"kr_ryusei","name_en":"Korean Ryusei","name_ja":"韓国竜星戦","name_ko":"용성전","name_zh_cn":"韩国龙星战","name_zh_tw":"韓國龍星戰","tier":"B"}
+{"id":"kr_supreme_player","name_en":"Sopalkosanol Supreme Player","name_ja":"ソパルコサノル最高棋士決定戦","name_ko":"쏘팔코사놀 최고기사 결정전","name_zh_cn":"韩国最高棋士决定战","name_zh_tw":"韓國最高棋士決定戰","tier":"A"}
+{"id":"kr_women_guksu","name_en":"Korean Women's Guksu","name_ja":"韓国女子国手戦","name_ko":"하림배 프로여자국수전","name_zh_cn":"韩国女子国手战","name_zh_tw":"韓國女子國手戰","tier":"B"}
+{"id":"kr_women_kisei","name_en":"Korean Women's Kisei","name_ja":"韓国女子棋聖戦","name_ko":"해성 여자기성전","name_zh_cn":"韩国女子棋圣战","name_zh_tw":"韓國女子棋聖戰","tier":"B"}
+{"id":"kr_women_league","name_en":"Korean Women's Baduk League","name_ja":"韓国女子囲碁リーグ","name_ko":"NH농협은행 한국여자바둑리그","name_zh_cn":"韩国女子围棋联赛","name_zh_tw":"韓國女子圍棋聯賽","tier":"C"}
+{"id":"kuksu_mountains_cup","name_en":"Kuksu Mountains International Baduk Championship","name_ja":"国手山脈杯国際囲碁大会","name_ko":"국수산맥 국제바둑대회","name_zh_cn":"国手山脉杯国际围棋赛","name_zh_tw":"國手山脈盃國際圍棋賽","tier":"A+"}
+{"id":"lg_cup","name_en":"LG Cup","name_ja":"LG杯朝鮮日報棋王戦","name_ko":"LG배 조선일보 기왕전","name_zh_cn":"LG杯世界围棋棋王战","name_zh_tw":"LG盃世界圍棋棋王戰","tier":"S"}
+{"id":"mlily_cup","name_en":"MLily Cup","name_ja":"MLILY夢百合杯世界囲碁オープン戦","name_ko":"몽백합배 세계바둑오픈전","name_zh_cn":"梦百合杯世界围棋公开赛","name_zh_tw":"夢百合盃世界圍棋公開賽","tier":"S"}
+{"id":"nanyang_cup","name_en":"Nanyang Cup World Go Masters","name_ja":"南洋杯ワールド囲碁マスターズ","name_ko":"난양배 월드 바둑 마스터스","name_zh_cn":"南洋杯世界围棋大师赛","name_zh_tw":"南洋盃世界圍棋大師賽","tier":"S"}
+{"id":"nongshim_baishanshui_cup","name_en":"Nongshim Baishanshui Cup World Senior Go Championship","name_ja":"農心白山水杯世界囲碁シニア最強戦","name_ko":"농심 백산수배 세계바둑시니어최강전","name_zh_cn":"农心白山水杯世界围棋元老最强战","name_zh_tw":"農心白山水盃世界圍棋元老最強戰","tier":"A+"}
+{"id":"nongshim_cup","name_en":"Nongshim Cup","name_ja":"農心辛ラーメン杯世界囲碁最強戦","name_ko":"농심 신라면배 세계바둑최강전","name_zh_cn":"农心辛拉面杯世界围棋团体锦标赛","name_zh_tw":"農心辛拉麵盃世界圍棋最強戰","tier":"A+"}
+{"id":"quzhou_lanke_cup","name_en":"Quzhou-Lanke Cup World Go Open","name_ja":"衢州爛柯杯世界囲碁オープン戦","name_ko":"취저우 란커배 세계바둑오픈전","name_zh_cn":"衢州烂柯杯世界围棋公开赛","name_zh_tw":"衢州爛柯盃世界圍棋公開賽","tier":"S"}
+{"id":"samsung_cup","name_en":"Samsung Cup","name_ja":"三星火災杯世界囲碁マスターズ","name_ko":"삼성화재배 월드 바둑마스터스","name_zh_cn":"三星车险杯世界围棋大师赛","name_zh_tw":"三星火災盃世界圍棋大師賽","tier":"S"}
+{"id":"senko_cup_world_women","name_en":"SENKO Cup World Go Women's Championship","name_ja":"SENKO CUPワールド碁女流最強戦","name_ko":"센코컵 월드바둑여류최강전","name_zh_cn":"扇兴杯世界女子围棋最强战","name_zh_tw":"扇興盃世界女子圍棋最強戰","tier":"A+"}
+{"id":"shinhan_world_kiseon","name_en":"Shinhan Bank World Kiseon Championship","name_ja":"新韓銀行世界棋仙戦","name_ko":"신한은행 세계 기선전","name_zh_cn":"新韩银行世界棋仙战","name_zh_tw":"新韓銀行世界棋仙戰","tier":"S"}
+{"id":"tianfu_cup","name_en":"Tianfu Cup","name_ja":"天府杯世界囲碁プロ選手権戦","name_ko":"천부배 세계바둑프로선수권대회","name_zh_cn":"天府杯世界职业围棋锦标赛","name_zh_tw":"天府盃世界職業圍棋錦標賽","tier":"S"}
+{"id":"tong_yang_cup","name_en":"Tong Yang Securities Cup","name_ja":"東洋証券杯世界囲碁選手権戦","name_ko":"동양증권배 세계바둑선수권대회","name_zh_cn":"东洋证券杯世界围棋锦标赛","name_zh_tw":"東洋證券盃世界圍棋錦標賽","tier":"S"}
+{"id":"toyota_denso_cup","name_en":"Toyota & Denso Cup World Go Oza","name_ja":"トヨタ&デンソー杯囲碁世界王座戦","name_ko":"도요타 덴소배 세계바둑왕좌전","name_zh_cn":"丰田杯世界围棋王座战","name_zh_tw":"豐田盃世界圍棋王座戰","tier":"S"}
+{"id":"tw_fast_championship","name_en":"Taiwan Fast Go Championship","name_ja":"台湾早碁争覇戦","name_ko":"대만 속기쟁패전","name_zh_cn":"台湾快棋争霸战","name_zh_tw":"台灣快棋爭霸戰","tier":"B"}
+{"id":"tw_gosei","name_en":"Taiwan Zhonghuan Gosei","name_ja":"中環碁聖戦","name_ko":"대만 중환기성전","name_zh_cn":"台湾中环碁圣赛","name_zh_tw":"中環碁聖賽","tier":"A"}
+{"id":"tw_guoshou","name_en":"Taiwan Guoshou","name_ja":"台湾国手戦","name_ko":"대만 국수전","name_zh_cn":"台湾中环国手赛","name_zh_tw":"中環國手賽","tier":"A"}
+{"id":"tw_haifeng_cup","name_en":"Haifeng Cup","name_ja":"海峰杯プロ囲碁戦","name_ko":"해봉배 프로바둑대회","name_zh_cn":"台湾海峰杯职业围棋赛","name_zh_tw":"海峰盃職業圍棋賽","tier":"A"}
+{"id":"tw_jianqiao_women","name_en":"Taiwan Women's Strongest","name_ja":"健喬杯女子囲碁最強戦","name_ko":"대만 건교배 여자바둑최강전","name_zh_cn":"台湾健乔杯女子围棋最强战","name_zh_tw":"健喬盃女子圍棋最強戰","tier":"B"}
+{"id":"tw_judan","name_en":"Taiwan UMC/Youshi Judan","name_ja":"友士杯十段戦","name_ko":"대만 우사배 십단전","name_zh_cn":"台湾友士杯十段赛","name_zh_tw":"友士盃十段賽","tier":"A"}
+{"id":"tw_meijin","name_en":"Taiwan Meijin","name_ja":"台湾名人戦","name_ko":"대만 명인전","name_zh_cn":"台湾名人冠军赛","name_zh_tw":"台灣名人賽（名人冠軍賽）","tier":"A"}
+{"id":"tw_qiwang","name_en":"Taiwan Qiwang","name_ja":"台湾棋王戦","name_ko":"대만 기왕전","name_zh_cn":"台湾棋王赛","name_zh_tw":"台灣棋王賽","tier":"A"}
+{"id":"tw_ryusei","name_en":"Taiwan Ryusei","name_ja":"台湾竜星戦","name_ko":"대만 용성전","name_zh_cn":"台湾龙星赛","name_zh_tw":"台灣龍星賽","tier":"B"}
+{"id":"tw_tianyuan","name_en":"Taiwan Tianyuan","name_ja":"台湾天元戦","name_ko":"대만 천원전","name_zh_cn":"台湾中环天元赛","name_zh_tw":"中環天元賽","tier":"A"}
+{"id":"tw_women_meijin","name_en":"Taiwan Women's Meijin","name_ja":"台湾女子名人戦","name_ko":"대만 여자명인전","name_zh_cn":"台湾大森杯女子名人赛","name_zh_tw":"大森盃女子名人賽","tier":"B"}
+{"id":"tw_xinrenwang","name_en":"Taiwan Xinrenwang","name_ja":"台湾新人王戦","name_ko":"대만 신인왕전","name_zh_cn":"台湾环旭新人王赛","name_zh_tw":"環旭新人王賽","tier":"B"}
+{"id":"tw_xuanle_cup","name_en":"Xuanle Cup","name_ja":"玄楽杯プロ囲碁戦","name_ko":"현락배 프로바둑대회","name_zh_cn":"玄乐杯职业围棋赛","name_zh_tw":"玄樂盃職業圍棋賽","tier":"A"}
+{"id":"world_pair_go","name_en":"World Pair Go Championship","name_ja":"世界ペア碁最強位戦","name_ko":"세계 페어바둑 최강위전","name_zh_cn":"世界双人围棋最强战","name_zh_tw":"世界雙人圍棋最強戰","tier":"A+"}
+{"id":"world_preliminaries","name_en":"World Major Preliminaries & National Qualifiers","name_ja":"世界棋戦予選","name_ko":"세계대회 통합예선 및 국내선발전","name_zh_cn":"世界大赛统合预选／各国代表选拔赛","name_zh_tw":"世界大賽統合預選／各國代表選拔賽","tier":"C"}
+{"id":"world_supreme_player","name_en":"World Supreme Player Championship","name_ja":"世界最高棋士決定戦","name_ko":"쏘팔코사놀 세계 최고기사 결정전","name_zh_cn":"世界最高棋士决定战","name_zh_tw":"世界最高棋士決定戰","tier":"S"}
+{"id":"wu_qingyuan_cup","name_en":"Wu Qingyuan Cup World Women's Go Championship","name_ja":"呉清源杯世界女子囲碁選手権","name_ko":"오청원배 세계여자바둑대회","name_zh_cn":"吴清源杯世界女子围棋锦标赛","name_zh_tw":"吳清源盃世界女子圍棋賽","tier":"A+"}
+{"id":"xinao_cup","name_en":"Xin'ao Cup","name_ja":"新奥杯世界囲碁オープン戦","name_ko":"신아오배 세계바둑오픈전","name_zh_cn":"新奥杯世界围棋公开赛","name_zh_tw":"新奧盃世界圍棋公開賽","tier":"S"}
+{"id":"yangming_cup","name_en":"Yangming Cup Invitational","name_ja":"陽明杯・北極熊中日韓囲碁エリート招待戦","name_ko":"양명배 한중일 바둑 엘리트 초청전","name_zh_cn":"阳明杯·北极熊中日韩围棋精英邀请赛","name_zh_tw":"陽明盃・北極熊中日韓圍棋精英邀請賽","tier":"A+"}
+{"id":"zhonghuan_cup","name_en":"Zhonghuan Cup","name_ja":"中環杯世界囲碁選手権戦","name_ko":"중환배 세계바둑선수권대회","name_zh_cn":"中环杯世界围棋锦标赛","name_zh_tw":"中環盃世界圍棋錦標賽","tier":"S"}

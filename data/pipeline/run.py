@@ -1,0 +1,265 @@
+"""Daily schedule import. Run from any directory with Python 3.12+."""
+import argparse
+import json
+import sqlite3
+from collections import defaultdict
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+import fox_monthly
+import fox_news
+import goratings
+import haifong
+import nihonkiin
+from common import Reader
+from merge import key_for, reconcile
+from registry import HERE, ROOT, Registry, dump
+
+SOURCES = {"nihonkiin": nihonkiin, "haifong": haifong, "fox_monthly": fox_monthly, "fox_news": fox_news}
+LIMITS = {"nihonkiin": 8, "haifong": 14, "fox_monthly": 7, "fox_news": 10, "goratings": 5}
+TAIPEI = timezone(timedelta(hours=8))
+
+
+def load_lines(path):
+    return [json.loads(s) for s in path.read_text(encoding="utf8").splitlines()] if path.exists() else []
+
+
+def write(path, lines):
+    content = ("\n".join(lines) + "\n").encode()
+    if not path.exists() or path.read_bytes() != content:
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(content)
+        tmp.replace(path)
+
+
+def collect(adapter, reader, today):
+    rows, errors = [], []
+    try:
+        for url, page in adapter.fetch(reader):
+            if page is None:
+                errors.append(f"無法開啟文章 {url}")
+                continue
+            try:
+                batch = [dict(r, url=url, source=adapter.__name__) for r in adapter.parse(page, today)]
+                rows.extend(batch)
+            except Exception:
+                errors.append(f"無法讀取比賽欄位，請查看原文 {url}")
+    except Exception:
+        errors.append("未能讀取來源網頁，請檢查網站是否可開啟。")
+    return rows, errors
+
+
+def assess(source, today, at, previous, count, latest, unmatched, problems, progress=None):
+    limit = LIMITS[source]
+    last = previous.get("last_success")
+    ratio = unmatched / max(count, 1)
+    base = previous.get("baseline", {})
+    if not count:
+        problems.append("本次沒有讀到資料，保留上次紀錄。")
+    if count and count < base.get("count", 0) * 0.5:
+        problems.append(f"筆數從 {base['count']} 降到 {count}，不到上次的一半。")
+    if count and ratio > base.get("ratio", ratio) + 0.2:
+        problems.append("無法確認的比例比上次增加超過 20 個百分點。")
+    if latest and previous.get("latest") and latest < previous["latest"]:
+        problems.append("最新日期比上次早，請確認來源是否還在更新。")
+    latest = max(latest or "", previous.get("latest") or "") or None
+    if not problems:
+        last = at
+        base = {"count": count, "ratio": ratio}
+    progress = progress or previous.get("progress") or latest
+    age = (today - date.fromisoformat(progress)).days if progress else None
+    if age is not None and age > limit:
+        problems.append(f"資料已超過 {limit} 天沒有新進度。")
+    if unmatched:
+        problems.append(f"{unmatched} 筆棋手或賽事名稱待確認。")
+    since_failure = None if count else previous.get("since_failure") or at
+    failed_days = (today - date.fromisoformat(since_failure[:10])).days if since_failure else 0
+    stale = (age is not None and age > limit) or failed_days > limit
+    severe = (source == "nihonkiin" and (not count or stale)) or (age is not None and age > 2 * limit) or failed_days > limit
+    if failed_days > limit:
+        problems.append("已超過預定更新時間。")
+    return dict(count=count, latest=latest, last_success=last, unmatched=unmatched, problems=problems,
+                progress=progress, since_failure=since_failure,
+                stale_days=limit, status="stale" if stale else "error" if not count else "warning" if problems else "ok",
+                baseline=base, severe=bool(severe))
+
+
+def identity(row):
+    return dump({k: v for k, v in row.items() if k != "fetched_at"})
+
+
+def overdue_results(games, today):
+    # A healthy HTTP feed can still leave a whole world championship round without scores.
+    grouped = defaultdict(list)
+    for g in games:
+        age = (today - date.fromisoformat(g["date"])).days
+        if g["tier"] == "S" and age >= 2:
+            grouped[(g["date"], g["event_id"], g["round"])].append(g)
+    overdue = []
+    for (day, event, stage), group in grouped.items():
+        pending = [g for g in group if g["status"] == "scheduled"]
+        if pending:
+            overdue.append(dict(date=day, event_id=event, name=group[0]["name"], round=stage,
+                                count=len(pending), severe=len(pending) == len(group)
+                                and (today - date.fromisoformat(day)).days >= 3))
+    return overdue
+
+
+def persist_db(db, history, state):
+    db.executemany("INSERT INTO runs VALUES(?,?,?)", [(h["at"], h["status"], dump(h)) for h in history])
+    db.commit()
+    with sqlite3.connect(state / "schedule.sqlite") as target:
+        db.backup(target)
+    target.close()
+    db.close()
+
+
+def rebuild(state):
+    history = load_lines(state / "runs.jsonl")
+    if not history:
+        raise ValueError("Missing run history")
+    db = sqlite3.connect(":memory:")
+    db.executescript((HERE / "schema.sql").read_text(encoding="utf8"))
+    rows, ratings = split(load_lines(state / "observations.jsonl"))
+    reconcile(db, Registry(db), rows, ratings, date.fromisoformat(history[-1]["at"][:10]))
+    persist_db(db, history, state)
+
+
+def split(observations):
+    rows, ratings = [], []
+    for row in observations:
+        (ratings if row["source"] == "goratings" else rows).append(row)
+    return sorted(rows, key=lambda r: (r["date"], r["source"], identity(r))), sorted(ratings, key=identity)
+
+
+def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=False):
+    at = at or ("2026-12-19T18:03:00+08:00" if samples else datetime.now(TAIPEI).isoformat(timespec="seconds"))
+    today = date.fromisoformat(at[:10])
+    since = (today - timedelta(days=90)).isoformat()
+    state.mkdir(exist_ok=True, parents=True)
+    out.mkdir(exist_ok=True, parents=True)
+    history = load_lines(state / "runs.jsonl")
+    if history and not samples and history[-1].get("offline"):
+        history = []
+    if history and samples and not history[-1].get("offline"):
+        raise ValueError("Use separate --state and --out paths for replay over live data.")
+    if history and history[-1]["at"] > at:
+        raise ValueError("State is newer than the selected run. Use a separate --state and --out for replay.")
+    history = [h for h in history if since <= h["at"] < at]
+    prior = history[-1]["sources"] if history else {}
+    saved = {identity(r): r for r in (load_lines(state / "observations.jsonl") if history else [])
+             if (r.get("end") or r["date"]) >= since and r["fetched_at"] < at}
+    reader = Reader(samples)
+    db = sqlite3.connect(":memory:")
+    db.executescript((HERE / "schema.sql").read_text(encoding="utf8"))
+    reg = Registry(db)
+    metrics = {}
+
+    def retain(rows):
+        for row in rows:
+            saved.setdefault(identity(row), dict(**row, fetched_at=at))
+
+    for source, adapter in SOURCES.items():
+        rows, problems = collect(adapter, reader, today)
+        valid = []
+        for r in rows:
+            start = date.fromisoformat(r["date"])
+            end = date.fromisoformat(r["end"]) if r["end"] else start
+            if (end < start or start.isoformat() < since or (end - today).days > 90
+                    or (r["winner"] is not None and start > today)):
+                problems.append(f"日期異常，略過 {r['date']} 的資料。")
+            else:
+                valid.append(r)
+        resolved = [reg.resolve(row) for row in valid]
+        missing = sum(bool(issues) for _, _, issues in resolved)
+        latest = max((r["end"] or r["date"] for r in valid), default=None)
+        progress = latest
+        if source == "nihonkiin":
+            progress = max((r["date"] for r in valid if r["winner"] is not None), default=None)
+            if valid and not progress:
+                problems.append("日本棋院只剩預告，沒有讀到任何賽果。")
+        metrics[source] = assess(source, today, at, prior.get(source, {}), len(valid), latest,
+                                 missing, sorted(set(problems)), progress)
+        metrics[source].update(player_names=sum(bool(n) for r in valid for n in r["pair"]),
+                               matched_players=sum(bool(pid) for _, pair, _ in resolved for pid in pair),
+                               matched_events=sum(bool(tid) for tid, _, _ in resolved))
+        # Empty slots are a count for a round. Replace that count only after a successful refresh.
+        if source == "nihonkiin" and metrics[source]["last_success"] == at:
+            covered = {r["date"] for r in valid}
+            current = {identity(r) for r in valid}
+            for k, r in list(saved.items()):
+                if r["source"] == source and r["slot"] and r["date"] in covered and k not in current:
+                    del saved[k]
+        retain(valid)
+
+    rows, _ = split(saved.values())
+    pairs = set()
+    for r in rows:
+        _, pair, missing = reg.resolve(r)
+        if not missing and all(pair):
+            pairs.add(key_for(r["date"], pair))
+    errors = []
+    intraday = intraday and bool(prior.get("goratings"))   # the rating history is only built once a day
+    try:
+        games = [] if intraday else goratings.fetch()
+        latest = max((g[0] for g in games), default=None)
+        if latest and date.fromisoformat(latest) > today:
+            raise ValueError("Future GoRatings result")
+        retain(list(goratings.parse(games, since, pairs)))
+    except Exception:
+        games, latest = [], None
+        errors.append("戰績檔無法讀取或日期異常，暫時無法核對新結果。")
+    if intraday:
+        metrics["goratings"] = dict(prior["goratings"])
+    else:
+        metrics["goratings"] = assess("goratings", today, at, prior.get("goratings", {}),
+                                      len(games), latest, 0, errors, latest)
+    ratings = [saved[k] for k in sorted(saved) if saved[k]["source"] == "goratings"]
+    live, missing, conflicts, checked, ambiguous = reconcile(db, reg, rows, ratings, today)
+    live["updated"] = at
+    live["latest_result"] = max((g["date"] for g in live["games"] if g["winner"]), default=None)
+    metrics["goratings"].update(checked=checked, ambiguous=ambiguous)
+    if ambiguous:
+        metrics["goratings"]["problems"].append(f"有 {ambiguous} 筆同日重複交手，無法判定是哪一盤。")
+    for conflict in conflicts:
+        for source in {c["source"] for c in conflict["claims"]}:
+            metrics[source]["problems"].append(f"{conflict['date']} {'、'.join(conflict['players'])} 的紀錄不一致。")
+    for m in metrics.values():
+        if m["problems"] and m["status"] == "ok":
+            m["status"] = "warning"
+    overdue = overdue_results(live["games"], today)
+    severe = any(g["severe"] for g in overdue) or any(m["severe"] for m in metrics.values()) or sum(
+        metrics[s]["status"] in ("error", "stale") for s in SOURCES) >= 2 or not live["games"]
+    warning = overdue or missing or any(m["problems"] for m in metrics.values())
+    status = "error" if severe else "warning" if warning else "ok"
+    summary = dict(at=at, status=status, sources=metrics, offline=bool(samples))
+    health = dict(**summary, unmatched=missing, conflicts=conflicts, overdue=overdue)
+    history.append(summary)
+    persist_db(db, history, state)
+    write(state / "observations.jsonl", [dump(saved[k]) for k in sorted(saved)])
+    write(state / "runs.jsonl", [dump(h) for h in history])
+    write(out / "live_schedule.json", [json.dumps(live, ensure_ascii=False, sort_keys=True, indent=2)])
+    write(out / "health.json", [json.dumps(health, ensure_ascii=False, sort_keys=True, indent=2)])
+    return health
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--rebuild", action="store_true", help="Recreate SQLite from text only.")
+    parser.add_argument("--samples", type=Path, help="Read fixture HTML only, anchored at 2026-12-19.")
+    parser.add_argument("--state", type=Path, default=HERE / "state")
+    parser.add_argument("--out", type=Path, default=ROOT / "out")
+    parser.add_argument("--intraday", action="store_true",
+                        help="Refresh schedules only; keep the rating check of the last daily run.")
+    args = parser.parse_args()
+    if args.rebuild:
+        rebuild(args.state)
+        raise SystemExit(0)
+    del args.rebuild
+    health = run(**vars(args))
+    for name, info in health["sources"].items():
+        print(name, info["status"], info["count"], info["latest"], *info["problems"])
+    for g in health["overdue"]:
+        print("Missing scores:", g["date"], g["name"], g["round"], g["count"])
+    print("Schedule:", health["status"])
+    raise SystemExit(2 if health["status"] == "error" else 0)

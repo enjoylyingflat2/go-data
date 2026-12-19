@@ -56,6 +56,9 @@ if __name__ == "__main__":
                    titles(json.loads(h.read_text(encoding="utf-8")) if h.exists() else None), titles(prev("honors.json")))
     print(f"newest game {old and old['latest']} -> {new['latest']}, games {old and old['games']} -> {new['games']}, "
           f"listed {old and old['listed']} -> {new['listed']}, pages downloaded {crawl.get('downloaded')}/{crawl.get('fetched')}")
+    # A sudden growth is usually the source adding old games (2026-12-19: +24,000, mostly Taiwanese events). Real, but worth a look.
+    if old and new["games"] > old["games"] * 1.005 + 200:
+        print(f"::warning::{new['games'] - old['games']} more games than last time: the source probably added older ones; rankings may move")
     for b in bad:
         print("::error::" + b)
     sys.exit(1 if bad else 0)

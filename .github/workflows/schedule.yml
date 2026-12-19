@@ -1,0 +1,45 @@
+# Light refresh of schedules and results between the daily runs (about a minute, no rating work).
+name: schedule
+on:
+  schedule:
+    - cron: "15 1,4,7,10,13,16 * * *"   # 09:15, 12:15, 15:15, 18:15, 21:15, 00:15 Taiwan time
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: data-${{ github.ref }}   # shared with daily.yml: never two writers at once
+  cancel-in-progress: false
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests opencc-python-reimplemented
+      - name: Collect schedules
+        id: schedule
+        shell: bash
+        run: |
+          code=0
+          python -X utf8 data/pipeline/run.py --intraday || code=$?
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Commit
+        if: ${{ github.ref == 'refs/heads/main' }}
+        env:
+          HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        shell: bash
+        run: |
+          git config user.name "go-data-bot"
+          git config user.email "go-data-bot@users.noreply.github.com"
+          git add -- out/live_schedule.json out/health.json data/pipeline/state/observations.jsonl data/pipeline/state/runs.jsonl
+          git diff --cached --quiet || git commit -m "data: schedule refresh $(date -u +%FT%H:%MZ)"
+          git push
+          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; fi
+      - name: Report a serious schedule problem
+        if: ${{ steps.schedule.outputs.code == '2' }}
+        run: |
+          echo "::error::Schedule checks failed. See out/health.json and /status/."
+          exit 2

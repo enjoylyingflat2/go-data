@@ -3,3 +3,6 @@ __pycache__/
 *.log
 data/work/games.json
 data/work/build_log.txt
+
+*.sqlite*
+*.tmp

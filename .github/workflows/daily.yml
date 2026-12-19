@@ -8,11 +8,11 @@ on:
     - cron: "30 20 * * *"   # 04:30 Taiwan time every day
   workflow_dispatch: {}
   push:                     # a changed pipeline is tried out at once; only main publishes
-    paths: ["data/scripts/**", ".github/workflows/daily.yml"]
+    paths: ["data/scripts/**", "data/pipeline/*", ".github/workflows/daily.yml"]
 permissions:
   contents: write
 concurrency:
-  group: daily-data-${{ github.ref }}
+  group: data-${{ github.ref }}   # shared with schedule.yml: never two writers at once
   cancel-in-progress: false
 jobs:
   update:
@@ -38,6 +38,56 @@ jobs:
       - name: Check before publishing (new games really arrived, nothing shrank)
         env: { GO_OUT: out }
         run: python -X utf8 data/scripts/check_update.py
+      - name: Collect schedules and check results
+        id: schedule
+        if: ${{ !cancelled() }}
+        env:
+          RATINGS_OK: ${{ job.status == 'success' }}
+        shell: bash
+        run: |
+          code=0
+          if [ "$RATINGS_OK" = "true" ]; then
+            python -X utf8 data/pipeline/run.py || code=$?
+          else
+            # Never publish failed rating builds. Use the last committed names without new GoRatings games.
+            backup="$(mktemp -d)"
+            git archive HEAD data/master data/pipeline | tar -xf - -C "$backup"
+            python -X utf8 "$backup/data/pipeline/run.py" --state "$GITHUB_WORKSPACE/data/pipeline/state" --out "$GITHUB_WORKSPACE/out" || code=$?
+          fi
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+          python - "$code" <<'PY'
+          import json
+          import os
+          import sys
+          from pathlib import Path
+          health = json.loads(Path("out/health.json").read_text(encoding="utf8"))
+          live = json.loads(Path("out/live_schedule.json").read_text(encoding="utf8"))
+          assert live["updated"] == health["at"] and not health["offline"]
+          assert int(sys.argv[1]) == (2 if health["status"] == "error" else 0)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              print("## Schedule", health["status"], file=summary)
+              for name, s in health["sources"].items():
+                  print(f"- {name} — {s['status']}, {s['count']} rows, {s['unmatched']} unresolved", file=summary)
+              for g in health["overdue"]:
+                  print(f"- Missing scores for {g['event_id']} on {g['date']}", file=summary)
+          PY
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          git add -- data/pipeline/state/observations.jsonl data/pipeline/state/runs.jsonl
+
+      # On a previous failure the normal Commit and Pages steps will be skipped.
+      - name: Publish only schedules when the ratings update failed
+        if: ${{ failure() && steps.schedule.outcome == 'success' && github.ref == 'refs/heads/main' }}
+        env:
+          HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        shell: bash
+        run: |
+          git config user.name "go-data-bot"
+          git config user.email "go-data-bot@users.noreply.github.com"
+          files=(out/live_schedule.json out/health.json data/pipeline/state/observations.jsonl data/pipeline/state/runs.jsonl)
+          git add -- "${files[@]}"
+          git diff --cached --quiet -- "${files[@]}" || git commit -m "data: refresh schedules only" --only -- "${files[@]}"
+          git push
+          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; fi
       - name: Commit
         if: ${{ github.ref == 'refs/heads/main' }}
         run: |
@@ -53,3 +103,8 @@ jobs:
           HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
         if: ${{ github.ref == 'refs/heads/main' && env.HOOK != '' }}
         run: curl -fsS -X POST "$HOOK"
+      - name: Report a serious schedule problem
+        if: ${{ always() && steps.schedule.outputs.code == '2' }}
+        run: |
+          echo "::error::Schedule checks failed. See out/health.json and /status/."
+          exit 2

@@ -371,7 +371,7 @@ for p in keep:
         "rank_women": rank_women.get(p), "listed": p in listed,
         "games24": cnt24[p], "wins24": w24[p], "form": form.get(p, (0, 0))[0], "form_n": form.get(p, (0, 0))[1],
         "peak": round(peak[1], 1), "peak_date": peak[0], "delta30": round(delta30, 1), "last_game": lw,
-        "honors": 0, "honors_all": 0, "world_titles": 0, "featured": bool(feat), "wiki": wiki, "gr": gr_now.get(p, (None, None))[1], "curated": p in CURATED,
+        "honors": 0, "honors_all": 0, "world_titles": 0, "featured": bool(feat), "wiki": wiki, "gr": gr_now.get(p, (None, None))[1], "curated": p in CURATED or bool(feat),   # a legend keeps the page when GoRatings adds the player under an id
         "profile": profile_of(feat) if feat else None,
         "stats": {"total": s["total"], "year": s["year"], "black": s["black"], "white": s["white"],
                   "vs_region": {k: v for k, v in s["vs_region"].items()}, "vs_top10": s["vs_top10"],
@@ -392,10 +392,12 @@ for x in featured_list:
 # master table (build_master.py) owns slugs (frozen, so URLs never change) and display names
 _mp = ROOT / "master" / "players_master.json"
 MASTERP = json.loads(_mp.read_text(encoding="utf-8")).get("players", {}) if _mp.exists() else {}
+# players who had a page before GoRatings listed them keep that address
+SLUG_KEEP = {"127": "park-jieun", "856": "go-seigen"}
 for x in out_players:
     m = MASTERP.get(x["id"])
     if m:
-        x["slug"] = m["slug"]
+        x["slug"] = SLUG_KEEP.get(x["id"], m["slug"])
         if m.get("zh_tw") and not (feat_by_pid.get(x["id"]) or {}).get("name_zh_tw"):
             x["name_zh"] = m["zh_tw"]
         x["names"] = {k: m.get(k) for k in ("zh_cn", "ko", "ja") if m.get(k)}

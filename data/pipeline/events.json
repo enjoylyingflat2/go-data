@@ -1,0 +1,36 @@
+{
+  "extra": {
+    "jp_toryu": ["この道盃登龍戰", "B", "この道杯・登龍戦"],
+    "jp_legend": ["Teikei 集團盃傳奇戰", "B", "テイケイグループ杯レジェンド戦"],
+    "jp_shunei": ["Teikei 集團盃俊英戰", "B", "テイケイグループ杯俊英戦"],
+    "jp_women_legend": ["Teikei 集團盃女流傳奇戰", "B", "テイケイグループ杯女流レジェンド戦"],
+    "jp_senko": ["日本扇興盃女流最強戰", "B", "扇興杯女流囲碁最強戦"],
+    "jp_shinjin": ["日本新人王戰", "B", "新人王戦"],
+    "cn_women_mingren": ["中國女子圍棋名人戰", "B", "中国女子围棋名人战"]
+  },
+  "aliases": {
+    "新韓銀行盃世界棋仙戰": "shinhan_world_kiseon",
+    "新韩银行杯世界围棋棋仙战": "shinhan_world_kiseon",
+    "世界棋仙戰": "shinhan_world_kiseon",
+    "农心辛拉面杯世界围棋团体锦标赛": "nongshim_cup",
+    "吴清源杯世界女子围棋公开赛": "wu_qingyuan_cup",
+    "春兰杯世界职业围棋锦标赛": "chunlan_cup",
+    "棋王賽複賽": "tw_qiwang"
+  },
+  "editions": {
+    "jp_gosei/本賽第 1 輪": [52, "2026-12-17", "2026-12-24", "2026-gosei-52"],
+    "shinhan_world_kiseon": [2, "2026-12-18", "2027-01-29", "2026-world-kiseon-2"],
+    "cn_women_mingren": [6, "2026-12-12", "2026-12-23", "2026-cn-womens-mingren-6"],
+    "cn_daqishi": [6, "2026-12-03", "2026-12-08", "2026-china-daqishi-6-final"],
+    "cn_weijia": [2026, "2026-12-14", "2026-12-29", "2026-china-weiqi-league-finals"],
+    "wu_qingyuan_cup": [9, "2026-12-02", "2026-12-11", "2026-wu-qingyuan-cup-9"],
+    "nongshim_cup": [28, "2026-09-09", "2027-02-26", "2026-nongshim-cup-28"],
+    "chunlan_cup": [16, "2026-12-07", "2026-12-12", "2026-chunlan-cup-16"],
+    "jp_tengen": [52, "2026-12-15", "2026-12-15", "2026-tengen-52"],
+    "jp_meijin": [52, "2026-12-14", "2026-12-24", "2026-jp-meijin-52"],
+    "jp_honinbo": [82, "2026-12-14", "2026-12-17", "2026-honinbo-82"],
+    "jp_judan": [65, "2026-12-14", "2026-12-24", "2026-judan-65"],
+    "jp_women_kisei": [30, "2026-12-14", "2026-12-17", "2026-jp-women-kisei-30"],
+    "jp_shinjin": [52, "2026-12-14", "2026-12-14", "2027-shinjin-o-52"]
+  }
+}
