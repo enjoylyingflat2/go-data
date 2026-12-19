@@ -38,7 +38,7 @@ def collect(adapter, reader, today):
     try:
         for url, page in adapter.fetch(reader):
             if page is None:
-                errors.append(f"無法開啟文章 {url}")
+                errors.append(f"無法開啟網頁 {url}")
                 continue
             try:
                 batch = [dict(r, url=url, source=adapter.__name__) for r in adapter.parse(page, today)]

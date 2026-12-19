@@ -17,6 +17,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref }}" }   # the branch as it is now, not as it was when this run was queued
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests opencc-python-reimplemented
@@ -38,7 +39,7 @@ jobs:
           git config user.email "go-data-bot@users.noreply.github.com"
           git add -- out/live_schedule.json out/health.json data/pipeline/state/observations.jsonl data/pipeline/state/runs.jsonl
           git diff --cached --quiet || git commit -m "data: schedule refresh $(date -u +%FT%H:%MZ)"
-          git push
+          bash tools_push.sh
           if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; fi
       - name: Report a serious schedule problem
         if: ${{ steps.schedule.outputs.code == '2' }}

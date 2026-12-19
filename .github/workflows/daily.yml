@@ -20,6 +20,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref }}" }   # the branch as it is now, not as it was when this run was queued
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests opencc-python-reimplemented
@@ -86,7 +87,7 @@ jobs:
           files=(out/live_schedule.json out/health.json data/pipeline/state/observations.jsonl data/pipeline/state/runs.jsonl)
           git add -- "${files[@]}"
           git diff --cached --quiet -- "${files[@]}" || git commit -m "data: refresh schedules only" --only -- "${files[@]}"
-          git push
+          bash tools_push.sh
           if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; fi
       - name: Commit
         if: ${{ github.ref == 'refs/heads/main' }}
@@ -97,7 +98,7 @@ jobs:
           # raw pages change every day; store them once a month only, as the fallback copy
           if [ "$(date -u +%d)" = "01" ]; then git add -A data/raw; fi
           git diff --cached --quiet || git commit -m "data: daily refresh $(date -u +%F)"
-          git push
+          bash tools_push.sh
       - name: Rebuild the site (Cloudflare Pages deploy hook)
         env:
           HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}

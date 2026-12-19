@@ -1,4 +1,4 @@
-"""Rating engine + site data for 躺平看棋.
+"""Rating engine + site data for 自得棋樂.
 
 - Strength rating: Glicko-2, daily rating periods, warm-up from WARMUP (shown from SHOW_FROM),
   black/white first-move advantage estimated from data, per-game rating ledger (exact Glicko-2 decomposition).

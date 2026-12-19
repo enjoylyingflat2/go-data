@@ -8,6 +8,8 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
+import requests
+
 from common import observation, plain
 
 BASE = "https://www.baduk.or.kr/record/"
@@ -27,16 +29,26 @@ def fetch(reader):
             if (reader.samples / (name + ".html")).exists():
                 yield url, reader.get(url, name)
         return
-    oldest = None
+    oldest, failed = None, 0
     for n in range(1, PAGES + 1):
-        page = reader.post(BASE + "diary_in.asp", {"pageNo": n})
+        try:
+            page = reader.post(BASE + "diary_in.asp", {"pageNo": n})
+        except (requests.RequestException, UnicodeError):
+            yield f"{BASE}diary.asp?pageNo={n}", None   # one lost page is reported, the others still count
+            failed += 1
+            if failed == 3:
+                break
+            continue
         found = [r[0] for r in rows(page) if len(r) == 5]
         yield BASE + "diary.asp", page
         newest = max(found, default="")
         oldest = oldest or newest
         if not found or (date.fromisoformat(oldest) - date.fromisoformat(min(found))).days > 16:
             break
-    yield BASE + "schedule.asp", reader.post(BASE + "schedule_in.asp", {})
+    try:
+        yield BASE + "schedule.asp", reader.post(BASE + "schedule_in.asp", {})
+    except (requests.RequestException, UnicodeError):
+        yield BASE + "schedule.asp", None
 
 
 def event_of(title):
