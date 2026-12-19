@@ -1,6 +1,6 @@
 """Rating engine + site data for 躺平看棋.
 
-- Strength rating: Glicko-2, weekly rating periods, warm-up from WARMUP (shown from SHOW_FROM),
+- Strength rating: Glicko-2, daily rating periods, warm-up from WARMUP (shown from SHOW_FROM),
   black/white first-move advantage estimated from data, per-game rating ledger (exact Glicko-2 decomposition).
 - Backtest: Elo variants, Glicko-2 variants and GoRatings' own ratings predicting games from TEST_FROM on.
 - Form: wins minus expected wins over each player's last 15 games.
@@ -208,8 +208,8 @@ for init_r in (1350, 1400, 1450, 1500):
 configs.sort()
 _, INIT_R, INIT_RD, sc_best = configs[0]
 default = next(c for c in configs if c[1] == 1500 and c[2] == 300)
-bt.append({"model": "Glicko-2（新人起始 1500，標準設定）", **default[3]})
-bt.append({"model": f"Glicko-2（新人起始 {INIT_R}、誤差 {INIT_RD}，回測最佳）", **sc_best})
+bt.append({"model": "Glicko-2 每週結算（起始 1500、誤差 300）", **default[3]})
+bt.append({"model": f"Glicko-2 每週結算（起始 {INIT_R}、誤差 {INIT_RD}）", **sc_best})
 _, p_nc, _, _ = glicko2(games, tau=0.5, init_r=INIT_R, init_rd=INIT_RD, color=False)
 bt.append({"model": "同上，但不考慮先後手", **score(p_nc)})
 gr = [(1 / (1 + 10 ** ((g[6] - g[5]) / 400)), 1 if g[3] == "B" else 0) for g in games if g[0] >= TEST_FROM and g[5] and g[6]]
@@ -221,7 +221,7 @@ ct = [(score(p_ct)["log_loss"], CT_INIT, score(p_ct))]
 bt.append({"model": "Glicko-2 每日結算（誤差下限、連續時間修正）", "chosen": True, **ct[0][2]})
 if not os.environ.get("SKIP_WHR"):
     _, p_whr = whr_rolling(games, w2=14.0, prior=1.2, init_r=1300, step_days=7)
-    bt.append({"model": "WHR 滾動式（每月重擬合、只用過去資料；無法列每盤加減分）", **score(p_whr)})
+    bt.append({"model": "WHR 滾動式（每 7 天重新擬合，只用過去資料）", **score(p_whr)})
 bt.append({"model": "GoRatings 等級分（事後全歷史估計，僅供參考）", "hindsight": True, **score(gr)})
 tau_best = 0.5
 for b in bt:
@@ -421,29 +421,37 @@ honors_out = []
 wt_path = WORK / "world_titles.json"
 if wt_path.exists():
     wt = json.loads(wt_path.read_text(encoding="utf-8"))
-    by_norm = {}
-    for pid, pr in praw.items():
-        by_norm.setdefault(norm(pr.get("name_en")), pid)
-    groups = defaultdict(list)
-    for t in wt["titles"]:
-        groups[t["champion"]].append(t)
+    by_norm = defaultdict(set)
+    for x in out_players:
+        if norm(x["name_en"]):
+            by_norm[norm(x["name_en"])].add(x["id"])
+    alias_path = ROOT / "master" / "aliases_manual.json"
+    manual = json.loads(alias_path.read_text(encoding="utf-8")) if alias_path.exists() else {}
     S_POINTS = 1000
     ALIAS = {"Cho U": "Chang Hsu", "Rin Kaiho": "Lin Hai Fong", "Ō Rissei": "Wang Li Chen", "O Rissei": "Wang Li Chen", "Cho Chikun": "Cho Chi Hun",
              "Chou Chunhsun": "Zhou Junxun", "Paek Hongsuk": "Paek Hongseok", "Won Seongjin": "Weon Seongjin"}
-    for name, ts in groups.items():
-        pid = by_norm.get(norm(ALIAS.get(name, name)))
-        if pid not in id2name:  # legends: match their profile page by English name
-            pid = next((x["id"] for x in out_players if x.get("legend") and norm(x["name_en"]) == norm(name)), pid)
+    groups = defaultdict(list)
+    for t in wt["titles"]:
+        name = t.get("champion")
+        matches = by_norm[norm(ALIAS.get(name, name))]
+        pid = manual.get(name)
+        if name not in manual and len(matches) == 1:
+            pid = next(iter(matches))
+        if pid not in id2name:
+            raise SystemExit(f"ABORT: unknown or ambiguous champion {name!r} "
+                             f"({t['competition']}, edition {t['edition']}, {t['date']})")
+        groups[pid].append(t)
+    for pid, ts in groups.items():
+        name = ts[0]["champion"]
         recent = [t for t in ts if t["date"] and t["date"] > cut24]
-        rec = {"name_en": name, "id": pid, "slug": id2name.get(pid, {}).get("slug") if pid else None,
-               "name_zh": id2name.get(pid, {}).get("name_zh") if pid else None,
+        rec = {"name_en": name, "id": pid, "slug": id2name[pid]["slug"],
+               "name_zh": id2name[pid]["name_zh"],
                "association": ts[-1]["association"], "count": len(ts), "points24": S_POINTS * len(recent),
                "titles": [{"competition": t["competition"], "edition": t["edition"], "date": t["date"]} for t in ts]}
         honors_out.append(rec)
-        if pid in id2name:
-            id2name[pid]["world_titles"] = len(ts)
-            id2name[pid]["honors"] = S_POINTS * len(recent)
-            id2name[pid]["honors_all"] = S_POINTS * len(ts)
+        id2name[pid]["world_titles"] = len(ts)
+        id2name[pid]["honors"] = S_POINTS * len(recent)
+        id2name[pid]["honors_all"] = S_POINTS * len(ts)
     honors_out.sort(key=lambda r: (-r["points24"], -r["count"]))
     (SITE / "honors.json").write_text(json.dumps(honors_out, ensure_ascii=False))
     (SITE / "world_events.json").write_text(json.dumps(wt, ensure_ascii=False))
@@ -519,6 +527,10 @@ for k in range(len(RADAR_AXES)):
 
 # radar v2: peak-period radar with KataGo "vs opponent" axes (see radar_peak.py)
 exec(open(Path(__file__).with_name("radar_peak.py"), encoding="utf-8").read())
+for x in out_players:
+    if x.get("curated") and not x.get("radar_info"):
+        x.pop("radar_era", None)
+        x.pop("radar_modern", None)
 
 # per-player detail files
 for x in out_players:
@@ -554,14 +566,9 @@ for (a, b), lst in pair_games.items():
         wl = h2h[a].get(b, [0, 0])
         pairs[f"{a}-{b}"] = {"a": a, "b": b, "w": wl[0], "l": wl[1], "games": lst[::-1]}
 (SITE / "h2h_top.json").write_text(json.dumps(pairs))
-# compact win/loss for every pair inside the compare tool's pool (top 300 + active featured players)
-pool = [x["id"] for x in out_players if (x.get("rank") and x["rank"] <= 300) or (x["featured"] and not x.get("legend"))]
-pool_set = set(pool)
-h2h_pool = {}
-for a in pool:
-    for o, wl in h2h[a].items():
-        if o in pool_set and a < o and wl[0] + wl[1] > 0:
-            h2h_pool[f"{a}-{o}"] = wl
+# Explicit zeroes distinguish no games from a missing record.
+pool = sorted(x["id"] for x in out_players if x.get("curated") and x.get("stats") and not x.get("legend"))
+h2h_pool = {f"{a}-{b}": h2h[a].get(b, [0, 0]) for a in pool for b in pool if a < b}
 (SITE / "h2h_pool.json").write_text(json.dumps(h2h_pool))
 
 # recent games among the top 100
@@ -584,6 +591,7 @@ ARCH.mkdir(parents=True, exist_ok=True)
 (SITE / "meta.json").write_text(json.dumps({
     "generated": TODAY, "window_start": cut24, "games": len(games), "players": len(out_players), "listed": len(listed),
     "latest": games[-1][0] if games else "", "first_date": SHOW_FROM,
+    "compare_ids": pool,
     "radar_axes": RADAR_AXES, "radar_kata": bool(km) or RADAR_PEAK, "radar_peak": RADAR_PEAK,
     "method": {"engine": "Glicko-2（每日結算）", "tau": 0.35, "init_rating": CT_INIT, "init_rd": 350, "min_rd": 35, "period": "day", "warmup": WARMUP, "window_days": WINDOW_DAYS,
                "list_min_24m": LIST_MIN_24M, "list_min_total": LIST_MIN_TOTAL, "black_win_rate": round(pB, 4)},
