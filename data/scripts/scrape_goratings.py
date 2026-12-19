@@ -66,11 +66,26 @@ def fetch(url, path, max_age_days):
     return None
 
 
+manifest = {k: [] for k in ("success_ids", "failed_ids", "cached_ids", "reused_ids")}
+state = RAW / "crawl_state.json"
+previous = json.loads(state.read_text()) if state.exists() else {}
+
+
+def save(done, known):
+    RAW.mkdir(parents=True, exist_ok=True)
+    last = set(previous.get("success_ids", []))
+    state.write_text(json.dumps({"fetched": done, "known": known, "time": time.time(),
+                                "lost_ids": sorted(last - set(manifest["success_ids"])),
+                                **manifest, **stats}))
+
+
 home = fetch(f"{BASE}/en/", RAW / "en" / "_home.html.gz", args.refresh_days)
 if home is None:
+    save(0, 0)
     sys.exit("ABORT: the GoRatings home page could not be downloaded")
 seeds = list(dict.fromkeys(re.findall(r'href="(?:\.\./en/)?players/([^"/]+)\.html"', home)))
 if len(seeds) < 500:
+    save(0, len(seeds))
     sys.exit(f"ABORT: only {len(seeds)} players on the home page, the page layout may have changed")
 print(f"home list: {len(seeds)} players", flush=True)
 
@@ -79,10 +94,18 @@ queue, seen = deque(seeds), set(seeds)
 done = 0
 while queue and done < args.max:
     pid = queue.popleft()
-    html = fetch(f"{BASE}/en/players/{pid}.html", RAW / "en" / f"{pid}.html.gz", args.refresh_days)
+    path = RAW / "en" / f"{pid}.html.gz"
+    before = stats["downloaded"]
+    html = fetch(f"{BASE}/en/players/{pid}.html", path, args.refresh_days)
     done += 1
     if html is None:
-        continue
+        manifest["failed_ids"].append(pid)
+        if not path.exists():
+            continue
+        manifest["reused_ids"].append(pid)
+        html = gzip.decompress(path.read_bytes()).decode("utf8", "replace")
+    else:
+        manifest["success_ids" if stats["downloaded"] > before else "cached_ids"].append(pid)
     for date, opp in GAME_ROW.findall(html):
         if date >= args.min_date and opp not in seen:
             seen.add(opp)
@@ -90,7 +113,7 @@ while queue and done < args.max:
     if done % 50 == 0:
         print(f"{done} fetched, {len(queue)} queued, {len(seen)} known", flush=True)
 
-(ROOT / "raw" / "goratings" / "crawl_state.json").write_text(json.dumps({"fetched": done, "known": len(seen), "time": time.time(), **stats}))
+save(done, len(seen))
 print(f"done: {done} pages, {len(seen)} players known", flush=True)
 print("pages:", stats, flush=True)
 if stats["failed"] > args.max_fail * max(1, done):

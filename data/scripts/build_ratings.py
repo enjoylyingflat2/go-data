@@ -12,6 +12,7 @@ import math
 import os
 import re
 import unicodedata
+from identities import prepare, read
 from collections import defaultdict, Counter
 from datetime import date, timedelta
 from pathlib import Path
@@ -29,7 +30,8 @@ WINDOW_DAYS = 730          # "最近 24 個月"
 LIST_MIN_24M, LIST_MIN_TOTAL = 10, 15
 SCALE = 173.7178
 
-games = [g for g in json.loads((WORK / "games.json").read_text()) if g[0] >= WARMUP and g[0] <= TODAY]
+praw, all_games = prepare(read(WORK / "players_raw.json"), read(WORK / "games.json"), report_name="rating_identity_report")
+games = [g for g in all_games if g[0] >= WARMUP and g[0] <= TODAY]
 # players shown on the site (owner: only well-known players, every one with a photo)
 CURATED = {x["id"] for x in json.loads((WORK / "curated.json").read_text(encoding="utf-8"))} if (WORK / "curated.json").exists() else set()
 # GoRatings' own rating for each player = the value shown on his latest game row
@@ -39,8 +41,7 @@ for g in games:
         gr_now[g[1]] = (g[0], g[5])
     if g[6] is not None:
         gr_now[g[2]] = (g[0], g[6])
-praw = json.loads((WORK / "players_raw.json").read_text(encoding="utf-8"))
-all_games = json.loads((WORK / "games.json").read_text())  # career stats use everything
+
 names_zh = json.loads((WORK / "names_zh.json").read_text(encoding="utf-8")) if (WORK / "names_zh.json").exists() else {}
 
 REGION = {"cn": "CN", "jp": "JP", "kr": "KR", "tw": "TW"}
@@ -254,7 +255,7 @@ top10, top50 = set(ranked[:10]), set(ranked[:50])
 
 # ---------- career stats (all GoRatings games) ----------
 this_year = TODAY[:4]
-st = defaultdict(lambda: {"total": [0, 0], "year": [0, 0], "black": [0, 0], "white": [0, 0],
+st = defaultdict(lambda: {"total": [0, 0], "year": [0, 0], "by_year": defaultdict(lambda: [0, 0]), "black": [0, 0], "white": [0, 0],
                           "vs_region": defaultdict(lambda: [0, 0]), "vs_top10": [0, 0], "vs_top50": [0, 0]})
 h2h = defaultdict(lambda: defaultdict(lambda: [0, 0]))
 seq = defaultdict(list)
@@ -266,6 +267,7 @@ for g in all_games:
         s = st[p]
         s["total"][idx] += 1
         s[col][idx] += 1
+        s["by_year"][d[:4]][idx] += 1
         if d.startswith(this_year):
             s["year"][idx] += 1
         s["vs_region"][region(o)][idx] += 1
@@ -373,7 +375,7 @@ for p in keep:
         "peak": round(peak[1], 1), "peak_date": peak[0], "delta30": round(delta30, 1), "last_game": lw,
         "honors": 0, "honors_all": 0, "world_titles": 0, "featured": bool(feat), "wiki": wiki, "gr": gr_now.get(p, (None, None))[1], "curated": p in CURATED or bool(feat),   # a legend keeps the page when GoRatings adds the player under an id
         "profile": profile_of(feat) if feat else None,
-        "stats": {"total": s["total"], "year": s["year"], "black": s["black"], "white": s["white"],
+        "stats": {"total": s["total"], "year": s["year"], "by_year": s["by_year"], "black": s["black"], "white": s["white"],
                   "vs_region": {k: v for k, v in s["vs_region"].items()}, "vs_top10": s["vs_top10"],
                   "vs_top50": s["vs_top50"], "streak": tail, "best_streak": best_streak},
     })
@@ -412,6 +414,12 @@ _noname = [x["name_en"] for x in _cur if not x.get("name_zh") or x["name_zh"] ==
 if len(_noname) > max(5, len(_cur) // 10):   # names_zh.json missing or stale: never publish a site full of romanised names
     raise SystemExit(f"ABORT: {len(_noname)}/{len(_cur)} curated players have no Chinese name (run fetch_names.py first): {_noname[:8]}")
 id2name = {x["id"]: x for x in out_players}
+redirects = {}
+for old, m in read(ROOT / "master/merged_ids.json", {}).items():
+    target = id2name.get(m["id"])
+    if target and (target["listed"] or target["curated"]) and m.get("slug") and m["slug"] != target["slug"]:
+        redirects[m["slug"]] = target["slug"]
+(SITE / "player_redirects.json").write_text(json.dumps(redirects), encoding="utf8")
 photos = json.loads((WORK / "photos.json").read_text(encoding="utf-8")) if (WORK / "photos.json").exists() else {}
 for x in out_players:
     ph = photos.get(x["id"])

@@ -3,7 +3,7 @@ import re
 from collections import Counter, defaultdict
 from datetime import timedelta
 
-from registry import dump
+from registry import dump, player_name
 
 
 def key_for(day, pair):
@@ -27,13 +27,14 @@ def bases_order(bases, stage):
 
 
 def drop_filled_slots(groups):
-    """An announced but unnamed game disappears once another source names a game of that event and day."""
+    """Fill one slot in the same edition, day and round."""
     named = defaultdict(list)
     for key, items in groups.items():
-        if key[3]:
-            named[key[:2]].append({b["_source"] for *_, b in items if b})
+        stages = {b["_stage"] for *_, b in items if b}
+        if key[3] and len(stages) == 1:
+            named[(*key[:2], next(iter(stages)))].append({b["_source"] for *_, b in items if b})
     for k, games in named.items():
-        slots = sorted(key for key in groups if not key[3] and key[:2] == k)
+        slots = sorted(key for key in groups if not key[3] and key[:3] == k)
         for key in slots:
             source = groups[key][0][3]["_source"]
             fresh = next((g for g in games if source not in g), None)
@@ -42,24 +43,68 @@ def drop_filled_slots(groups):
                 del groups[key]
 
 
+def moved(old, new):
+    """Another day, same pair and round: a postponed game, or a corrected date. Never the next game of a best-of-three."""
+    if old.get("winner") is None:
+        return True
+    same = ("winner", "black", "margin", "moves")
+    return bool(old.get("moves")) and all(old.get(k) == new.get(k) for k in same)
+
+
+def current(rows, reg):
+    """Keep the latest version per source, preserving rematches in one snapshot."""
+    groups = defaultdict(list)
+    sessions = defaultdict(list)
+    for row in sorted(rows, key=lambda r: r.get("last_seen", r["fetched_at"])):
+        if row.get("end") and row.get("time"):
+            key = row["source"], row["event"], row["edition"], row["date"], row["round"]
+            sessions[key].append(row)
+            continue
+        if not any(row["pair"]) or row.get("end"):
+            yield row
+            continue
+        if row["source"] == "goratings":
+            pair = [reg.ids.get(i, i) for i in row["pair"]]
+            eid, stage = row["date"], ""
+            row = dict(row, pair=pair)
+        else:
+            tid, ids, _ = reg.resolve(row)
+            eid, _, _, stage = reg.event_info(tid, row)
+            eid = eid if tid else row["event"]
+            pair = [i or player_name(n) for i, n in zip(ids, row["pair"])]
+        versions = groups[row["source"], eid, tuple(sorted(pair))]
+        stamp = row.get("last_seen", row["fetched_at"])
+        matches = [v for v in versions if v[0] != stamp and (
+            v[1] == row["date"] or (stage and v[2] == stage and not re.search("預選|循環", stage) and moved(v[3], row)))]
+        exact = [v for v in matches if v[1:3] == (row["date"], stage)]
+        if len(exact or matches) == 1:
+            versions.remove((exact or matches)[0])
+        versions.append((stamp, row["date"], stage, row))
+    for slots in sessions.values():
+        last = slots[-1].get("last_seen", slots[-1]["fetched_at"])
+        yield from (r for r in slots if r.get("last_seen", r["fetched_at"]) == last)
+    for versions in groups.values():
+        for *_, row in versions:
+            yield row
+
+
 def reconcile(db, reg, rows, ratings, today):
     lo, hi = [(today + timedelta(days=d)).isoformat() for d in (-14, 60)]
     groups = defaultdict(list)
     by_pair = defaultdict(set)
     windows, issues, conflicts = [], [], []
-    resolved = [(row, *reg.resolve(row)) for row in rows]
-    # Sources word the same round differently (32強 / 1回戦 / 32강). Two players meet once a day in one event, so the pair
-    # identifies the game; only when a single source lists them twice that day does the round decide.
-    often = Counter((row["source"], tid, row["date"], tuple(sorted(pair))) for row, tid, pair, missing in resolved
-                    if not missing and all(pair) and not row["end"])
-    twice = {k[1:] for k, n in often.items() if n > 1}
-    for row, tid, pair, missing in resolved:
+    resolved = []
+    anchors = defaultdict(Counter)
+    opponents = defaultdict(set)
+    often = Counter()
+    for row in current(rows, reg):
+        tid, pair, missing = reg.resolve(row)
         ref, origin = reference(db, row)
-        if missing:
-            for m in missing:
-                db.execute("INSERT INTO unmatched VALUES (?,?,?,?)", (ref, m["kind"], m["name"], dump(m["candidates"])))
-                if lo <= (row["end"] or row["date"]) and row["date"] <= hi:
-                    issues.append(dict(**origin, date=row["date"], **m))
+        for m in missing:
+            db.execute("INSERT INTO unmatched VALUES (?,?,?,?)", (ref, m["kind"], m["name"], dump(m["candidates"])))
+            if lo <= (row["end"] or row["date"]) and row["date"] <= hi:
+                issues.append(dict(**origin, date=row["date"], **m))
+        if not tid or any(m["kind"] == "pair" for m in missing):
             continue
         eid, number, site_id, stage = reg.event_info(tid, row)
         db.execute("INSERT OR IGNORE INTO editions VALUES(?,?,?,?)", (eid, tid, number, site_id))
@@ -71,20 +116,53 @@ def reconcile(db, reg, rows, ratings, today):
             if row["end"] >= lo and row["date"] <= hi:
                 windows.append(dict(**base, end=row["end"], time=row.get("time"), sources=[origin]))
             continue
-        if all(pair):
-            who = tuple(sorted(pair))
-            key = (tid, row["date"], stage if (tid, row["date"], who) in twice else "", who, 0)
-        else:
-            key = (tid, row["date"], stage, (), row["slot"])
         base.update(_eid=eid, _stage=stage, _time=row.get("time"), _moves=row.get("moves"), _source=row["source"])
         if all(pair):
-            by_pair[key_for(row["date"], pair)].add(key)
+            often[row["source"], eid, row["date"], tuple(sorted(pair))] += 1
+        for i, pid in enumerate(pair):
+            if pid:
+                anchor = eid, row["date"], stage, pid
+                anchors[anchor][row["source"]] += 1
+                if pair[1-i]:
+                    opponents[anchor].add(pair[1-i])
+        resolved.append((row, pair, ref, origin, base))
+
+    twice = {k[1:] for k, n in often.items() if n > 1}
+    unknown = defaultdict(list)
+    for row, pair, ref, origin, base in resolved:
+        eid, day, stage = base["_eid"], row["date"], base["round"]
+        if any(row["pair"]) and not all(pair):
+            known = next(filter(bool, pair), None)
+            counts = anchors[eid, day, stage, known]
+            for i, pid in enumerate(pair):
+                if pid:
+                    continue
+                raw = player_name(row["pair"][i]) or "待確認"
+                tag = known if known and max(counts.values()) == 1 else raw
+                candidates = opponents[eid, day, stage, known]
+                if known and tag == known and len(candidates) == 1:
+                    token = next(iter(candidates))
+                else:
+                    token = "?" + dump([eid, day, stage, tag])
+                if raw not in unknown[token]:
+                    unknown[token].append(raw)
+                pair[i] = token
+        who = tuple(sorted(pair)) if all(pair) else ()
+        key = (eid, day, stage if not who or (eid, day, who) in twice else "", who, row["slot"])
+        if who and all(p in reg.players for p in who):
+            by_pair[key_for(day, pair)].add(key)
         groups[key].append((ref, origin, facts(row, pair), base))
+
+    def display(p):
+        return reg.players[p] if p in reg.players else "／".join(unknown[p])
+
+    def confirmed(p):
+        return p if p in reg.players else None
 
     drop_filled_slots(groups)
     checked = 0
     ambiguous = 0
-    for r in ratings:
+    for r in current(ratings, reg):
         key = key_for(r["date"], r["pair"])
         choices = by_pair.get(key, ())
         if not choices:
@@ -99,7 +177,7 @@ def reconcile(db, reg, rows, ratings, today):
 
     games = []
     for key, items in sorted(groups.items()):
-        tid, day, _, pair, slot = key
+        eid, day, _, pair, slot = key
         gid = dump(key)
         bases = [b for *_, b in items if b]
         pick = next((b for b in bases if b["edition"]), bases[0])
@@ -108,25 +186,39 @@ def reconcile(db, reg, rows, ratings, today):
         base = {k: v for k, v in pick.items() if not k.startswith("_")} | {"round": stage}
         base["time"] = next((b["_time"] for b in bases if b["_time"]), None)
         base["moves"] = next((b["_moves"] for b in bases if b["_moves"]), None)
-        claims = [dict(**origin, **claim) for _, origin, claim, _ in items]
+        claims = [dict(**origin, **claim, moves=b["_moves"] if b else None, time=b["_time"] if b else None,
+                       round=b["_stage"] if b else None) for _, origin, claim, b in items]
         values = {k: {c[k] for c in claims if c[k]} for k in ("black", "winner", "margin")}
         disputed = [k for k, v in values.items() if len(v) > 1]
+        unsettled = bool(disputed)      # who won is in doubt; a different move count, round or hour is only noted
         black, winner, margin = [next(iter(v)) if len(v) == 1 else None for v in values.values()]
+        for field in ("moves", "round", "time"):
+            if len({c[field] for c in claims if c[field]}) > 1:
+                disputed.append(field)
+                base[field] = "輪次待確認" if field == "round" else None
+        sessions = {w["round"] for w in windows if w.get("time") and w["date"] == day == w["end"]
+                    and w["event_id"] == base["event_id"] and w["edition"] == base["edition"]}
+        if sessions and stage and stage not in sessions:
+            base["round"] = "輪次待確認"
         if disputed:
-            detail = dict(**base, fields=disputed, players=[reg.players[p] for p in pair], claims=claims)
+            detail = dict(**base, fields=disputed, players=[display(p) for p in pair], claims=claims)
             if lo <= day <= hi:
                 conflicts.append(detail)
+        if unsettled:
             winner = margin = None
         first, second = pair or (None, None)
         white = (second if black == first else first) if black else None
         if black:
             first, second = black, white
-        status = "review" if disputed else "finished" if winner else "scheduled"
+        status = "review" if unsettled else "finished" if winner else "scheduled"
         result = None
         if winner and black:
             result = ("B+" if winner == black else "W+") + (margin or "")
         elif winner:
-            result = reg.players[winner] + (" 不戰勝" if margin == "F" else " 勝")
+            result = display(winner) + (" 不戰勝" if margin == "F" else " 勝")
+        seats = [dict(id=confirmed(p), name=display(p), **({"source_names": unknown[p]} if p in unknown else {}))
+                 for p in (first, second) if p]
+        first, second, black, white, winner = map(confirmed, (first, second, black, white, winner))
         db.execute("INSERT INTO games VALUES (?,?,?,?,?,?,?,?,?,?,?)",
                    (gid, day, eid, stage, first, second, black, white, winner, result, status))
         if disputed:
@@ -135,7 +227,7 @@ def reconcile(db, reg, rows, ratings, today):
         if lo <= day <= hi:
             sources = [dict(zip(("source", "url", "fetched_at"), s)) for s in sorted({
                 (o["source"], o["url"], o["fetched_at"]) for _, o, _, _ in items})]
-            games.append(dict(**base, players=[dict(id=p, name=reg.players[p]) for p in (first, second) if p],
+            games.append(dict(**base, players=seats,
                               black=black, white=white, winner=winner, result=result, status=status,
                               sources=sources, updated=max(s["fetched_at"] for s in sources)))
     games.sort(key=lambda g: (g["date"], ["S", "A+", "A", "B", "C"].index(g["tier"]), g["event_id"], g["time"] or "", g["round"]))

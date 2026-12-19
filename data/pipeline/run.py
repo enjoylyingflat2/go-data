@@ -2,7 +2,7 @@
 import argparse
 import json
 import sqlite3
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -13,7 +13,7 @@ import haifong
 import kba
 import nihonkiin
 from common import Reader
-from merge import key_for, reconcile
+from merge import current, key_for, reconcile
 from registry import HERE, ROOT, Registry, dump
 
 SOURCES = {"nihonkiin": nihonkiin, "haifong": haifong, "fox_monthly": fox_monthly, "fox_news": fox_news, "kba": kba}
@@ -80,13 +80,47 @@ def assess(source, today, at, previous, count, latest, unmatched, problems, prog
     if failed_days > limit:
         problems.append("已超過預定更新時間。")
     return dict(count=count, latest=latest, last_success=last, unmatched=unmatched, problems=problems,
-                progress=progress, since_failure=since_failure,
+                age_days=age, progress=progress, since_failure=since_failure,
                 stale_days=limit, status="stale" if stale else "error" if not count else "warning" if problems else "ok",
                 baseline=base, severe=bool(severe))
 
 
 def identity(row):
-    return dump({k: v for k, v in row.items() if k != "fetched_at"})
+    return dump({k: v for k, v in row.items() if k not in ("fetched_at", "last_seen")})
+
+
+def refresh_age(source, prior, today):
+    info = dict(prior, problems=list(prior.get("problems", [])))
+    progress = prior.get("progress") or prior.get("latest")
+    limit = LIMITS[source]
+    age = (today - date.fromisoformat(progress)).days if progress else None
+    last = prior.get("last_success")
+    elapsed = (today - date.fromisoformat(last[:10])).days if last else None
+    info.update(age_days=age, stale_days=limit)
+    gap = max(age or 0, elapsed or 0)
+    if gap > limit:
+        info.update(status="stale", severe=info.get("severe", False) or gap > limit * 2 or source == "nihonkiin")
+        msg = f"資料已超過 {limit} 天沒有新進度。"
+        if msg not in info["problems"]:
+            info["problems"].append(msg)
+    return info
+
+
+def refresh_slots(reg, previous, valid, today, problems):
+    def key(row):
+        tid = reg.resolve(row)[0]
+        eid, _, _, stage = reg.event_info(tid, row)
+        return row["date"], eid if tid else row["event"], stage
+
+    current = Counter(key(r) for r in valid)
+    prior = Counter(key(r) for r in previous)
+    slots = {key(r) for r in previous if r["slot"]}
+    for day, event, stage in sorted(k for k in slots if k[0] >= today.isoformat() and current[k] < prior[k]):
+        problems.append(f"{day} {event} {stage} 對局不完整，保留上次名額。")
+    if problems:
+        return []
+    seen = {identity(r) for r in valid}
+    return [r for r in previous if r["slot"] and current[key(r)] >= prior[key(r)] > 0 and identity(r) not in seen]
 
 
 def overdue_results(games, today):
@@ -157,8 +191,14 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
     metrics = {}
 
     def retain(rows):
+        if not rows:
+            return
         for row in rows:
-            saved.setdefault(identity(row), dict(**row, fetched_at=at))
+            key = identity(row)
+            if key not in saved:
+                saved[key] = dict(**row, fetched_at=at)
+            elif any(row["pair"]) or row.get("time"):
+                saved[key]["last_seen"] = at
 
     for source, adapter in SOURCES.items():
         rows, problems = collect(adapter, reader, today)
@@ -179,6 +219,9 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
             progress = max((r["date"] for r in valid if r["winner"] is not None), default=None)
             if valid and not progress:
                 problems.append("只讀到預告，沒有讀到任何賽果。")
+        if source == "nihonkiin":
+            previous = list(current([r for r in saved.values() if r["source"] == source], reg))
+            remove = refresh_slots(reg, previous, valid, today, problems)
         metrics[source] = assess(source, today, at, prior.get(source, {}), len(valid), latest,
                                  missing, sorted(set(problems)), progress)
         metrics[source].update(player_names=sum(bool(n) for r in valid for n in r["pair"]),
@@ -186,11 +229,8 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
                                matched_events=sum(bool(tid) for tid, _, _ in resolved))
         # Empty slots are a count for a round. Replace that count only after a successful refresh.
         if source == "nihonkiin" and metrics[source]["last_success"] == at:
-            covered = {r["date"] for r in valid}
-            current = {identity(r) for r in valid}
-            for k, r in list(saved.items()):
-                if r["source"] == source and r["slot"] and r["date"] in covered and k not in current:
-                    del saved[k]
+            for r in remove:
+                del saved[identity(r)]
         retain(valid)
 
     rows, _ = split(saved.values())
@@ -211,10 +251,11 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
         games, latest = [], None
         errors.append("戰績檔無法讀取或日期異常，暫時無法核對新結果。")
     if intraday:
-        metrics["goratings"] = dict(prior["goratings"])
+        metrics["goratings"] = prior["goratings"]
     else:
         metrics["goratings"] = assess("goratings", today, at, prior.get("goratings", {}),
                                       len(games), latest, 0, errors, latest)
+    metrics = {s: refresh_age(s, m, today) for s, m in metrics.items()}
     ratings = [saved[k] for k in sorted(saved) if saved[k]["source"] == "goratings"]
     live, missing, conflicts, checked, ambiguous = reconcile(db, reg, rows, ratings, today)
     live["updated"] = at
@@ -233,7 +274,10 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
         metrics[s]["status"] in ("error", "stale") for s in SOURCES) >= 2 or not live["games"]
     warning = overdue or missing or any(m["problems"] for m in metrics.values())
     status = "error" if severe else "warning" if warning else "ok"
-    summary = dict(at=at, status=status, sources=metrics, offline=bool(samples))
+    schedule_success = (at if all(metrics[s]["last_success"] == at for s in SOURCES)
+                        else history[-1].get("schedule_success") if history else None)
+    summary = dict(at=at, status=status, sources=metrics, offline=bool(samples),
+                   ratings_success=metrics["goratings"]["last_success"], schedule_success=schedule_success)
     health = dict(**summary, unmatched=missing, conflicts=conflicts, overdue=overdue)
     history.append(summary)
     persist_db(db, history, state)

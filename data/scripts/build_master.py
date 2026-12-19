@@ -18,6 +18,7 @@ import unicodedata
 from pathlib import Path
 
 import opencc
+from identities import canonical_players
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / "work"
@@ -58,6 +59,9 @@ learned_by_id = {}
 for _n, _pid in load(WORK / "aliases_auto.json", {}).items():
     learned_by_id.setdefault(_pid, _n)
     manual_alias.setdefault(_n, _pid)
+merged = load(MASTER / "merged_ids.json", {})
+praw = canonical_players(praw, merged)
+manual_alias = {a: merged.get(i, {}).get("id", i) for a, i in manual_alias.items()}
 old = load(MASTER / "players_master.json", {}).get("players", {})
 site_slugs = {p["id"]: p["slug"] for p in load(SITE_PLAYERS, []) if p.get("slug")}
 
@@ -79,9 +83,9 @@ for pid, pr in praw.items():
     players[pid] = row
 
 # ---- frozen slugs: old master > the site's current slug > new unique slug
-taken = {}
+taken = {m["slug"]: i for i, m in merged.items() if m.get("slug")}
 for pid, row in players.items():
-    s = old.get(pid, {}).get("slug") or site_slugs.get(pid)
+    s = old.get(pid, {}).get("slug") or site_slugs.get(pid) or next((m.get("target_slug") for m in merged.values() if m["id"] == pid), None)
     if s:
         row["slug"] = s
         taken.setdefault(s, pid)
@@ -110,6 +114,15 @@ for pid, row in players.items():
     if len(parts) == 2:                                   # "Shin Jinseo" -> "Jinseo Shin"
         add(f"{parts[1]} {parts[0]}", pid)
     row["aliases"] = sorted({a for a, ids in manual_alias.items() if ids == pid})
+for old_id, m in merged.items():
+    pid = m["id"]
+    if pid not in players:
+        continue
+    aliases = set(m.get("aliases", []))
+    aliases.update(lang[old_id] for lang in raw.values() if lang.get(old_id))
+    players[pid]["merged_aliases"] = sorted(aliases)
+    for alias in sorted(aliases):
+        add(alias, pid)
 for alias, pid in manual_alias.items():
     if pid in players:
         add(alias, pid)

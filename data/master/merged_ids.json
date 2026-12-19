@@ -1,0 +1,141 @@
+{
+  "kansai_kiin_yamaokaatsuya": {
+    "aliases": [
+      "山岡篤弥",
+      "山岡篤彌",
+      "山冈笃弥"
+    ],
+    "dob": "2011-06-07",
+    "id": "2616",
+    "profile": "https://kansaikiin.jp/kisi_prof/yamaokaatsuya.html",
+    "slug": "player-kansai_kiin_yamaokaatsuya",
+    "target_slug": "yamaoka-atsuya"
+  },
+  "kba_10000041": {
+    "aliases": [
+      "박진열"
+    ],
+    "dob": "1942-02-18",
+    "id": "628",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10000041",
+    "slug": "player-kba_10000041",
+    "target_slug": "park-jinyeol"
+  },
+  "kba_10000426": {
+    "aliases": [
+      "Park Jeongeun"
+    ],
+    "dob": "1986-01-06",
+    "id": "907",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10000426",
+    "slug": "park-jeongeun",
+    "target_slug": "park-jeongeun-907"
+  },
+  "kba_10000697": {
+    "aliases": [
+      "정두호"
+    ],
+    "dob": "1992-10-01",
+    "id": "1303",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10000697",
+    "slug": "player-kba_10000697",
+    "target_slug": "jeong-dooho"
+  },
+  "kba_10000941": {
+    "aliases": [
+      "Jeong Seojoon",
+      "鄭誓儁",
+      "郑誓俊",
+      "정서준"
+    ],
+    "dob": "1995-10-15",
+    "id": "1908",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10000941",
+    "slug": "jeong-seojoon",
+    "target_slug": "jeong-seojoon-1908"
+  },
+  "kba_10001013": {
+    "aliases": [
+      "도은교",
+      "都恩敎",
+      "都恩教"
+    ],
+    "dob": "1985-08-10",
+    "id": "2023",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10001013",
+    "slug": "player-kba_10001013",
+    "target_slug": "do-eungyo"
+  },
+  "kba_10001185": {
+    "aliases": [
+      "Lim Kyeongchan",
+      "任敬讚",
+      "任敬赞",
+      "임경찬"
+    ],
+    "dob": "2006-02-10",
+    "id": "2379",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10001185",
+    "slug": "lim-kyeongchan",
+    "target_slug": "lim-kyeongchan-2379"
+  },
+  "kba_10001216": {
+    "aliases": [
+      "서준우"
+    ],
+    "dob": "2007-10-17",
+    "id": "2477",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10001216",
+    "slug": "player-kba_10001216",
+    "target_slug": "seo-junwoo"
+  },
+  "kba_10001259": {
+    "aliases": [
+      "노우진",
+      "魯禹真",
+      "魯禹眞"
+    ],
+    "dob": "2008-06-11",
+    "id": "2567",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10001259",
+    "slug": "player-kba_10001259",
+    "target_slug": "noh-woojin"
+  },
+  "kba_10001281": {
+    "aliases": [
+      "Yoon Seowon",
+      "尹嶼願",
+      "尹屿愿",
+      "尹嶼愿",
+      "윤서원"
+    ],
+    "dob": "2008-04-24",
+    "id": "2556",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10001281",
+    "slug": "yoon-seowon",
+    "target_slug": "yoon-seowon-2556"
+  },
+  "kba_10001341": {
+    "aliases": [
+      "Kim Sangyeong",
+      "金尙泠",
+      "김상영"
+    ],
+    "dob": "2007-07-04",
+    "id": "2570",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10001341",
+    "slug": "kim-sangyeong",
+    "target_slug": "kim-sangyeong-2570"
+  },
+  "kba_10001367": {
+    "aliases": [
+      "악지우",
+      "岳祉佑"
+    ],
+    "dob": "2009-05-27",
+    "id": "2606",
+    "profile": "https://www.baduk.or.kr/record/player_view.asp?pkey=10001367",
+    "slug": "player-kba_10001367",
+    "target_slug": "ak-jiwoo"
+  }
+}

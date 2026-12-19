@@ -57,9 +57,13 @@ class Registry:
         config["extra"].update(read(HERE / "korea.json")["extra"])
         self.editions = config["editions"]
         master = read(MASTER / "players_master.json")["players"]
+        path = MASTER / "merged_ids.json"
+        merged = read(path) if path.exists() else {}
+        self.ids = {i: m["id"] for i, m in merged.items()}
         aliases = []
 
         def add(pid, name, language, source, confirmed=True):
+            pid = self.ids.get(pid, pid)
             if name:
                 aliases.append((pid, name, language, source, confirmed))
                 if confirmed:
@@ -67,6 +71,12 @@ class Registry:
 
         namesakes = defaultdict(set)
         for pid, p in master.items():
+            original = pid
+            pid = self.ids.get(pid, pid)
+            if original != pid and pid in master:
+                continue
+            for alias in p.get("merged_aliases", []):
+                add(pid, alias, "und", "merged")
             self.players[pid] = p["zh_tw"] or p["ja"] or p["en"]
             for lang in LANGS:
                 add(pid, p.get(lang), lang, "players_master")
@@ -75,10 +85,15 @@ class Registry:
                     if base != p[lang]:
                         namesakes[norm(base)].add(pid)
                         aliases.append((pid, base, lang, "namesake", 0))
+        for item in merged.values():
+            if item["id"] in self.players:
+                for alias in item.get("aliases", []):
+                    add(item["id"], alias, "und", "merged")
         for alias, pid in read(MASTER / "aliases_manual.json").items():
             add(pid, alias, "und", "aliases_manual")
         # The existing index includes automatic suggestions. Store them for review only.
         for name, ids in read(MASTER / "alias_index.json").items():
+            ids = {self.ids.get(i, i) for i in ids}
             for pid in ids:
                 add(pid, name, "und", "alias_index", pid in self.people.get(norm(name), ()))
             if len(ids) > 1:
@@ -88,7 +103,7 @@ class Registry:
             if len(ids | self.people[name]) > 1:
                 self.people[name].update(ids)
         db.executemany("INSERT INTO players VALUES (?,?)", sorted(self.players.items()))
-        db.executemany("INSERT INTO player_aliases VALUES (?,?,?,?,?)", sorted(aliases))
+        db.executemany("INSERT INTO player_aliases VALUES (?,?,?,?,?)", sorted(set(aliases)))
 
         aliases = []
         for line in (HERE / "catalog.jsonl").read_text(encoding="utf8").splitlines():
@@ -106,7 +121,7 @@ class Registry:
             self.names[norm(alias)].add(tid)
         aliases.extend((tid, alias, "ja", "nihonkiin", 1) for alias, tid in self.japan["events"].items())
         db.executemany("INSERT INTO tournaments VALUES (?,?,?)", [(k, *v) for k, v in sorted(self.events.items())])
-        db.executemany("INSERT INTO tournament_aliases VALUES (?,?,?,?,?)", sorted(aliases))
+        db.executemany("INSERT INTO tournament_aliases VALUES (?,?,?,?,?)", sorted(set(aliases)))
 
     def resolve(self, row):
         missing = []

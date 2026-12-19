@@ -44,19 +44,27 @@ def fetch(reader):
     for n in range(1, PAGES + 1):
         try:
             page = patient(reader, "diary_in.asp", {"pageNo": n})
-            failed = 0
         except (requests.RequestException, UnicodeError):
             yield f"{BASE}diary.asp?pageNo={n}", None   # one lost page is reported, the others still count
             failed += 1
             if failed == 3:   # three in a row: the site is down
                 break
             continue
-        found = [r[0] for r in rows(page) if len(r) == 5]
+        found = [r[0] for r in rows(page) if len(r) == 5 and re.fullmatch(r"\d{4}-\d\d-\d\d", r[0])]
+        if not found:
+            yield f"{BASE}diary.asp?pageNo={n}", None
+            failed += 1
+            if failed == 3:
+                break
+            continue
+        failed = 0
         yield BASE + "diary.asp", page
         newest = max(found, default="")
         oldest = oldest or newest
-        if not found or (date.fromisoformat(oldest) - date.fromisoformat(min(found))).days > 16:
+        if (date.fromisoformat(oldest) - date.fromisoformat(min(found))).days > 16:
             break
+    else:
+        yield BASE + "diary.asp?incomplete", None
     try:
         yield BASE + "schedule.asp", patient(reader, "schedule_in.asp", {})
     except (requests.RequestException, UnicodeError):

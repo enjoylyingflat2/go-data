@@ -8,7 +8,7 @@ on:
     - cron: "30 20 * * *"   # 04:30 Taiwan time every day
   workflow_dispatch: {}
   push:                     # a changed pipeline is tried out at once; only main publishes
-    paths: ["data/scripts/**", ".github/workflows/daily.yml"]
+    paths: ["data/scripts/**", "data/master/merged_ids.json", "data/master/update_baseline.json", ".github/workflows/daily.yml"]
 permissions:
   contents: write
 concurrency:
@@ -39,6 +39,14 @@ jobs:
       - name: Check before publishing (new games really arrived, nothing shrank)
         env: { GO_OUT: out }
         run: python -X utf8 data/scripts/check_update.py
+      - name: Keep the download and identity reports
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: checks-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            data/raw/goratings/crawl_state.json
+            data/work/identity_report.json
       - name: Collect schedules and check results
         id: schedule
         if: ${{ !cancelled() }}
@@ -53,7 +61,7 @@ jobs:
             # Never publish failed rating builds. Use the last committed names without new GoRatings games.
             backup="$(mktemp -d)"
             git archive HEAD data/master data/pipeline | tar -xf - -C "$backup"
-            python -X utf8 "$backup/data/pipeline/run.py" --state "$GITHUB_WORKSPACE/data/pipeline/state" --out "$GITHUB_WORKSPACE/out" || code=$?
+            python -X utf8 "$backup/data/pipeline/run.py" --intraday --state "$GITHUB_WORKSPACE/data/pipeline/state" --out "$GITHUB_WORKSPACE/out" || code=$?
           fi
           if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
           python - "$code" <<'PY'

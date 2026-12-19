@@ -28,6 +28,14 @@ jobs:
           code=0
           python -X utf8 data/pipeline/run.py --intraday || code=$?
           if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          health = json.loads(Path("out/health.json").read_text(encoding="utf8"))
+          assert not health["offline"] and all("age_days" in s for s in health["sources"].values())
+          assert health["ratings_success"] == health["sources"]["goratings"]["last_success"]
+          print("Ratings:", health["ratings_success"], "Schedules:", health["schedule_success"])
+          PY
           echo "code=$code" >> "$GITHUB_OUTPUT"
       - name: Commit
         if: ${{ github.ref == 'refs/heads/main' }}
