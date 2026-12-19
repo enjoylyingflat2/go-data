@@ -5,6 +5,7 @@ Calendar: POST schedule_in.asp            14:00 28회 농심신라면배 9국(�
 Korean time is one hour ahead of Taiwan. Events of the association's own league and youth trials are not listed on the site."""
 import json
 import re
+import time
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -15,12 +16,22 @@ from common import observation, plain
 BASE = "https://www.baduk.or.kr/record/"
 CONFIG = json.loads((Path(__file__).with_name("korea.json")).read_text(encoding="utf8"))
 KEYS = sorted(CONFIG["events"], key=len, reverse=True)
+PAUSE = 25  # seconds
 PAGES = 60   # ten rows a page; a busy fortnight fills about thirty
 
 
 def rows(page):
     body = page[page.find("<tbody"):]
     return [[plain(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)] for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S)]
+
+
+def patient(reader, page, data):
+    """From abroad the site drops every fifth page or so; a pause is enough to be let in again."""
+    try:
+        return reader.post(BASE + page, data)
+    except requests.RequestException:
+        time.sleep(PAUSE)
+        return reader.post(BASE + page, data)
 
 
 def fetch(reader):
@@ -32,11 +43,12 @@ def fetch(reader):
     oldest, failed = None, 0
     for n in range(1, PAGES + 1):
         try:
-            page = reader.post(BASE + "diary_in.asp", {"pageNo": n})
+            page = patient(reader, "diary_in.asp", {"pageNo": n})
+            failed = 0
         except (requests.RequestException, UnicodeError):
             yield f"{BASE}diary.asp?pageNo={n}", None   # one lost page is reported, the others still count
             failed += 1
-            if failed == 3:
+            if failed == 3:   # three in a row: the site is down
                 break
             continue
         found = [r[0] for r in rows(page) if len(r) == 5]
@@ -46,7 +58,7 @@ def fetch(reader):
         if not found or (date.fromisoformat(oldest) - date.fromisoformat(min(found))).days > 16:
             break
     try:
-        yield BASE + "schedule.asp", reader.post(BASE + "schedule_in.asp", {})
+        yield BASE + "schedule.asp", patient(reader, "schedule_in.asp", {})
     except (requests.RequestException, UnicodeError):
         yield BASE + "schedule.asp", None
 
