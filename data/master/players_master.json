@@ -632,7 +632,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1992-01-19",
 "slug": "player",
@@ -729,6 +729,19 @@
 "slug": "kim-hyerim",
 "aliases": []
 },
+"536": {
+"id": "536",
+"en": "Lee Jungwoo",
+"zh_tw": "李廷宇",
+"zh_cn": "李廷宇",
+"ko": "이정우",
+"ja": "李廷宇",
+"gender": "m",
+"region": "KR",
+"dob": "1981-06-01",
+"slug": "lee-jungwoo",
+"aliases": []
+},
 "1229": {
 "id": "1229",
 "en": "Kim Sedong",
@@ -753,9 +766,7 @@
 "region": "KR",
 "dob": "1979-06-02",
 "slug": "han-chongjin",
-"aliases": [
-"韓鐘鎮"
-]
+"aliases": []
 },
 "123": {
 "id": "123",
@@ -822,6 +833,19 @@
 "slug": "kang-jiseong",
 "aliases": []
 },
+"89": {
+"id": "89",
+"en": "Yue Liang",
+"zh_tw": "嶽亮",
+"zh_cn": "岳亮",
+"ko": "웨량",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "1982-07-25",
+"slug": "yue-liang",
+"aliases": []
+},
 "121": {
 "id": "121",
 "en": "Mok Jinseok",
@@ -833,9 +857,7 @@
 "region": "KR",
 "dob": "1980-01-20",
 "slug": "mok-jinseok",
-"aliases": [
-"睦鎮碩"
-]
+"aliases": []
 },
 "1082": {
 "id": "1082",
@@ -1004,6 +1026,19 @@
 "region": "CN",
 "dob": "1984-05-14",
 "slug": "xie-he",
+"aliases": []
+},
+"1227": {
+"id": "1227",
+"en": "Numadate Sakiya",
+"zh_tw": "沼館沙輝哉",
+"zh_cn": "沼馆沙辉哉",
+"ko": "누마다테 사키야",
+"ja": "沼舘沙輝哉",
+"gender": "m",
+"region": "JP",
+"dob": "1992-11-02",
+"slug": "numadate-sakiya",
 "aliases": []
 },
 "1087": {
@@ -1208,7 +1243,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": null,
 "slug": "player-kba_10000228",
@@ -1398,7 +1433,7 @@
 },
 "12": {
 "id": "12",
-"en": "Lee Yungsoo",
+"en": "Lee Yongsu",
 "zh_tw": "李勇秀",
 "zh_cn": "李勇秀",
 "ko": "이용수",
@@ -1489,7 +1524,7 @@
 },
 "127": {
 "id": "127",
-"en": "Park Shiun",
+"en": "Park Jieun",
 "zh_tw": "朴鋕恩",
 "zh_cn": "朴鋕恩",
 "ko": "박지은",
@@ -1656,17 +1691,17 @@
 "slug": "lee-nakyeong",
 "aliases": []
 },
-"kba_10001281": {
-"id": "kba_10001281",
+"2556": {
+"id": "2556",
 "en": "Yoon Seowon",
 "zh_tw": "尹嶼願",
 "zh_cn": "尹屿愿",
 "ko": "윤서원",
-"ja": "尹嶼愿",
+"ja": null,
 "gender": "m",
 "region": "KR",
 "dob": "2008-04-24",
-"slug": "yoon-seowon",
+"slug": "yoon-seowon-2556",
 "aliases": []
 },
 "1812": {
@@ -1864,19 +1899,6 @@
 "slug": "kim-minseo",
 "aliases": []
 },
-"89": {
-"id": "89",
-"en": "Yue Liang",
-"zh_tw": "嶽亮",
-"zh_cn": "岳亮",
-"ko": "웨량",
-"ja": null,
-"gender": "m",
-"region": "KR",
-"dob": "1982-07-25",
-"slug": "yue-liang",
-"aliases": []
-},
 "162": {
 "id": "162",
 "en": "Choi Kyubyeong",
@@ -1888,19 +1910,6 @@
 "region": "KR",
 "dob": "1963-05-06",
 "slug": "choi-kyubyeong",
-"aliases": []
-},
-"536": {
-"id": "536",
-"en": "Lee Jungwoo",
-"zh_tw": "李廷宇",
-"zh_cn": "李廷宇",
-"ko": "이정우",
-"ja": "李廷宇",
-"gender": "m",
-"region": "KR",
-"dob": "1981-06-01",
-"slug": "lee-jungwoo",
 "aliases": []
 },
 "1926": {
@@ -1936,7 +1945,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "f",
 "region": "KR",
 "dob": "2001-06-05",
 "slug": "player-kba_10001015",
@@ -2001,7 +2010,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "f",
 "region": "KR",
 "dob": "2002-09-15",
 "slug": "player-kba_10001074",
@@ -2031,6 +2040,19 @@
 "region": "KR",
 "dob": "1962-10-16",
 "slug": "kim-chongsu",
+"aliases": []
+},
+"2607": {
+"id": "2607",
+"en": "Kim Wondae",
+"zh_tw": "金垣垈",
+"zh_cn": "金垣垈",
+"ko": "김원대",
+"ja": "金垣垈",
+"gender": "m",
+"region": "KR",
+"dob": "2011-02-07",
+"slug": "kim-wondae",
 "aliases": []
 },
 "617": {
@@ -2122,6 +2144,45 @@
 "region": "KR",
 "dob": "1993-01-11",
 "slug": "park-junghwan",
+"aliases": []
+},
+"1086": {
+"id": "1086",
+"en": "Han Sanghoon",
+"zh_tw": "韓尙勳",
+"zh_cn": "韩尙勋",
+"ko": "한상훈",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "1988-05-16",
+"slug": "han-sanghoon",
+"aliases": []
+},
+"1246": {
+"id": "1246",
+"en": "Kim Sonjin",
+"zh_tw": "金成進",
+"zh_cn": "金成进",
+"ko": "김성진",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "1989-08-13",
+"slug": "kim-sonjin",
+"aliases": []
+},
+"2375": {
+"id": "2375",
+"en": "Kim Seonbin",
+"zh_tw": "金先彬",
+"zh_cn": "金先彬",
+"ko": "김선빈",
+"ja": null,
+"gender": "f",
+"region": "KR",
+"dob": "2001-09-23",
+"slug": "kim-seonbin",
 "aliases": []
 },
 "1814": {
@@ -2313,7 +2374,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "f",
 "region": "KR",
 "dob": "1997-05-23",
 "slug": "player-kba_10001014",
@@ -2553,32 +2614,6 @@
 "slug": "jeong-daesang",
 "aliases": []
 },
-"1246": {
-"id": "1246",
-"en": "Kim Sonjin",
-"zh_tw": "金成進",
-"zh_cn": "金成进",
-"ko": "김성진",
-"ja": null,
-"gender": "m",
-"region": "KR",
-"dob": "1989-08-13",
-"slug": "kim-sonjin",
-"aliases": []
-},
-"1086": {
-"id": "1086",
-"en": "Han Sanghoon",
-"zh_tw": "韓尙勳",
-"zh_cn": "韩尙勋",
-"ko": "한상훈",
-"ja": null,
-"gender": "m",
-"region": "KR",
-"dob": "1988-05-16",
-"slug": "han-sanghoon",
-"aliases": []
-},
 "1074": {
 "id": "1074",
 "en": "Song Ronghui",
@@ -2646,7 +2681,7 @@
 },
 "302": {
 "id": "302",
-"en": "Lee Tahye",
+"en": "Lee Dahye",
 "zh_tw": "李多慧",
 "zh_cn": "李多慧",
 "ko": "이다혜",
@@ -2664,7 +2699,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": null,
 "slug": "player-kba_10000448",
@@ -2841,7 +2876,7 @@
 },
 "103": {
 "id": "103",
-"en": "Yun Yeongseon",
+"en": "Yoon Youngsun",
 "zh_tw": "尹暎善",
 "zh_cn": "尹暎善",
 "ko": "윤영선",
@@ -3190,6 +3225,19 @@
 "slug": "kono-takashi",
 "aliases": []
 },
+"2440": {
+"id": "2440",
+"en": "Kato Yuki (f)",
+"zh_tw": "加藤優希",
+"zh_cn": "加藤 优希",
+"ko": "가토 유키(여)",
+"ja": "加藤優希",
+"gender": "f",
+"region": "JP",
+"dob": "2002-08-29",
+"slug": "kato-yuki-f",
+"aliases": []
+},
 "959": {
 "id": "959",
 "en": "Kato Yuki (m)",
@@ -3279,6 +3327,19 @@
 "region": "JP",
 "dob": "1984-05-25",
 "slug": "ohashi-hirofumi",
+"aliases": []
+},
+"1206": {
+"id": "1206",
+"en": "Shiung Feng",
+"zh_tw": "熊豐",
+"zh_cn": "熊丰",
+"ko": "시웅펑",
+"ja": "熊丰",
+"gender": "m",
+"region": "JP",
+"dob": "1978-11-23",
+"slug": "shiung-feng",
 "aliases": []
 },
 "990": {
@@ -3580,6 +3641,110 @@
 "slug": "mochizuki-kenichi",
 "aliases": []
 },
+"251": {
+"id": "251",
+"en": "Yuki Satoshi",
+"zh_tw": "結城聰",
+"zh_cn": "结城聪",
+"ko": "유키 사토시",
+"ja": "結城聡",
+"gender": "m",
+"region": "JP",
+"dob": "1972-02-11",
+"slug": "yuki-satoshi",
+"aliases": []
+},
+"945": {
+"id": "945",
+"en": "Tanaka Hideharu",
+"zh_tw": "田中秀春",
+"zh_cn": "田中秀春",
+"ko": "다나카 히데하루",
+"ja": "田中秀春",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "tanaka-hideharu",
+"aliases": []
+},
+"702": {
+"id": "702",
+"en": "Shiraishi Kyoko",
+"zh_tw": "白石京子",
+"zh_cn": "白石京子",
+"ko": "Shiraishi Kyoko",
+"ja": "白石京子",
+"gender": "f",
+"region": "JP",
+"dob": "1969-08-30",
+"slug": "shiraishi-kyoko",
+"aliases": []
+},
+"1630": {
+"id": "1630",
+"en": "Yamazaki Yoshihiro",
+"zh_tw": "山崎吉廣",
+"zh_cn": "山崎吉广",
+"ko": "Yamazaki Yoshihiro",
+"ja": "山﨑吉廣",
+"gender": "m",
+"region": "JP",
+"dob": "1948-04-06",
+"slug": "yamazaki-yoshihiro",
+"aliases": []
+},
+"783": {
+"id": "783",
+"en": "Kitano Ryo",
+"zh_tw": "北野亮",
+"zh_cn": "北野亮",
+"ko": "Kitano Ryo",
+"ja": "北野亮",
+"gender": "m",
+"region": "JP",
+"dob": "1969-09-08",
+"slug": "kitano-ryo",
+"aliases": []
+},
+"793": {
+"id": "793",
+"en": "Araki Issei",
+"zh_tw": "荒木一成",
+"zh_cn": "荒木一成",
+"ko": "아라키 잇세이",
+"ja": "荒木一成",
+"gender": "m",
+"region": "JP",
+"dob": "1977-08-16",
+"slug": "araki-issei",
+"aliases": []
+},
+"360": {
+"id": "360",
+"en": "Fujii Shuya",
+"zh_tw": "藤井秀哉",
+"zh_cn": "藤井秀哉",
+"ko": "후지이 슈야",
+"ja": "藤井秀哉",
+"gender": "m",
+"region": "JP",
+"dob": "1980-09-10",
+"slug": "fujii-shuya",
+"aliases": []
+},
+"707": {
+"id": "707",
+"en": "Konishi Kazuko",
+"zh_tw": "小西和子",
+"zh_cn": "小西和子",
+"ko": "고니시 가즈코",
+"ja": "小西和子",
+"gender": "f",
+"region": "JP",
+"dob": "1972-10-28",
+"slug": "konishi-kazuko",
+"aliases": []
+},
 "1013": {
 "id": "1013",
 "en": "Kim Hyun Jung",
@@ -3604,6 +3769,19 @@
 "region": "JP",
 "dob": "1973-10-04",
 "slug": "yoshihara-yukari",
+"aliases": []
+},
+"139": {
+"id": "139",
+"en": "Chinen Kaori",
+"zh_tw": "知念薰",
+"zh_cn": "知念薰",
+"ko": "지넨 가오리",
+"ja": "知念かおり",
+"gender": "f",
+"region": "JP",
+"dob": "1974-07-28",
+"slug": "chinen-kaori",
 "aliases": []
 },
 "1001": {
@@ -3710,19 +3888,6 @@
 "slug": "adachi-toshimasa",
 "aliases": []
 },
-"251": {
-"id": "251",
-"en": "Yuki Satoshi",
-"zh_tw": "結城聰",
-"zh_cn": "结城聪",
-"ko": "유키 사토시",
-"ja": "結城聡",
-"gender": "m",
-"region": "JP",
-"dob": "1972-02-11",
-"slug": "yuki-satoshi",
-"aliases": []
-},
 "1465": {
 "id": "1465",
 "en": "Abe Yoshiki",
@@ -3773,6 +3938,19 @@
 "region": "JP",
 "dob": "1952-03-30",
 "slug": "sonoda-yuichi",
+"aliases": []
+},
+"1609": {
+"id": "1609",
+"en": "Onishi Ryuhei",
+"zh_tw": "大西龍平",
+"zh_cn": "大西龙平",
+"ko": "오니시 류헤이",
+"ja": "大西竜平",
+"gender": "m",
+"region": "JP",
+"dob": "2000-03-14",
+"slug": "onishi-ryuhei",
 "aliases": []
 },
 "1989": {
@@ -3905,19 +4083,6 @@
 "slug": "mimura-tomoyasu",
 "aliases": []
 },
-"139": {
-"id": "139",
-"en": "Chinen Kaori",
-"zh_tw": "知念薰",
-"zh_cn": "知念薰",
-"ko": "지넨 가오리",
-"ja": "知念かおり",
-"gender": "f",
-"region": "JP",
-"dob": "1974-07-28",
-"slug": "chinen-kaori",
-"aliases": []
-},
 "774": {
 "id": "774",
 "en": "Aoki Shinichi",
@@ -4020,32 +4185,6 @@
 "region": "JP",
 "dob": "1958-11-07",
 "slug": "wang-li-chen",
-"aliases": []
-},
-"1630": {
-"id": "1630",
-"en": "Yamazaki Yoshihiro",
-"zh_tw": "山崎吉廣",
-"zh_cn": "山崎吉广",
-"ko": "Yamazaki Yoshihiro",
-"ja": "山﨑吉廣",
-"gender": "m",
-"region": "JP",
-"dob": "1948-04-06",
-"slug": "yamazaki-yoshihiro",
-"aliases": []
-},
-"360": {
-"id": "360",
-"en": "Fujii Shuya",
-"zh_tw": "藤井秀哉",
-"zh_cn": "藤井秀哉",
-"ko": "후지이 슈야",
-"ja": "藤井秀哉",
-"gender": "m",
-"region": "JP",
-"dob": "1980-09-10",
-"slug": "fujii-shuya",
 "aliases": []
 },
 "838": {
@@ -4176,6 +4315,19 @@
 "region": "JP",
 "dob": "1985-08-19",
 "slug": "anzai-nobuaki",
+"aliases": []
+},
+"839": {
+"id": "839",
+"en": "Shimojima Yohei",
+"zh_tw": "下島陽平",
+"zh_cn": "下岛阳平",
+"ko": "시모지마 요헤이",
+"ja": "下島陽平",
+"gender": "m",
+"region": "JP",
+"dob": "1978-11-21",
+"slug": "shimojima-yohei",
 "aliases": []
 },
 "1238": {
@@ -4347,6 +4499,19 @@
 "slug": "sakai-kentaro",
 "aliases": []
 },
+"2360": {
+"id": "2360",
+"en": "Fujita Reo",
+"zh_tw": "藤田憐央",
+"zh_cn": "藤田怜央",
+"ko": "후지타 레오",
+"ja": "藤田怜央",
+"gender": "m",
+"region": "JP",
+"dob": "2013-04-25",
+"slug": "fujita-reo",
+"aliases": []
+},
 "246": {
 "id": "246",
 "en": "Chang Luhsiang",
@@ -4414,7 +4579,7 @@
 },
 "1607": {
 "id": "1607",
-"en": "Watanabe Yuu",
+"en": "Watanabe Yu",
 "zh_tw": "渡辺由宇",
 "zh_cn": "渡辺由宇",
 "ko": "와타나베 유",
@@ -4568,19 +4733,6 @@
 "slug": "moriyama-naoki",
 "aliases": []
 },
-"1227": {
-"id": "1227",
-"en": "Numadate Sakiya",
-"zh_tw": "沼館沙輝哉",
-"zh_cn": "沼馆沙辉哉",
-"ko": "누마다테 사키야",
-"ja": "沼舘沙輝哉",
-"gender": "m",
-"region": "JP",
-"dob": "1992-11-02",
-"slug": "numadate-sakiya",
-"aliases": []
-},
 "1131": {
 "id": "1131",
 "en": "Takashima Takeshi",
@@ -4592,6 +4744,19 @@
 "region": "JP",
 "dob": "1986-12-17",
 "slug": "takashima-takeshi",
+"aliases": []
+},
+"1327": {
+"id": "1327",
+"en": "Lin Junyan",
+"zh_tw": "林君諺",
+"zh_cn": "林君谚",
+"ko": "린쥔옌",
+"ja": "林君諺",
+"gender": "m",
+"region": "TW",
+"dob": "1997-11-26",
+"slug": "lin-junyan",
 "aliases": []
 },
 "986": {
@@ -4644,6 +4809,45 @@
 "region": "JP",
 "dob": "1980-06-05",
 "slug": "kawada-kohei",
+"aliases": []
+},
+"571": {
+"id": "571",
+"en": "Zhou Pingqiang",
+"zh_tw": "周平強",
+"zh_cn": "周平强",
+"ko": "저우핑창",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1982-12-24",
+"slug": "zhou-pingqiang",
+"aliases": []
+},
+"359": {
+"id": "359",
+"en": "Zhang Kaixin",
+"zh_tw": "張凱馨",
+"zh_cn": "张凯馨",
+"ko": "장카이신",
+"ja": null,
+"gender": "f",
+"region": "TW",
+"dob": "1980-07-04",
+"slug": "zhang-kaixin",
+"aliases": []
+},
+"1659": {
+"id": "1659",
+"en": "Liao Guanhong",
+"zh_tw": "廖冠泓",
+"zh_cn": "廖冠泓",
+"ko": "랴오관훙",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1993-02-25",
+"slug": "liao-guanhong",
 "aliases": []
 },
 "2206": {
@@ -5023,32 +5227,6 @@
 "slug": "takayama-nonoka",
 "aliases": []
 },
-"2440": {
-"id": "2440",
-"en": "Kato Yuki (f)",
-"zh_tw": "加藤優希",
-"zh_cn": "加藤 优希",
-"ko": "가토 유키(여)",
-"ja": "加藤優希",
-"gender": "f",
-"region": "JP",
-"dob": "2002-08-29",
-"slug": "kato-yuki-f",
-"aliases": []
-},
-"783": {
-"id": "783",
-"en": "Kitano Ryo",
-"zh_tw": "北野亮",
-"zh_cn": "北野亮",
-"ko": "Kitano Ryo",
-"ja": "北野亮",
-"gender": "m",
-"region": "JP",
-"dob": "1969-09-08",
-"slug": "kitano-ryo",
-"aliases": []
-},
 "2138": {
 "id": "2138",
 "en": "Omori Ran",
@@ -5060,19 +5238,6 @@
 "region": "JP",
 "dob": "2002-08-14",
 "slug": "omori-ran",
-"aliases": []
-},
-"1609": {
-"id": "1609",
-"en": "Onishi Ryuhei",
-"zh_tw": "大西龍平",
-"zh_cn": "大西龙平",
-"ko": "오니시 류헤이",
-"ja": "大西竜平",
-"gender": "m",
-"region": "JP",
-"dob": "2000-03-14",
-"slug": "onishi-ryuhei",
 "aliases": []
 },
 "2178": {
@@ -5374,6 +5539,19 @@
 "slug": "chen-yiming",
 "aliases": []
 },
+"172": {
+"id": "172",
+"en": "Okada Yumiko",
+"zh_tw": "岡田結美子",
+"zh_cn": "冈田结美子",
+"ko": "오카다 유미코",
+"ja": "岡田結美子",
+"gender": "f",
+"region": "JP",
+"dob": "1970-06-22",
+"slug": "okada-yumiko",
+"aliases": []
+},
 "892": {
 "id": "892",
 "en": "Koyama Terumi",
@@ -5426,17 +5604,17 @@
 "slug": "ishida-yoshio",
 "aliases": []
 },
-"359": {
-"id": "359",
-"en": "Zhang Kaixin",
-"zh_tw": "張凱馨",
-"zh_cn": "张凯馨",
-"ko": "장카이신",
-"ja": null,
-"gender": "f",
-"region": "TW",
-"dob": "1980-07-04",
-"slug": "zhang-kaixin",
+"1230": {
+"id": "1230",
+"en": "Tsuruta Kazushi",
+"zh_tw": "鶴田和志",
+"zh_cn": "鹤田和志",
+"ko": "쓰루타 가즈시",
+"ja": "鶴田和志",
+"gender": "m",
+"region": "JP",
+"dob": "1995-05-14",
+"slug": "tsuruta-kazushi",
 "aliases": []
 },
 "1186": {
@@ -5489,19 +5667,6 @@
 "region": "JP",
 "dob": "1979-11-26",
 "slug": "tamura-chiaki",
-"aliases": []
-},
-"172": {
-"id": "172",
-"en": "Okada Yumiko",
-"zh_tw": "岡田結美子",
-"zh_cn": "冈田结美子",
-"ko": "오카다 유미코",
-"ja": "岡田結美子",
-"gender": "f",
-"region": "JP",
-"dob": "1970-06-22",
-"slug": "okada-yumiko",
 "aliases": []
 },
 "891": {
@@ -5647,6 +5812,19 @@
 "slug": "hara-sachiko",
 "aliases": []
 },
+"1095": {
+"id": "1095",
+"en": "Hatanaka Hoshinobu",
+"zh_tw": "畠中星信",
+"zh_cn": "畠中星信",
+"ko": "하타나카 호시노부",
+"ja": "畠中星信",
+"gender": "m",
+"region": "JP",
+"dob": "1987-06-10",
+"slug": "hatanaka-hoshinobu",
+"aliases": []
+},
 "349": {
 "id": "349",
 "en": "Tsuruyama Atsushi",
@@ -5684,6 +5862,19 @@
 "region": "JP",
 "dob": "1983-11-25",
 "slug": "tajima-shingo",
+"aliases": []
+},
+"1476": {
+"id": "1476",
+"en": "Muraoka Mika",
+"zh_tw": "村岡美香",
+"zh_cn": "村冈美香",
+"ko": "Muraoka Mika",
+"ja": "村岡美香",
+"gender": "f",
+"region": "JP",
+"dob": "1963-09-19",
+"slug": "muraoka-mika",
 "aliases": []
 },
 "1535": {
@@ -5866,19 +6057,6 @@
 "region": "JP",
 "dob": "1973-06-29",
 "slug": "sekiyama-toshimichi",
-"aliases": []
-},
-"1095": {
-"id": "1095",
-"en": "Hatanaka Hoshinobu",
-"zh_tw": "畠中星信",
-"zh_cn": "畠中星信",
-"ko": "하타나카 호시노부",
-"ja": "畠中星信",
-"gender": "m",
-"region": "JP",
-"dob": "1987-06-10",
-"slug": "hatanaka-hoshinobu",
 "aliases": []
 },
 "2373": {
@@ -6065,7 +6243,7 @@
 },
 "1464": {
 "id": "1464",
-"en": "Watanabe Kouki",
+"en": "Watanabe Koki",
 "zh_tw": "渡辺貢規",
 "zh_cn": "渡辺贡规",
 "ko": "와타나베 고키",
@@ -6453,6 +6631,19 @@
 "slug": "hashiyama-shozo",
 "aliases": []
 },
+"1349": {
+"id": "1349",
+"en": "Taguchi Misei",
+"zh_tw": "田口美星",
+"zh_cn": "田口 美星",
+"ko": "다구치 미세이",
+"ja": "田口美星",
+"gender": "f",
+"region": "JP",
+"dob": "1993-03-19",
+"slug": "taguchi-misei",
+"aliases": []
+},
 "2104": {
 "id": "2104",
 "en": "Ishii Shiro",
@@ -6464,6 +6655,32 @@
 "region": "JP",
 "dob": "1946-05-04",
 "slug": "ishii-shiro",
+"aliases": []
+},
+"1445": {
+"id": "1445",
+"en": "Inaba Karin",
+"zh_tw": "稻葉花梨",
+"zh_cn": "稻叶花梨",
+"ko": "Inaba Karin",
+"ja": "稲葉かりん",
+"gender": "f",
+"region": "JP",
+"dob": "1999-03-17",
+"slug": "inaba-karin",
+"aliases": []
+},
+"1561": {
+"id": "1561",
+"en": "Meyer Francis",
+"zh_tw": "弗朗西斯",
+"zh_cn": "弗朗西斯",
+"ko": "프랜시스 마이어",
+"ja": "マイヤー・フランシス",
+"gender": "m",
+"region": "JP",
+"dob": "1990-08-28",
+"slug": "meyer-francis",
 "aliases": []
 },
 "1270": {
@@ -6492,19 +6709,6 @@
 "slug": "fujiwara-katsuya",
 "aliases": []
 },
-"1445": {
-"id": "1445",
-"en": "Inaba Karin",
-"zh_tw": "稻葉花梨",
-"zh_cn": "稻叶花梨",
-"ko": "Inaba Karin",
-"ja": "稲葉かりん",
-"gender": "f",
-"region": "JP",
-"dob": "1999-03-17",
-"slug": "inaba-karin",
-"aliases": []
-},
 "1174": {
 "id": "1174",
 "en": "Oda Hiromitsu",
@@ -6516,6 +6720,19 @@
 "region": "JP",
 "dob": "1963-07-05",
 "slug": "oda-hiromitsu",
+"aliases": []
+},
+"1540": {
+"id": "1540",
+"en": "Shibano Toramaru",
+"zh_tw": "芝野虎丸",
+"zh_cn": "芝野虎丸",
+"ko": "시바노 도라마루",
+"ja": "芝野虎丸",
+"gender": "m",
+"region": "JP",
+"dob": "1999-11-09",
+"slug": "shibano-toramaru",
 "aliases": []
 },
 "1839": {
@@ -6544,6 +6761,19 @@
 "slug": "furuya-masao",
 "aliases": []
 },
+"1813": {
+"id": "1813",
+"en": "Yoshida Shoji",
+"zh_tw": "吉田升司",
+"zh_cn": "吉田升司",
+"ko": "Yoshida Shoji",
+"ja": "吉田昇司",
+"gender": "m",
+"region": "JP",
+"dob": "1966-09-30",
+"slug": "yoshida-shoji",
+"aliases": []
+},
 "1451": {
 "id": "1451",
 "en": "Hsu Chia Yuan",
@@ -6555,6 +6785,19 @@
 "region": "JP",
 "dob": "1997-12-24",
 "slug": "hsu-chia-yuan",
+"aliases": []
+},
+"1344": {
+"id": "1344",
+"en": "Kazama Jun",
+"zh_tw": "風間隼",
+"zh_cn": "风间隼",
+"ko": "가자마 준",
+"ja": "風間隼",
+"gender": "m",
+"region": "JP",
+"dob": "1991-02-02",
+"slug": "kazama-jun",
 "aliases": []
 },
 "1420": {
@@ -6648,6 +6891,19 @@
 "slug": "kanazawa-makoto",
 "aliases": []
 },
+"572": {
+"id": "572",
+"en": "Xiao Zhenghao",
+"zh_tw": "蕭正浩",
+"zh_cn": "萧正浩",
+"ko": "샤오정하오",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1988-10-05",
+"slug": "xiao-zhenghao",
+"aliases": []
+},
 "82": {
 "id": "82",
 "en": "Takemiya Masaki",
@@ -6674,6 +6930,32 @@
 "slug": "yang-dingxin",
 "aliases": []
 },
+"1304": {
+"id": "1304",
+"en": "Wang Yuanjun",
+"zh_tw": "王元均",
+"zh_cn": "王元均",
+"ko": "왕위안쥔",
+"ja": "王元均",
+"gender": "m",
+"region": "TW",
+"dob": "1996-03-14",
+"slug": "wang-yuanjun",
+"aliases": []
+},
+"1541": {
+"id": "1541",
+"en": "Lin Xiuping",
+"zh_tw": "林修平",
+"zh_cn": "林修平",
+"ko": "Lin Xiuping",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1992-03-08",
+"slug": "lin-xiuping",
+"aliases": []
+},
 "1110": {
 "id": "1110",
 "en": "Tajiri Yuto",
@@ -6685,6 +6967,19 @@
 "region": "JP",
 "dob": "1991-03-09",
 "slug": "tajiri-yuto",
+"aliases": []
+},
+"583": {
+"id": "583",
+"en": "Chen Yixiang",
+"zh_tw": "陳義翔",
+"zh_cn": "陈义翔",
+"ko": "천이샹",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1983-11-07",
+"slug": "chen-yixiang",
 "aliases": []
 },
 "1011": {
@@ -6726,30 +7021,17 @@
 "slug": "kobayashi-koichi",
 "aliases": []
 },
-"1561": {
-"id": "1561",
-"en": "Meyer Francis",
-"zh_tw": "弗朗西斯",
-"zh_cn": "弗朗西斯",
-"ko": "프랜시스 마이어",
-"ja": "マイヤー・フランシス",
+"2623": {
+"id": "2623",
+"en": "Uchiyama Takeaki",
+"zh_tw": "內山武曉",
+"zh_cn": "内山武晓",
+"ko": "Uchiyama Takeaki",
+"ja": "内山武暁",
 "gender": "m",
 "region": "JP",
-"dob": "1990-08-28",
-"slug": "meyer-francis",
-"aliases": []
-},
-"2360": {
-"id": "2360",
-"en": "Fujita Reo",
-"zh_tw": "藤田憐央",
-"zh_cn": "藤田怜央",
-"ko": "후지타 레오",
-"ja": "藤田怜央",
-"gender": "m",
-"region": "JP",
-"dob": "2013-04-25",
-"slug": "fujita-reo",
+"dob": "2009-05-26",
+"slug": "uchiyama-takeaki",
 "aliases": []
 },
 "2534": {
@@ -6763,19 +7045,6 @@
 "region": "JP",
 "dob": "2006-12-23",
 "slug": "takahashi-suketasu",
-"aliases": []
-},
-"1349": {
-"id": "1349",
-"en": "Taguchi Misei",
-"zh_tw": "田口美星",
-"zh_cn": "田口 美星",
-"ko": "다구치 미세이",
-"ja": "田口美星",
-"gender": "f",
-"region": "JP",
-"dob": "1993-03-19",
-"slug": "taguchi-misei",
 "aliases": []
 },
 "802": {
@@ -6895,19 +7164,6 @@
 "slug": "ito-kayoko",
 "aliases": []
 },
-"707": {
-"id": "707",
-"en": "Konishi Kazuko",
-"zh_tw": "小西和子",
-"zh_cn": "小西和子",
-"ko": "고니시 가즈코",
-"ja": "小西和子",
-"gender": "f",
-"region": "JP",
-"dob": "1972-10-28",
-"slug": "konishi-kazuko",
-"aliases": []
-},
 "881": {
 "id": "881",
 "en": "Imai Kazuhiro",
@@ -6958,6 +7214,19 @@
 "region": "JP",
 "dob": "1956-04-16",
 "slug": "maruyama-toyoji",
+"aliases": []
+},
+"kansai_kiin_fujisawananami": {
+"id": "kansai_kiin_fujisawananami",
+"en": "Fujisawa Nanami",
+"zh_tw": "藤澤ななみ",
+"zh_cn": "藤泽ななみ",
+"ko": "藤澤ななみ",
+"ja": "藤澤ななみ",
+"gender": "f",
+"region": "JP",
+"dob": "2008-11-06",
+"slug": "player-kansai_kiin_fujisawananami",
 "aliases": []
 },
 "2617": {
@@ -7025,19 +7294,6 @@
 "slug": "okuma-yuto",
 "aliases": []
 },
-"702": {
-"id": "702",
-"en": "Shiraishi Kyoko",
-"zh_tw": "白石京子",
-"zh_cn": "白石京子",
-"ko": "Shiraishi Kyoko",
-"ja": "白石京子",
-"gender": "f",
-"region": "JP",
-"dob": "1969-08-30",
-"slug": "shiraishi-kyoko",
-"aliases": []
-},
 "504": {
 "id": "504",
 "en": "Hayashi Kozo",
@@ -7075,19 +7331,6 @@
 "region": "JP",
 "dob": "1987-01-21",
 "slug": "oda-teppei",
-"aliases": []
-},
-"1813": {
-"id": "1813",
-"en": "Yoshida Shoji",
-"zh_tw": "吉田升司",
-"zh_cn": "吉田升司",
-"ko": "Yoshida Shoji",
-"ja": "吉田昇司",
-"gender": "m",
-"region": "JP",
-"dob": "1966-09-30",
-"slug": "yoshida-shoji",
 "aliases": []
 },
 "700": {
@@ -7207,19 +7450,6 @@
 "slug": "chang-fukang",
 "aliases": []
 },
-"839": {
-"id": "839",
-"en": "Shimojima Yohei",
-"zh_tw": "下島陽平",
-"zh_cn": "下岛阳平",
-"ko": "시모지마 요헤이",
-"ja": "下島陽平",
-"gender": "m",
-"region": "JP",
-"dob": "1978-11-21",
-"slug": "shimojima-yohei",
-"aliases": []
-},
 "2250": {
 "id": "2250",
 "en": "Cho Kosumi",
@@ -7272,6 +7502,19 @@
 "slug": "tanaka-yuki",
 "aliases": []
 },
+"1554": {
+"id": "1554",
+"en": "Chang Ruei Jie",
+"zh_tw": "張瑞傑",
+"zh_cn": "张瑞杰",
+"ko": "장루이제",
+"ja": "張瑞傑",
+"gender": "m",
+"region": "JP",
+"dob": "1999-01-16",
+"slug": "chang-ruei-jie",
+"aliases": []
+},
 "1778": {
 "id": "1778",
 "en": "Torii Yuta",
@@ -7296,32 +7539,6 @@
 "region": "JP",
 "dob": "1997-01-02",
 "slug": "terada-shuta",
-"aliases": []
-},
-"1230": {
-"id": "1230",
-"en": "Tsuruta Kazushi",
-"zh_tw": "鶴田和志",
-"zh_cn": "鹤田和志",
-"ko": "쓰루타 가즈시",
-"ja": "鶴田和志",
-"gender": "m",
-"region": "JP",
-"dob": "1995-05-14",
-"slug": "tsuruta-kazushi",
-"aliases": []
-},
-"1540": {
-"id": "1540",
-"en": "Shibano Toramaru",
-"zh_tw": "芝野虎丸",
-"zh_cn": "芝野虎丸",
-"ko": "시바노 도라마루",
-"ja": "芝野虎丸",
-"gender": "m",
-"region": "JP",
-"dob": "1999-11-09",
-"slug": "shibano-toramaru",
 "aliases": []
 },
 "956": {
@@ -7571,19 +7788,6 @@
 "slug": "katayama-yasuo",
 "aliases": []
 },
-"1206": {
-"id": "1206",
-"en": "Shiung Feng",
-"zh_tw": "熊豐",
-"zh_cn": "熊丰",
-"ko": "시웅펑",
-"ja": "熊丰",
-"gender": "m",
-"region": "JP",
-"dob": "1978-11-23",
-"slug": "shiung-feng",
-"aliases": []
-},
 "769": {
 "id": "769",
 "en": "Iwamaru Taira",
@@ -7699,6 +7903,58 @@
 "region": "JP",
 "dob": null,
 "slug": "miyazaki-shimako",
+"aliases": []
+},
+"1905": {
+"id": "1905",
+"en": "Sato Machiko",
+"zh_tw": "佐藤真知子",
+"zh_cn": "佐藤真知子",
+"ko": "Sato Machiko",
+"ja": "佐藤真知子",
+"gender": "f",
+"region": "JP",
+"dob": null,
+"slug": "sato-machiko",
+"aliases": []
+},
+"1014": {
+"id": "1014",
+"en": "Nakayama Kaoru",
+"zh_tw": "中山薰",
+"zh_cn": "中山薰",
+"ko": "나카야마 가오루",
+"ja": "中山薫",
+"gender": "f",
+"region": "JP",
+"dob": "1956-01-05",
+"slug": "nakayama-kaoru",
+"aliases": []
+},
+"1756": {
+"id": "1756",
+"en": "Inoue Ayako",
+"zh_tw": "井上綾子",
+"zh_cn": "井上绫子",
+"ko": "Inoue Ayako",
+"ja": "井上綾子",
+"gender": "f",
+"region": "JP",
+"dob": null,
+"slug": "inoue-ayako",
+"aliases": []
+},
+"2599": {
+"id": "2599",
+"en": "Kikuchi Yoshio",
+"zh_tw": "菊地義雄",
+"zh_cn": "菊地义雄",
+"ko": "기쿠치 요시오",
+"ja": "菊地義雄",
+"gender": "m",
+"region": "JP",
+"dob": "1967-07-23",
+"slug": "kikuchi-yoshio",
 "aliases": []
 },
 "1059": {
@@ -7935,19 +8191,6 @@
 "slug": "xu-haohong",
 "aliases": []
 },
-"1304": {
-"id": "1304",
-"en": "Wang Yuanjun",
-"zh_tw": "王元均",
-"zh_cn": "王元均",
-"ko": "왕위안쥔",
-"ja": "王元均",
-"gender": "m",
-"region": "TW",
-"dob": "1996-03-14",
-"slug": "wang-yuanjun",
-"aliases": []
-},
 "1201": {
 "id": "1201",
 "en": "Han Taehee",
@@ -8078,19 +8321,6 @@
 "slug": "okada-shinichiro",
 "aliases": []
 },
-"572": {
-"id": "572",
-"en": "Xiao Zhenghao",
-"zh_tw": "蕭正浩",
-"zh_cn": "萧正浩",
-"ko": "샤오정하오",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1988-10-05",
-"slug": "xiao-zhenghao",
-"aliases": []
-},
 "327": {
 "id": "327",
 "en": "Li Zhe",
@@ -8208,19 +8438,6 @@
 "slug": "arimura-hiroshi",
 "aliases": []
 },
-"1476": {
-"id": "1476",
-"en": "Muraoka Mika",
-"zh_tw": "村岡美香",
-"zh_cn": "村冈美香",
-"ko": "Muraoka Mika",
-"ja": "村岡美香",
-"gender": "f",
-"region": "JP",
-"dob": "1963-09-19",
-"slug": "muraoka-mika",
-"aliases": []
-},
 "1452": {
 "id": "1452",
 "en": "Miyamoto Chiharu",
@@ -8232,19 +8449,6 @@
 "region": "JP",
 "dob": "1994-04-05",
 "slug": "miyamoto-chiharu",
-"aliases": []
-},
-"1014": {
-"id": "1014",
-"en": "Nakayama Kaoru",
-"zh_tw": "中山薰",
-"zh_cn": "中山薰",
-"ko": "나카야마 가오루",
-"ja": "中山薫",
-"gender": "f",
-"region": "JP",
-"dob": "1956-01-05",
-"slug": "nakayama-kaoru",
 "aliases": []
 },
 "1829": {
@@ -8299,6 +8503,71 @@
 "slug": "shoji-kazuko",
 "aliases": []
 },
+"1216": {
+"id": "1216",
+"en": "Inoue Hatsue",
+"zh_tw": "井上初枝",
+"zh_cn": "井上初枝",
+"ko": "이노우에 하츠에",
+"ja": "井上初枝",
+"gender": "f",
+"region": "JP",
+"dob": "1945-11-06",
+"slug": "inoue-hatsue",
+"aliases": []
+},
+"1185": {
+"id": "1185",
+"en": "Nakamura Kuniko",
+"zh_tw": "中村邦子",
+"zh_cn": "中村邦子",
+"ko": "나카무라 구니코",
+"ja": "中村邦子",
+"gender": "f",
+"region": "JP",
+"dob": null,
+"slug": "nakamura-kuniko",
+"aliases": []
+},
+"1266": {
+"id": "1266",
+"en": "Tanimiya Ayako",
+"zh_tw": "谷宮絢子",
+"zh_cn": "谷宫绚子",
+"ko": "아오야마 아야코",
+"ja": "谷宮絢子",
+"gender": "f",
+"region": "JP",
+"dob": "1946-02-02",
+"slug": "tanimiya-ayako",
+"aliases": []
+},
+"950": {
+"id": "950",
+"en": "Cheng Ming Chi",
+"zh_tw": "鄭銘琦",
+"zh_cn": "郑铭琦",
+"ko": "Cheng Ming Chi",
+"ja": "鄭銘琦",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "cheng-ming-chi",
+"aliases": []
+},
+"1094": {
+"id": "1094",
+"en": "Furusho Katsuko",
+"zh_tw": "古莊勝子",
+"zh_cn": "古庄胜子",
+"ko": "후루쇼 가츠코",
+"ja": "古庄勝子",
+"gender": "f",
+"region": "JP",
+"dob": "1943-07-08",
+"slug": "furusho-katsuko",
+"aliases": []
+},
 "282": {
 "id": "282",
 "en": "Hasegawa Kayoko",
@@ -8312,6 +8581,32 @@
 "slug": "hasegawa-kayoko",
 "aliases": []
 },
+"1902": {
+"id": "1902",
+"en": "Shiratori Sumiko",
+"zh_tw": "白鳥澄子",
+"zh_cn": "白鸟澄子",
+"ko": "Shiratori Sumiko",
+"ja": "白鳥澄子",
+"gender": "f",
+"region": "JP",
+"dob": null,
+"slug": "shiratori-sumiko",
+"aliases": []
+},
+"nihon_kiin_000249": {
+"id": "nihon_kiin_000249",
+"en": "Ishigure Makiko",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "f",
+"region": "JP",
+"dob": null,
+"slug": "ishigure-makiko",
+"aliases": []
+},
 "842": {
 "id": "842",
 "en": "Shinkai Hiroko",
@@ -8323,6 +8618,84 @@
 "region": "JP",
 "dob": "1958-02-13",
 "slug": "shinkai-hiroko",
+"aliases": []
+},
+"809": {
+"id": "809",
+"en": "Maeda Ryoji",
+"zh_tw": "前田良二",
+"zh_cn": "前田良二",
+"ko": "Maeda Ryoji",
+"ja": "前田良二",
+"gender": "m",
+"region": "JP",
+"dob": "1960-07-13",
+"slug": "maeda-ryoji",
+"aliases": []
+},
+"880": {
+"id": "880",
+"en": "Yasuda Yasutoshi",
+"zh_tw": "安田泰敏",
+"zh_cn": "安田泰敏",
+"ko": "Yasuda Yasutoshi",
+"ja": "安田泰敏",
+"gender": "m",
+"region": "JP",
+"dob": "1964-03-01",
+"slug": "yasuda-yasutoshi",
+"aliases": []
+},
+"834": {
+"id": "834",
+"en": "Muramatsu Ryuichi",
+"zh_tw": "村松龍一",
+"zh_cn": "村松龙一",
+"ko": "Muramatsu Ryuichi",
+"ja": "村松竜一",
+"gender": "m",
+"region": "JP",
+"dob": "1963-01-20",
+"slug": "muramatsu-ryuichi",
+"aliases": []
+},
+"2074": {
+"id": "2074",
+"en": "Takeda Misawo",
+"zh_tw": "武田美佐緒",
+"zh_cn": "武田美佐绪",
+"ko": "Takeda Misawo",
+"ja": "武田みさを",
+"gender": "f",
+"region": "JP",
+"dob": null,
+"slug": "takeda-misawo",
+"aliases": []
+},
+"785": {
+"id": "785",
+"en": "Ono Nobuyuki",
+"zh_tw": "大野伸行",
+"zh_cn": "大野伸行",
+"ko": "오노 노부유키",
+"ja": "大野伸行",
+"gender": "m",
+"region": "JP",
+"dob": "1957-01-28",
+"slug": "ono-nobuyuki",
+"aliases": []
+},
+"1904": {
+"id": "1904",
+"en": "Tanimura Kuniko",
+"zh_tw": "谷村久仁子",
+"zh_cn": "谷村久仁子",
+"ko": "Tanimura Kuniko",
+"ja": "谷村久仁子",
+"gender": "f",
+"region": "JP",
+"dob": null,
+"slug": "tanimura-kuniko",
 "aliases": []
 },
 "767": {
@@ -8351,6 +8724,19 @@
 "slug": "kusunoki-teruko",
 "aliases": []
 },
+"1213": {
+"id": "1213",
+"en": "Kanno Masashi",
+"zh_tw": "菅野昌志",
+"zh_cn": "菅野昌志",
+"ko": "Kanno Masashi",
+"ja": "菅野昌志",
+"gender": "m",
+"region": "JP",
+"dob": "1967-10-28",
+"slug": "kanno-masashi",
+"aliases": []
+},
 "29": {
 "id": "29",
 "en": "Liu Jing",
@@ -8375,6 +8761,45 @@
 "region": "JP",
 "dob": null,
 "slug": "kobayashi-reiko",
+"aliases": []
+},
+"789": {
+"id": "789",
+"en": "Miyazaki Ryutaro",
+"zh_tw": "宮崎龍太郎",
+"zh_cn": "宫崎 龙太郎",
+"ko": "미야자키 류타로",
+"ja": "宮崎龍太郎",
+"gender": "m",
+"region": "JP",
+"dob": "1972-06-16",
+"slug": "miyazaki-ryutaro",
+"aliases": []
+},
+"1467": {
+"id": "1467",
+"en": "Kanai Tenpei",
+"zh_tw": "葉井天平",
+"zh_cn": "叶井天平",
+"ko": "가나이 덴페이",
+"ja": "叶井天平",
+"gender": "m",
+"region": "JP",
+"dob": "1950-07-18",
+"slug": "kanai-tenpei",
+"aliases": []
+},
+"805": {
+"id": "805",
+"en": "Seki Kazuya",
+"zh_tw": "關和也",
+"zh_cn": "关和也",
+"ko": "Seki Kazuya",
+"ja": "関和也",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "seki-kazuya",
 "aliases": []
 },
 "1016": {
@@ -8481,19 +8906,6 @@
 "slug": "shibano-ryunosuke",
 "aliases": []
 },
-"1344": {
-"id": "1344",
-"en": "Kazama Jun",
-"zh_tw": "風間隼",
-"zh_cn": "风间隼",
-"ko": "가자마 준",
-"ja": "風間隼",
-"gender": "m",
-"region": "JP",
-"dob": "1991-02-02",
-"slug": "kazama-jun",
-"aliases": []
-},
 "1441": {
 "id": "1441",
 "en": "Yokotsuka Riki",
@@ -8505,6 +8917,19 @@
 "region": "JP",
 "dob": "1994-11-22",
 "slug": "yokotsuka-riki",
+"aliases": []
+},
+"825": {
+"id": "825",
+"en": "Takamizawa Tadao",
+"zh_tw": "高見澤忠夫",
+"zh_cn": "高见泽忠夫",
+"ko": "Takamizawa Tadao",
+"ja": "高見沢忠夫",
+"gender": "m",
+"region": "JP",
+"dob": "1938-07-20",
+"slug": "takamizawa-tadao",
 "aliases": []
 },
 "599": {
@@ -8650,6 +9075,19 @@
 "slug": "hamanaka-takamitsu",
 "aliases": []
 },
+"810": {
+"id": "810",
+"en": "Sasaka Shiro",
+"zh_tw": "佐阪志朗",
+"zh_cn": "佐阪志朗",
+"ko": "Sasaka Shiro",
+"ja": "佐坂志朗",
+"gender": "m",
+"region": "JP",
+"dob": "1969-12-08",
+"slug": "sasaka-shiro",
+"aliases": []
+},
 "807": {
 "id": "807",
 "en": "Su Kaiseki",
@@ -8663,17 +9101,56 @@
 "slug": "su-kaiseki",
 "aliases": []
 },
-"785": {
-"id": "785",
-"en": "Ono Nobuyuki",
-"zh_tw": "大野伸行",
-"zh_cn": "大野伸行",
-"ko": "오노 노부유키",
-"ja": "大野伸行",
+"781": {
+"id": "781",
+"en": "Enda Hideki",
+"zh_tw": "円田秀樹",
+"zh_cn": "円田秀树",
+"ko": "엔다 히데키",
+"ja": "円田秀樹",
 "gender": "m",
 "region": "JP",
-"dob": "1957-01-28",
-"slug": "ono-nobuyuki",
+"dob": "1966-07-19",
+"slug": "enda-hideki",
+"aliases": []
+},
+"1748": {
+"id": "1748",
+"en": "Takiguchi Masaki",
+"zh_tw": "瀧口政季",
+"zh_cn": "泷口政季",
+"ko": "Takiguchi Masaki",
+"ja": "滝口政季",
+"gender": "m",
+"region": "JP",
+"dob": "1963-06-12",
+"slug": "takiguchi-masaki",
+"aliases": []
+},
+"1239": {
+"id": "1239",
+"en": "Mashiko Fumihiko",
+"zh_tw": "益子富美彥",
+"zh_cn": "益子富美彦",
+"ko": "Mashiko Fumihiko",
+"ja": "益子富美彦",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "mashiko-fumihiko",
+"aliases": []
+},
+"288": {
+"id": "288",
+"en": "Hane Yasumasa",
+"zh_tw": "羽根泰正",
+"zh_cn": "羽根泰正",
+"ko": "하네 야스마사",
+"ja": "羽根泰正",
+"gender": "m",
+"region": "JP",
+"dob": "1944-06-25",
+"slug": "hane-yasumasa",
 "aliases": []
 },
 "1021": {
@@ -8702,6 +9179,84 @@
 "slug": "tozawa-akinobu",
 "aliases": []
 },
+"936": {
+"id": "936",
+"en": "Konagai Masaru",
+"zh_tw": "小長井克",
+"zh_cn": "小长井克",
+"ko": "Konagai Masaru",
+"ja": "小長井克",
+"gender": "m",
+"region": "JP",
+"dob": "1963-11-11",
+"slug": "konagai-masaru",
+"aliases": []
+},
+"791": {
+"id": "791",
+"en": "Aragaki Takeshi",
+"zh_tw": "新垣武",
+"zh_cn": "新垣武",
+"ko": "Aragaki Takeshi",
+"ja": "新垣武",
+"gender": "m",
+"region": "JP",
+"dob": "1956-06-04",
+"slug": "aragaki-takeshi",
+"aliases": []
+},
+"1337": {
+"id": "1337",
+"en": "Nakayama Noriyuki",
+"zh_tw": "中山典之",
+"zh_cn": "中山典之",
+"ko": "Nakayama Noriyuki",
+"ja": "中山典之",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "nakayama-noriyuki",
+"aliases": []
+},
+"142": {
+"id": "142",
+"en": "Abe Yoshiteru",
+"zh_tw": "安倍吉輝",
+"zh_cn": "安倍吉辉",
+"ko": "Abe Yoshiteru",
+"ja": "安倍吉輝",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "abe-yoshiteru",
+"aliases": []
+},
+"831": {
+"id": "831",
+"en": "Koyama Shizuo",
+"zh_tw": "小山鎮男",
+"zh_cn": "小山镇男",
+"ko": "Koyama Shizuo",
+"ja": "小山鎮男",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "koyama-shizuo",
+"aliases": []
+},
+"318": {
+"id": "318",
+"en": "Shiraishi Yutaka",
+"zh_tw": "白石裕",
+"zh_cn": "白石裕",
+"ko": "시라이시 유타카",
+"ja": "白石裕",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "shiraishi-yutaka",
+"aliases": []
+},
 "804": {
 "id": "804",
 "en": "Nakamura Hidehito",
@@ -8713,6 +9268,32 @@
 "region": "JP",
 "dob": "1945-08-19",
 "slug": "nakamura-hidehito",
+"aliases": []
+},
+"594": {
+"id": "594",
+"en": "Sugiuchi Masao",
+"zh_tw": "杉內雅男",
+"zh_cn": "杉内雅男",
+"ko": "스기우치 마사오",
+"ja": "杉内雅男",
+"gender": "m",
+"region": "JP",
+"dob": "1920-10-20",
+"slug": "sugiuchi-masao",
+"aliases": []
+},
+"592": {
+"id": "592",
+"en": "Sakata Eio",
+"zh_tw": "坂田榮男",
+"zh_cn": "坂田荣男",
+"ko": "사카다 에이오",
+"ja": "坂田栄男",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "sakata-eio",
 "aliases": []
 },
 "788": {
@@ -8741,6 +9322,32 @@
 "slug": "kojima-takaho",
 "aliases": []
 },
+"1359": {
+"id": "1359",
+"en": "Kada Katsuji",
+"zh_tw": "加田克司",
+"zh_cn": "加田克司",
+"ko": "Kada Katsuji",
+"ja": "加田克司",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kada-katsuji",
+"aliases": []
+},
+"854": {
+"id": "854",
+"en": "Fujisawa Hosai",
+"zh_tw": "藤澤朋齋",
+"zh_cn": "藤泽朋斋",
+"ko": "Fujisawa Hosai",
+"ja": "藤沢朋斎",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "fujisawa-hosai",
+"aliases": []
+},
 "938": {
 "id": "938",
 "en": "Nakaoka Jiro",
@@ -8752,6 +9359,32 @@
 "region": "JP",
 "dob": null,
 "slug": "nakaoka-jiro",
+"aliases": []
+},
+"1033": {
+"id": "1033",
+"en": "Naganuma Makoto",
+"zh_tw": "長沼信",
+"zh_cn": "长沼信",
+"ko": "Naganuma Makoto",
+"ja": "長沼信",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "naganuma-makoto",
+"aliases": []
+},
+"319": {
+"id": "319",
+"en": "Ishida Akira",
+"zh_tw": "石田章",
+"zh_cn": "石田章",
+"ko": "이시다 아키라",
+"ja": "石田章",
+"gender": "m",
+"region": "JP",
+"dob": "1949-05-23",
+"slug": "ishida-akira",
 "aliases": []
 },
 "274": {
@@ -8780,6 +9413,201 @@
 "slug": "kosugi-masaru",
 "aliases": []
 },
+"826": {
+"id": "826",
+"en": "Asano Hideaki",
+"zh_tw": "淺野英昭",
+"zh_cn": "浅野英昭",
+"ko": "Asano Hideaki",
+"ja": "浅野英昭",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "asano-hideaki",
+"aliases": []
+},
+"847": {
+"id": "847",
+"en": "Ohira Shuzo",
+"zh_tw": "大平修三",
+"zh_cn": "大平修三",
+"ko": "오히라 슈조",
+"ja": "大平修三",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ohira-shuzo",
+"aliases": []
+},
+"1": {
+"id": "1",
+"en": "Ando Takeo",
+"zh_tw": "安藤武夫",
+"zh_cn": "安藤武夫",
+"ko": "Ando Takeo",
+"ja": "安藤武夫",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ando-takeo",
+"aliases": []
+},
+"940": {
+"id": "940",
+"en": "Izumitani Masanori",
+"zh_tw": "泉谷政憲",
+"zh_cn": "泉谷政宪",
+"ko": "Izumitani Masanori",
+"ja": "泉谷政憲",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "izumitani-masanori",
+"aliases": []
+},
+"803": {
+"id": "803",
+"en": "Kitamura Hiroshi",
+"zh_tw": "北村洋司",
+"zh_cn": "北村洋司",
+"ko": "Kitamura Hiroshi",
+"ja": "北村洋司",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kitamura-hiroshi",
+"aliases": []
+},
+"855": {
+"id": "855",
+"en": "Miyashita Shuyo",
+"zh_tw": "宮下秀洋",
+"zh_cn": "宫下秀洋",
+"ko": "Miyashita Shuyo",
+"ja": "宮下秀洋",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "miyashita-shuyo",
+"aliases": []
+},
+"2094": {
+"id": "2094",
+"en": "Yamazaki Masuo",
+"zh_tw": "山崎祐男",
+"zh_cn": "山崎祐男",
+"ko": "Yamazaki Masuo",
+"ja": "山崎祐男",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "yamazaki-masuo",
+"aliases": []
+},
+"193": {
+"id": "193",
+"en": "Kato Masao",
+"zh_tw": "加藤正夫",
+"zh_cn": "加藤正夫",
+"ko": "가토 마사오",
+"ja": "加藤正夫",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kato-masao",
+"aliases": []
+},
+"1035": {
+"id": "1035",
+"en": "Kanno Kiyonori",
+"zh_tw": "菅野清規",
+"zh_cn": "菅野清规",
+"ko": "간노 기요노리",
+"ja": "菅野清規",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kanno-kiyonori",
+"aliases": []
+},
+"1215": {
+"id": "1215",
+"en": "Noguchi Hitoshi",
+"zh_tw": "野口仁",
+"zh_cn": "野口仁",
+"ko": "Noguchi Hitoshi",
+"ja": "野口仁",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "noguchi-hitoshi",
+"aliases": []
+},
+"822": {
+"id": "822",
+"en": "Honma Akio",
+"zh_tw": "本間明男",
+"zh_cn": "本间明男",
+"ko": "Honma Akio",
+"ja": "本間明男",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "honma-akio",
+"aliases": []
+},
+"812": {
+"id": "812",
+"en": "Kurosawa Tadanao",
+"zh_tw": "黑澤忠尚",
+"zh_cn": "黑泽忠尚",
+"ko": "Kurosawa Tadanao",
+"ja": "黒沢忠尚",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kurosawa-tadanao",
+"aliases": []
+},
+"771": {
+"id": "771",
+"en": "Sakai Takeshi",
+"zh_tw": "酒井猛",
+"zh_cn": "酒井猛",
+"ko": "사카이 다케시",
+"ja": "酒井猛",
+"gender": "m",
+"region": "JP",
+"dob": "1948-01-02",
+"slug": "sakai-takeshi",
+"aliases": []
+},
+"1468": {
+"id": "1468",
+"en": "Shirae Haruhiko",
+"zh_tw": "白江治彥",
+"zh_cn": "白江治彦",
+"ko": "Shirae Haruhiko",
+"ja": "白江治彦",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "shirae-haruhiko",
+"aliases": []
+},
+"nihon_kiin_001037": {
+"id": "nihon_kiin_001037",
+"en": "Kimura Yoshio",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kimura-yoshio",
+"aliases": []
+},
 "1024": {
 "id": "1024",
 "en": "Asano Yasuko",
@@ -8791,6 +9619,32 @@
 "region": "JP",
 "dob": "1963-09-04",
 "slug": "asano-yasuko",
+"aliases": []
+},
+"1247": {
+"id": "1247",
+"en": "Kitani Toshimi",
+"zh_tw": "木谷好美",
+"zh_cn": "木谷好美",
+"ko": "기타니 도시미",
+"ja": "木谷好美",
+"gender": "f",
+"region": "JP",
+"dob": "1952-07-23",
+"slug": "kitani-toshimi",
+"aliases": []
+},
+"55": {
+"id": "55",
+"en": "Matsuoka Hideki",
+"zh_tw": "松岡秀樹",
+"zh_cn": "松冈秀树",
+"ko": "마쓰오카 히데키",
+"ja": "松岡秀樹",
+"gender": "m",
+"region": "JP",
+"dob": "1968-03-08",
+"slug": "matsuoka-hideki",
 "aliases": []
 },
 "1025": {
@@ -8843,6 +9697,19 @@
 "region": "JP",
 "dob": "2001-02-03",
 "slug": "aoki-hirotaka",
+"aliases": []
+},
+"213": {
+"id": "213",
+"en": "Ando Akio",
+"zh_tw": "安東明雄",
+"zh_cn": "安东明雄",
+"ko": "Ando Akio",
+"ja": "安東明雄",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ando-akio",
 "aliases": []
 },
 "2561": {
@@ -9469,6 +10336,19 @@
 "slug": "wang-chunhui",
 "aliases": []
 },
+"2193": {
+"id": "2193",
+"en": "Cho Wankyu",
+"zh_tw": "趙完珪",
+"zh_cn": "赵完珪",
+"ko": "조완규",
+"ja": "趙完珪",
+"gender": "m",
+"region": "KR",
+"dob": "2001-03-26",
+"slug": "cho-wankyu",
+"aliases": []
+},
 "2471": {
 "id": "2471",
 "en": "Wei Xiaolin",
@@ -9887,7 +10767,7 @@
 },
 "1918": {
 "id": "1918",
-"en": "Lyu Liyan",
+"en": "Lu Liyan",
 "zh_tw": "呂立言",
 "zh_cn": "吕立言",
 "ko": "루리옌",
@@ -10145,6 +11025,19 @@
 "slug": "park-sangjin",
 "aliases": []
 },
+"1534": {
+"id": "1534",
+"en": "Chen Qirui",
+"zh_tw": "陳祈睿",
+"zh_cn": "陈祈睿",
+"ko": "천치루이",
+"ja": "陳祈睿",
+"gender": "m",
+"region": "TW",
+"dob": "2000-06-15",
+"slug": "chen-qirui",
+"aliases": []
+},
 "1580": {
 "id": "1580",
 "en": "Hu Aohua",
@@ -10195,6 +11088,19 @@
 "region": "CN",
 "dob": "1998-04-13",
 "slug": "shu-yixiao",
+"aliases": []
+},
+"1171": {
+"id": "1171",
+"en": "Chen Hao",
+"zh_tw": "陳浩",
+"zh_cn": "陈浩",
+"ko": "천하오(浩)",
+"ja": "陈浩",
+"gender": "m",
+"region": "CN",
+"dob": "1994-04-23",
+"slug": "chen-hao",
 "aliases": []
 },
 "1517": {
@@ -10936,19 +11842,6 @@
 "region": "CN",
 "dob": "1997-01-28",
 "slug": "yang-kaiwen",
-"aliases": []
-},
-"1171": {
-"id": "1171",
-"en": "Chen Hao",
-"zh_tw": "陳浩",
-"zh_cn": "陈浩",
-"ko": "천하오(浩)",
-"ja": "陈浩",
-"gender": "m",
-"region": "CN",
-"dob": "1994-04-23",
-"slug": "chen-hao",
 "aliases": []
 },
 "486": {
@@ -11779,7 +12672,7 @@
 "ja": null,
 "gender": "m",
 "region": "CN",
-"dob": null,
+"dob": "1987-12-26",
 "slug": "xu-zhenyu",
 "aliases": []
 },
@@ -12004,6 +12897,19 @@
 "slug": "jen-youngkyu",
 "aliases": []
 },
+"2396": {
+"id": "2396",
+"en": "Kim Yuntae (s)",
+"zh_tw": "金玧臺",
+"zh_cn": "金玧台",
+"ko": "김윤태(小)",
+"ja": "金玧台",
+"gender": "m",
+"region": "KR",
+"dob": "2004-02-05",
+"slug": "kim-yuntae-s",
+"aliases": []
+},
 "2344": {
 "id": "2344",
 "en": "Yoo Ohseong",
@@ -12084,7 +12990,7 @@
 },
 "1719": {
 "id": "1719",
-"en": "Park Jonghoon",
+"en": "Park Joonhoon",
 "zh_tw": "朴鐘勳",
 "zh_cn": "朴钟勋",
 "ko": "박종훈",
@@ -12106,6 +13012,19 @@
 "region": "KR",
 "dob": "1993-12-28",
 "slug": "wi-taewoong",
+"aliases": []
+},
+"1099": {
+"id": "1099",
+"en": "Kim Seongjae",
+"zh_tw": "金昇宰",
+"zh_cn": "金升宰",
+"ko": "김승재",
+"ja": "金昇宰",
+"gender": "m",
+"region": "KR",
+"dob": "1992-08-11",
+"slug": "kim-seongjae",
 "aliases": []
 },
 "2411": {
@@ -12171,19 +13090,6 @@
 "region": "KR",
 "dob": "1978-05-15",
 "slug": "paek-daehyun",
-"aliases": []
-},
-"1099": {
-"id": "1099",
-"en": "Kim Seongjae",
-"zh_tw": "金昇宰",
-"zh_cn": "金升宰",
-"ko": "김승재",
-"ja": "金昇宰",
-"gender": "m",
-"region": "KR",
-"dob": "1992-08-11",
-"slug": "kim-seongjae",
 "aliases": []
 },
 "1117": {
@@ -12355,6 +13261,32 @@
 "slug": "lu-jun",
 "aliases": []
 },
+"879": {
+"id": "879",
+"en": "Onda Yasuhiko",
+"zh_tw": "恩田烈彥",
+"zh_cn": "恩田烈彦",
+"ko": "Onda Yasuhiko",
+"ja": "恩田烈彦",
+"gender": "m",
+"region": "JP",
+"dob": "1964-11-12",
+"slug": "onda-yasuhiko",
+"aliases": []
+},
+"151": {
+"id": "151",
+"en": "Chen Linxin",
+"zh_tw": "陳臨新",
+"zh_cn": "陈临新",
+"ko": "천린신",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": null,
+"slug": "chen-linxin",
+"aliases": []
+},
 "1708": {
 "id": "1708",
 "en": "Hirose Yuichi",
@@ -12379,19 +13311,6 @@
 "region": "JP",
 "dob": null,
 "slug": "narusawa-yasuichi",
-"aliases": []
-},
-"571": {
-"id": "571",
-"en": "Zhou Pingqiang",
-"zh_tw": "周平強",
-"zh_cn": "周平强",
-"ko": "저우핑창",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1982-12-24",
-"slug": "zhou-pingqiang",
 "aliases": []
 },
 "1271": {
@@ -12433,6 +13352,188 @@
 "slug": "yamamoto-masato",
 "aliases": []
 },
+"61": {
+"id": "61",
+"en": "Morita Michihiro",
+"zh_tw": "森田道博",
+"zh_cn": "森田道博",
+"ko": "모리타 미치히로",
+"ja": "森田道博",
+"gender": "m",
+"region": "JP",
+"dob": "1970-10-18",
+"slug": "morita-michihiro",
+"aliases": []
+},
+"952": {
+"id": "952",
+"en": "Yamada Noriyoshi",
+"zh_tw": "山田規喜",
+"zh_cn": "山田规喜",
+"ko": "야마다 노리요시",
+"ja": "山田規喜",
+"gender": "m",
+"region": "JP",
+"dob": "1972-03-28",
+"slug": "yamada-noriyoshi",
+"aliases": []
+},
+"869": {
+"id": "869",
+"en": "Sonoda Yasutaka",
+"zh_tw": "園田泰隆",
+"zh_cn": "园田泰隆",
+"ko": "Sonoda Yasutaka",
+"ja": "園田泰隆",
+"gender": "m",
+"region": "JP",
+"dob": "1957-08-04",
+"slug": "sonoda-yasutaka",
+"aliases": []
+},
+"828": {
+"id": "828",
+"en": "Sakai Isao",
+"zh_tw": "酒井榮男",
+"zh_cn": "酒井荣男",
+"ko": "Sakai Isao",
+"ja": "酒井栄男",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "sakai-isao",
+"aliases": []
+},
+"780": {
+"id": "780",
+"en": "Ueki Yoshio",
+"zh_tw": "植木善大",
+"zh_cn": "植木善大",
+"ko": "우에키 요시오",
+"ja": "植木善大",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ueki-yoshio",
+"aliases": []
+},
+"2072": {
+"id": "2072",
+"en": "Sekine Naohisa",
+"zh_tw": "關根直久",
+"zh_cn": "关根直久",
+"ko": "Sekine Naohisa",
+"ja": "関根直久",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "sekine-naohisa",
+"aliases": []
+},
+"946": {
+"id": "946",
+"en": "Kobayashi Kenji",
+"zh_tw": "小林健二",
+"zh_cn": "小林健二",
+"ko": "Kobayashi Kenji",
+"ja": "小林健二",
+"gender": "m",
+"region": "JP",
+"dob": "1958-03-17",
+"slug": "kobayashi-kenji",
+"aliases": []
+},
+"1893": {
+"id": "1893",
+"en": "Suzuki Tsuna",
+"zh_tw": "鈴木津奈",
+"zh_cn": "铃木津奈",
+"ko": "Suzuki Tsuna",
+"ja": "鈴木津奈",
+"gender": "f",
+"region": "JP",
+"dob": null,
+"slug": "suzuki-tsuna",
+"aliases": []
+},
+"nihon_kiin_001034": {
+"id": "nihon_kiin_001034",
+"en": "Ashiba Katsumi",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ashiba-katsumi",
+"aliases": []
+},
+"832": {
+"id": "832",
+"en": "Hagiwara Mutsumi",
+"zh_tw": "萩原睦",
+"zh_cn": "萩原睦",
+"ko": "Hagiwara Mutsumi",
+"ja": "萩原睦",
+"gender": "m",
+"region": "JP",
+"dob": "1957-02-17",
+"slug": "hagiwara-mutsumi",
+"aliases": []
+},
+"1793": {
+"id": "1793",
+"en": "James Kerwin",
+"zh_tw": "詹姆斯科文",
+"zh_cn": "詹姆斯科文",
+"ko": "James Kerwin",
+"ja": "Ｊ.カーウィン",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "james-kerwin",
+"aliases": []
+},
+"nihon_kiin_000230": {
+"id": "nihon_kiin_000230",
+"en": "Ito Yoshio",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ito-yoshio",
+"aliases": []
+},
+"852": {
+"id": "852",
+"en": "Cheng Ming Huang",
+"zh_tw": "鄭銘煌",
+"zh_cn": "郑铭煌",
+"ko": "Cheng Ming Huang",
+"ja": "鄭銘瑝",
+"gender": "m",
+"region": "JP",
+"dob": "1963-06-27",
+"slug": "cheng-ming-huang",
+"aliases": []
+},
+"nihon_kiin_001030": {
+"id": "nihon_kiin_001030",
+"en": "Yamamoto Yutaka",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "yamamoto-yutaka",
+"aliases": []
+},
 "1034": {
 "id": "1034",
 "en": "Tamaki Shinobu",
@@ -12444,6 +13545,32 @@
 "region": "JP",
 "dob": "1966-12-21",
 "slug": "tamaki-shinobu",
+"aliases": []
+},
+"814": {
+"id": "814",
+"en": "Kanagawa Masaaki",
+"zh_tw": "金川正明",
+"zh_cn": "金川正明",
+"ko": "Kanagawa Masaaki",
+"ja": "金川正明",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kanagawa-masaaki",
+"aliases": []
+},
+"2509": {
+"id": "2509",
+"en": "Kim Dabin",
+"zh_tw": "金多彬",
+"zh_cn": "金多彬",
+"ko": "김다빈",
+"ja": "金多彬",
+"gender": "m",
+"region": "KR",
+"dob": "2001-03-01",
+"slug": "kim-dabin",
 "aliases": []
 },
 "2205": {
@@ -12784,6 +13911,19 @@
 "slug": "kim-kiwon",
 "aliases": []
 },
+"1569": {
+"id": "1569",
+"en": "Zhang Yuanrong",
+"zh_tw": "張原榮",
+"zh_cn": "张原荣",
+"ko": "장위안룽",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1985-03-08",
+"slug": "zhang-yuanrong",
+"aliases": []
+},
 "248": {
 "id": "248",
 "en": "Kim Seonryong",
@@ -12851,7 +13991,7 @@
 },
 "cwa_CWA001389": {
 "id": "cwa_CWA001389",
-"en": "李鑫",
+"en": "Li Xin",
 "zh_tw": "李鑫",
 "zh_cn": "李鑫",
 "ko": "리신",
@@ -13291,6 +14431,19 @@
 "slug": "chen-tuli",
 "aliases": []
 },
+"1658": {
+"id": "1658",
+"en": "Yu Lijun",
+"zh_tw": "俞俐均",
+"zh_cn": "俞俐均",
+"ko": "위리쥔",
+"ja": "俞俐均",
+"gender": "f",
+"region": "TW",
+"dob": "1999-04-29",
+"slug": "yu-lijun",
+"aliases": []
+},
 "cwa_CWA000911": {
 "id": "cwa_CWA000911",
 "en": "杨舟",
@@ -13473,6 +14626,19 @@
 "slug": "fengsheng-jingyue",
 "aliases": []
 },
+"1915": {
+"id": "1915",
+"en": "Bai Xinhui",
+"zh_tw": "白昕卉",
+"zh_cn": "白昕卉",
+"ko": "바이신후이",
+"ja": "白昕卉",
+"gender": "f",
+"region": "TW",
+"dob": "2001-04-12",
+"slug": "bai-xinhui",
+"aliases": []
+},
 "2341": {
 "id": "2341",
 "en": "Ren Ke",
@@ -13523,6 +14689,19 @@
 "region": "CN",
 "dob": "1999-01-15",
 "slug": "zhao-yifang",
+"aliases": []
+},
+"1768": {
+"id": "1768",
+"en": "Yang Zixuan",
+"zh_tw": "楊子萱",
+"zh_cn": "杨子萱",
+"ko": "양쯔쉔",
+"ja": "楊子萱",
+"gender": "f",
+"region": "TW",
+"dob": "2002-12-24",
+"slug": "yang-zixuan",
 "aliases": []
 },
 "1287": {
@@ -13614,19 +14793,6 @@
 "region": "CN",
 "dob": "1976-01-01",
 "slug": "li-jian",
-"aliases": []
-},
-"1768": {
-"id": "1768",
-"en": "Yang Zixuan",
-"zh_tw": "楊子萱",
-"zh_cn": "杨子萱",
-"ko": "양쯔쉔",
-"ja": "楊子萱",
-"gender": "f",
-"region": "TW",
-"dob": "2002-12-24",
-"slug": "yang-zixuan",
 "aliases": []
 },
 "1294": {
@@ -14435,6 +15601,19 @@
 "slug": "tian-mumu",
 "aliases": []
 },
+"2077": {
+"id": "2077",
+"en": "Xu Jingen",
+"zh_tw": "徐靖恩",
+"zh_cn": "徐靖恩",
+"ko": "쉬징언",
+"ja": "徐靖恩",
+"gender": "m",
+"region": "TW",
+"dob": "2006-12-26",
+"slug": "xu-jingen",
+"aliases": []
+},
 "2287": {
 "id": "2287",
 "en": "Zhu Yanzhen",
@@ -14459,6 +15638,19 @@
 "region": "CN",
 "dob": "1988-09-05",
 "slug": "gan-siyang",
+"aliases": []
+},
+"1427": {
+"id": "1427",
+"en": "Liao Yuanhe",
+"zh_tw": "廖元赫",
+"zh_cn": "廖元赫",
+"ko": "랴오위안허",
+"ja": "廖元赫",
+"gender": "m",
+"region": "CN",
+"dob": "2000-12-20",
+"slug": "liao-yuanhe",
 "aliases": []
 },
 "1423": {
@@ -14511,19 +15703,6 @@
 "region": "CN",
 "dob": "1998-04-27",
 "slug": "chen-yunong",
-"aliases": []
-},
-"1427": {
-"id": "1427",
-"en": "Liao Yuanhe",
-"zh_tw": "廖元赫",
-"zh_cn": "廖元赫",
-"ko": "랴오위안허",
-"ja": "廖元赫",
-"gender": "m",
-"region": "CN",
-"dob": "2000-12-20",
-"slug": "liao-yuanhe",
 "aliases": []
 },
 "1329": {
@@ -14890,6 +16069,32 @@
 "slug": "chen-boya",
 "aliases": []
 },
+"2570": {
+"id": "2570",
+"en": "Kim Sangyeong",
+"zh_tw": "金尙泠",
+"zh_cn": "金尙泠",
+"ko": "김상영",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "2007-07-04",
+"slug": "kim-sangyeong-2570",
+"aliases": []
+},
+"1710": {
+"id": "1710",
+"en": "Lu Yiquan",
+"zh_tw": "盧奕銓",
+"zh_cn": "卢奕铨",
+"ko": "루이취안",
+"ja": "盧奕銓",
+"gender": "m",
+"region": "TW",
+"dob": "2001-03-29",
+"slug": "lu-yiquan",
+"aliases": []
+},
 "474": {
 "id": "474",
 "en": "Wu Zhenyu",
@@ -15005,19 +16210,6 @@
 "region": "CN",
 "dob": "2001-07-13",
 "slug": "hu-xiao",
-"aliases": []
-},
-"1534": {
-"id": "1534",
-"en": "Chen Qirui",
-"zh_tw": "陳祈睿",
-"zh_cn": "陈祈睿",
-"ko": "천치루이",
-"ja": "陳祈睿",
-"gender": "m",
-"region": "TW",
-"dob": "2000-06-15",
-"slug": "chen-qirui",
 "aliases": []
 },
 "1706": {
@@ -15566,19 +16758,6 @@
 "slug": "sun-guanqun",
 "aliases": []
 },
-"1658": {
-"id": "1658",
-"en": "Yu Lijun",
-"zh_tw": "俞俐均",
-"zh_cn": "俞俐均",
-"ko": "위리쥔",
-"ja": "俞俐均",
-"gender": "f",
-"region": "TW",
-"dob": "1999-04-29",
-"slug": "yu-lijun",
-"aliases": []
-},
 "1400": {
 "id": "1400",
 "en": "Tao Ran",
@@ -15705,7 +16884,7 @@
 "ja": null,
 "gender": "f",
 "region": "CN",
-"dob": null,
+"dob": "1972-12-31",
 "slug": "xu-ying",
 "aliases": []
 },
@@ -15835,7 +17014,7 @@
 "ja": null,
 "gender": "m",
 "region": "CN",
-"dob": null,
+"dob": "1997-08-07",
 "slug": "fan-xiyu",
 "aliases": []
 },
@@ -15863,19 +17042,6 @@
 "region": "CN",
 "dob": "1995-08-06",
 "slug": "wang-yichen",
-"aliases": []
-},
-"1541": {
-"id": "1541",
-"en": "Lin Xiuping",
-"zh_tw": "林修平",
-"zh_cn": "林修平",
-"ko": "Lin Xiuping",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1992-03-08",
-"slug": "lin-xiuping",
 "aliases": []
 },
 "389": {
@@ -16054,7 +17220,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1988-09-18",
 "slug": "player-kba_10000694",
@@ -16149,19 +17315,6 @@
 "region": "CN",
 "dob": "2002-08-23",
 "slug": "huang-mingyu",
-"aliases": []
-},
-"2509": {
-"id": "2509",
-"en": "Kim Dabin",
-"zh_tw": "金多彬",
-"zh_cn": "金多彬",
-"ko": "김다빈",
-"ja": "金多彬",
-"gender": "m",
-"region": "KR",
-"dob": "2001-03-01",
-"slug": "kim-dabin",
 "aliases": []
 },
 "1602": {
@@ -16303,7 +17456,7 @@
 "ja": null,
 "gender": "m",
 "region": "CN",
-"dob": null,
+"dob": "1986-01-01",
 "slug": "li-jiaqi",
 "aliases": []
 },
@@ -16465,7 +17618,7 @@
 },
 "1200": {
 "id": "1200",
-"en": "Park Yeonglong",
+"en": "Park Yunglong",
 "zh_tw": "朴永龍",
 "zh_cn": "朴永龙",
 "ko": "박영롱",
@@ -17009,6 +18162,71 @@
 "slug": "hino-shota",
 "aliases": []
 },
+"2362": {
+"id": "2362",
+"en": "Shigekawa Akashi",
+"zh_tw": "重川明司",
+"zh_cn": "重川 明司",
+"ko": "시게카와 아카시",
+"ja": "重川明司",
+"gender": "m",
+"region": "JP",
+"dob": "2006-08-28",
+"slug": "shigekawa-akashi",
+"aliases": []
+},
+"2361": {
+"id": "2361",
+"en": "Shinoda Yuya",
+"zh_tw": "篠田優也",
+"zh_cn": "筿田优也",
+"ko": "Shinoda Yuya",
+"ja": "篠田優也",
+"gender": "m",
+"region": "JP",
+"dob": "2011-05-05",
+"slug": "shinoda-yuya",
+"aliases": []
+},
+"2255": {
+"id": "2255",
+"en": "Honda Mariko",
+"zh_tw": "本田真理子",
+"zh_cn": "本田真理子",
+"ko": "Honda Mariko",
+"ja": "本田真理子",
+"gender": "f",
+"region": "JP",
+"dob": "2004-04-20",
+"slug": "honda-mariko",
+"aliases": []
+},
+"2593": {
+"id": "2593",
+"en": "Wen Yue",
+"zh_tw": "溫越",
+"zh_cn": "温越",
+"ko": "Wen Yue",
+"ja": "温越",
+"gender": "m",
+"region": "CN",
+"dob": "2011-08-06",
+"slug": "wen-yue",
+"aliases": []
+},
+"2263": {
+"id": "2263",
+"en": "Tsukada Chiharu",
+"zh_tw": "塚田千春",
+"zh_cn": "冢田千春",
+"ko": "Tsukada Chiharu",
+"ja": "塚田千春",
+"gender": "f",
+"region": "JP",
+"dob": "2004-04-05",
+"slug": "tsukada-chiharu",
+"aliases": []
+},
 "1309": {
 "id": "1309",
 "en": "Kang Jihoon",
@@ -17068,7 +18286,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": null,
 "slug": "player-kba_10000449",
@@ -17087,6 +18305,19 @@
 "slug": "cho-kyungho",
 "aliases": []
 },
+"1741": {
+"id": "1741",
+"en": "Cho Yeonwoo",
+"zh_tw": "趙涓祐",
+"zh_cn": "赵涓祐",
+"ko": "조연우",
+"ja": null,
+"gender": "f",
+"region": "KR",
+"dob": "1989-02-18",
+"slug": "cho-yeonwoo",
+"aliases": []
+},
 "585": {
 "id": "585",
 "en": "Zhou Yinnan",
@@ -17100,19 +18331,6 @@
 "slug": "zhou-yinnan",
 "aliases": []
 },
-"793": {
-"id": "793",
-"en": "Araki Issei",
-"zh_tw": "荒木一成",
-"zh_cn": "荒木一成",
-"ko": "아라키 잇세이",
-"ja": "荒木一成",
-"gender": "m",
-"region": "JP",
-"dob": "1977-08-16",
-"slug": "araki-issei",
-"aliases": []
-},
 "2372": {
 "id": "2372",
 "en": "Hsiao Yu-Yang",
@@ -17124,45 +18342,6 @@
 "region": "JP",
 "dob": "2006-09-17",
 "slug": "hsiao-yu-yang",
-"aliases": []
-},
-"789": {
-"id": "789",
-"en": "Miyazaki Ryutaro",
-"zh_tw": "宮崎龍太郎",
-"zh_cn": "宫崎 龙太郎",
-"ko": "미야자키 류타로",
-"ja": "宮崎龍太郎",
-"gender": "m",
-"region": "JP",
-"dob": "1972-06-16",
-"slug": "miyazaki-ryutaro",
-"aliases": []
-},
-"61": {
-"id": "61",
-"en": "Morita Michihiro",
-"zh_tw": "森田道博",
-"zh_cn": "森田道博",
-"ko": "모리타 미치히로",
-"ja": "森田道博",
-"gender": "m",
-"region": "JP",
-"dob": "1970-10-18",
-"slug": "morita-michihiro",
-"aliases": []
-},
-"834": {
-"id": "834",
-"en": "Muramatsu Ryuichi",
-"zh_tw": "村松龍一",
-"zh_cn": "村松龙一",
-"ko": "Muramatsu Ryuichi",
-"ja": "村松竜一",
-"gender": "m",
-"region": "JP",
-"dob": "1963-01-20",
-"slug": "muramatsu-ryuichi",
 "aliases": []
 },
 "770": {
@@ -17230,17 +18409,17 @@
 "slug": "koyama-ryugo",
 "aliases": []
 },
-"1902": {
-"id": "1902",
-"en": "Shiratori Sumiko",
-"zh_tw": "白鳥澄子",
-"zh_cn": "白鸟澄子",
-"ko": "Shiratori Sumiko",
-"ja": "白鳥澄子",
+"1067": {
+"id": "1067",
+"en": "Matsumoto Nayoko",
+"zh_tw": "松本奈代子",
+"zh_cn": "松本奈代子",
+"ko": "Matsumoto Nayoko",
+"ja": "松本奈代子",
 "gender": "f",
 "region": "JP",
-"dob": null,
-"slug": "shiratori-sumiko",
+"dob": "1956-07-30",
+"slug": "matsumoto-nayoko",
 "aliases": []
 },
 "1901": {
@@ -17256,69 +18435,95 @@
 "slug": "kondo-sachiko",
 "aliases": []
 },
-"1067": {
-"id": "1067",
-"en": "Matsumoto Nayoko",
-"zh_tw": "松本奈代子",
-"zh_cn": "松本奈代子",
-"ko": "Matsumoto Nayoko",
-"ja": "松本奈代子",
+"996": {
+"id": "996",
+"en": "Sato Fumitoshi",
+"zh_tw": "佐藤文俊",
+"zh_cn": "佐藤文俊",
+"ko": "Sato Fumitoshi",
+"ja": "佐藤文俊",
+"gender": "m",
+"region": "JP",
+"dob": "1958-01-28",
+"slug": "sato-fumitoshi",
+"aliases": []
+},
+"1758": {
+"id": "1758",
+"en": "Yoshida Harumi",
+"zh_tw": "吉田晴美",
+"zh_cn": "吉田晴美",
+"ko": "Yoshida Harumi",
+"ja": "吉田晴美",
 "gender": "f",
 "region": "JP",
-"dob": "1956-07-30",
-"slug": "matsumoto-nayoko",
+"dob": null,
+"slug": "yoshida-harumi",
 "aliases": []
 },
-"2263": {
-"id": "2263",
-"en": "Tsukada Chiharu",
-"zh_tw": "塚田千春",
-"zh_cn": "冢田千春",
-"ko": "Tsukada Chiharu",
-"ja": "塚田千春",
+"nihon_kiin_001021": {
+"id": "nihon_kiin_001021",
+"en": "Otani Motohiro",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "otani-motohiro",
+"aliases": []
+},
+"933": {
+"id": "933",
+"en": "Ogoshi Ichiro",
+"zh_tw": "尾越一郎",
+"zh_cn": "尾越一郎",
+"ko": "Ogoshi Ichiro",
+"ja": "尾越一郎",
+"gender": "m",
+"region": "JP",
+"dob": "1954-11-07",
+"slug": "ogoshi-ichiro",
+"aliases": []
+},
+"775": {
+"id": "775",
+"en": "Ito Yoji",
+"zh_tw": "伊藤庸二",
+"zh_cn": "伊藤庸二",
+"ko": "Ito Yoji",
+"ja": "伊藤庸二",
+"gender": "m",
+"region": "JP",
+"dob": "1958-12-31",
+"slug": "ito-yoji",
+"aliases": []
+},
+"942": {
+"id": "942",
+"en": "Hiroe Katsuhiko",
+"zh_tw": "廣江勝彥",
+"zh_cn": "广江胜彦",
+"ko": "Hiroe Katsuhiko",
+"ja": "広江勝彦",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "hiroe-katsuhiko",
+"aliases": []
+},
+"522": {
+"id": "522",
+"en": "Kong Xiangming",
+"zh_tw": "孔祥明",
+"zh_cn": "孔祥明",
+"ko": "쿵샹밍",
+"ja": null,
 "gender": "f",
-"region": "JP",
-"dob": "2004-04-05",
-"slug": "tsukada-chiharu",
-"aliases": []
-},
-"1554": {
-"id": "1554",
-"en": "Chang Ruei Jie",
-"zh_tw": "張瑞傑",
-"zh_cn": "张瑞杰",
-"ko": "장루이제",
-"ja": "張瑞傑",
-"gender": "m",
-"region": "JP",
-"dob": "1999-01-16",
-"slug": "chang-ruei-jie",
-"aliases": []
-},
-"880": {
-"id": "880",
-"en": "Yasuda Yasutoshi",
-"zh_tw": "安田泰敏",
-"zh_cn": "安田泰敏",
-"ko": "Yasuda Yasutoshi",
-"ja": "安田泰敏",
-"gender": "m",
-"region": "JP",
-"dob": "1964-03-01",
-"slug": "yasuda-yasutoshi",
-"aliases": []
-},
-"952": {
-"id": "952",
-"en": "Yamada Noriyoshi",
-"zh_tw": "山田規喜",
-"zh_cn": "山田规喜",
-"ko": "야마다 노리요시",
-"ja": "山田規喜",
-"gender": "m",
-"region": "JP",
-"dob": "1972-03-28",
-"slug": "yamada-noriyoshi",
+"region": "CN",
+"dob": "1955-09-10",
+"slug": "kong-xiangming",
 "aliases": []
 },
 "655": {
@@ -17336,12 +18541,12 @@
 },
 "kba_10000034": {
 "id": "kba_10000034",
-"en": "천풍조",
+"en": "Cheon Pungcho",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1947-03-12",
 "slug": "player-kba_10000034",
@@ -17386,17 +18591,17 @@
 "slug": "hwang-weonjun",
 "aliases": []
 },
-"kba_10000041": {
-"id": "kba_10000041",
-"en": "박진열",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
+"628": {
+"id": "628",
+"en": "Park Jinyeol",
+"zh_tw": "朴振悅",
+"zh_cn": "朴振悦",
+"ko": "박진열",
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1942-02-18",
-"slug": "player-kba_10000041",
+"slug": "park-jinyeol",
 "aliases": []
 },
 "687": {
@@ -17414,12 +18619,12 @@
 },
 "kba_10000080": {
 "id": "kba_10000080",
-"en": "이형로",
+"en": "Lee Hyungro",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": null,
 "slug": "player-kba_10000080",
@@ -17490,19 +18695,6 @@
 "slug": "takeshita-ryoya",
 "aliases": []
 },
-"55": {
-"id": "55",
-"en": "Matsuoka Hideki",
-"zh_tw": "松岡秀樹",
-"zh_cn": "松冈秀树",
-"ko": "마쓰오카 히데키",
-"ja": "松岡秀樹",
-"gender": "m",
-"region": "JP",
-"dob": "1968-03-08",
-"slug": "matsuoka-hideki",
-"aliases": []
-},
 "1782": {
 "id": "1782",
 "en": "Kuwabara Shun",
@@ -17514,32 +18706,6 @@
 "region": "JP",
 "dob": "1999-04-10",
 "slug": "kuwabara-shun",
-"aliases": []
-},
-"1213": {
-"id": "1213",
-"en": "Kanno Masashi",
-"zh_tw": "菅野昌志",
-"zh_cn": "菅野昌志",
-"ko": "Kanno Masashi",
-"ja": "菅野昌志",
-"gender": "m",
-"region": "JP",
-"dob": "1967-10-28",
-"slug": "kanno-masashi",
-"aliases": []
-},
-"1094": {
-"id": "1094",
-"en": "Furusho Katsuko",
-"zh_tw": "古莊勝子",
-"zh_cn": "古庄胜子",
-"ko": "후루쇼 가츠코",
-"ja": "古庄勝子",
-"gender": "f",
-"region": "JP",
-"dob": "1943-07-08",
-"slug": "furusho-katsuko",
 "aliases": []
 },
 "1286": {
@@ -17659,20 +18825,18 @@
 "slug": "huang-siyue",
 "aliases": []
 },
-"kba_10001367": {
-"id": "kba_10001367",
-"en": "악지우",
+"2606": {
+"id": "2606",
+"en": "Ak Jiwoo",
 "zh_tw": "嶽祉佑",
 "zh_cn": "岳祉佑",
 "ko": "악지우",
-"ja": "岳祉佑",
-"gender": null,
+"ja": null,
+"gender": "f",
 "region": "KR",
 "dob": "2009-05-27",
-"slug": "player-kba_10001367",
-"aliases": [
-"岳智友"
-]
+"slug": "ak-jiwoo",
+"aliases": []
 },
 "2532": {
 "id": "2532",
@@ -17737,6 +18901,19 @@
 "region": "CN",
 "dob": "2002-10-07",
 "slug": "li-xingtong",
+"aliases": []
+},
+"2121": {
+"id": "2121",
+"en": "Lu Yuhua",
+"zh_tw": "盧鈺樺",
+"zh_cn": "卢钰桦",
+"ko": "루위화",
+"ja": "盧鈺樺",
+"gender": "f",
+"region": "TW",
+"dob": "1997-10-16",
+"slug": "lu-yuhua",
 "aliases": []
 },
 "418": {
@@ -17843,6 +19020,19 @@
 "slug": "tang-jingxuan",
 "aliases": []
 },
+"1510": {
+"id": "1510",
+"en": "Xu Zexin",
+"zh_tw": "徐澤鑫",
+"zh_cn": "徐泽鑫",
+"ko": "쉬저신",
+"ja": "徐泽鑫",
+"gender": "m",
+"region": "CN",
+"dob": "1998-12-13",
+"slug": "xu-zexin",
+"aliases": []
+},
 "1425": {
 "id": "1425",
 "en": "Dong Ming",
@@ -17854,19 +19044,6 @@
 "region": "CN",
 "dob": "1993-11-09",
 "slug": "dong-ming",
-"aliases": []
-},
-"522": {
-"id": "522",
-"en": "Kong Xiangming",
-"zh_tw": "孔祥明",
-"zh_cn": "孔祥明",
-"ko": "쿵샹밍",
-"ja": null,
-"gender": "f",
-"region": "CN",
-"dob": "1955-09-10",
-"slug": "kong-xiangming",
 "aliases": []
 },
 "81": {
@@ -17949,7 +19126,7 @@
 },
 "2609": {
 "id": "2609",
-"en": "Lee Seoyoung (b)",
+"en": "Lee Seoyoung (s)",
 "zh_tw": "李書英",
 "zh_cn": "李书英",
 "ko": "이서영(小)",
@@ -17999,17 +19176,17 @@
 "slug": "kim-minji",
 "aliases": []
 },
-"2121": {
-"id": "2121",
-"en": "Lu Yuhua",
-"zh_tw": "盧鈺樺",
-"zh_cn": "卢钰桦",
-"ko": "루위화",
-"ja": "盧鈺樺",
-"gender": "f",
-"region": "TW",
-"dob": "1997-10-16",
-"slug": "lu-yuhua",
+"2037": {
+"id": "2037",
+"en": "Han Zhuoran",
+"zh_tw": "韓卓然",
+"zh_cn": "韩卓然",
+"ko": "한줘란",
+"ja": "韩卓然",
+"gender": "m",
+"region": "CN",
+"dob": "2005-01-26",
+"slug": "han-zhuoran",
 "aliases": []
 },
 "2070": {
@@ -18023,19 +19200,6 @@
 "region": "KR",
 "dob": "1997-05-05",
 "slug": "jeong-yeonwoo",
-"aliases": []
-},
-"1915": {
-"id": "1915",
-"en": "Bai Xinhui",
-"zh_tw": "白昕卉",
-"zh_cn": "白昕卉",
-"ko": "바이신후이",
-"ja": "白昕卉",
-"gender": "f",
-"region": "TW",
-"dob": "2001-04-12",
-"slug": "bai-xinhui",
 "aliases": []
 },
 "577": {
@@ -18298,32 +19462,6 @@
 "slug": "morino-setsuo",
 "aliases": []
 },
-"810": {
-"id": "810",
-"en": "Sasaka Shiro",
-"zh_tw": "佐阪志朗",
-"zh_cn": "佐阪志朗",
-"ko": "Sasaka Shiro",
-"ja": "佐坂志朗",
-"gender": "m",
-"region": "JP",
-"dob": "1969-12-08",
-"slug": "sasaka-shiro",
-"aliases": []
-},
-"879": {
-"id": "879",
-"en": "Onda Yasuhiko",
-"zh_tw": "恩田烈彥",
-"zh_cn": "恩田烈彦",
-"ko": "Onda Yasuhiko",
-"ja": "恩田烈彦",
-"gender": "m",
-"region": "JP",
-"dob": "1964-11-12",
-"slug": "onda-yasuhiko",
-"aliases": []
-},
 "1538": {
 "id": "1538",
 "en": "Kaneko Maki",
@@ -18348,45 +19486,6 @@
 "region": "JP",
 "dob": "1964-07-21",
 "slug": "takahara-shuji",
-"aliases": []
-},
-"869": {
-"id": "869",
-"en": "Sonoda Yasutaka",
-"zh_tw": "園田泰隆",
-"zh_cn": "园田泰隆",
-"ko": "Sonoda Yasutaka",
-"ja": "園田泰隆",
-"gender": "m",
-"region": "JP",
-"dob": "1957-08-04",
-"slug": "sonoda-yasutaka",
-"aliases": []
-},
-"319": {
-"id": "319",
-"en": "Ishida Akira",
-"zh_tw": "石田章",
-"zh_cn": "石田章",
-"ko": "이시다 아키라",
-"ja": "石田章",
-"gender": "m",
-"region": "JP",
-"dob": "1949-05-23",
-"slug": "ishida-akira",
-"aliases": []
-},
-"780": {
-"id": "780",
-"en": "Ueki Yoshio",
-"zh_tw": "植木善大",
-"zh_cn": "植木善大",
-"ko": "우에키 요시오",
-"ja": "植木善大",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "ueki-yoshio",
 "aliases": []
 },
 "188": {
@@ -18415,19 +19514,6 @@
 "slug": "takagi-shoichi",
 "aliases": []
 },
-"193": {
-"id": "193",
-"en": "Kato Masao",
-"zh_tw": "加藤正夫",
-"zh_cn": "加藤正夫",
-"ko": "가토 마사오",
-"ja": "加藤正夫",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kato-masao",
-"aliases": []
-},
 "790": {
 "id": "790",
 "en": "Sugimoto Akira",
@@ -18441,17 +19527,17 @@
 "slug": "sugimoto-akira",
 "aliases": []
 },
-"852": {
-"id": "852",
-"en": "Cheng Ming Huang",
-"zh_tw": "鄭銘煌",
-"zh_cn": "郑铭煌",
-"ko": "Cheng Ming Huang",
-"ja": "鄭銘瑝",
+"216": {
+"id": "216",
+"en": "Hashimoto Shoji",
+"zh_tw": "橋本昌二",
+"zh_cn": "桥本昌二",
+"ko": "하시모토 쇼지",
+"ja": "橋本昌二",
 "gender": "m",
 "region": "JP",
-"dob": "1963-06-27",
-"slug": "cheng-ming-huang",
+"dob": null,
+"slug": "hashimoto-shoji",
 "aliases": []
 },
 "119": {
@@ -18480,30 +19566,30 @@
 "slug": "yoshioka-kaoru",
 "aliases": []
 },
-"826": {
-"id": "826",
-"en": "Asano Hideaki",
-"zh_tw": "淺野英昭",
-"zh_cn": "浅野英昭",
-"ko": "Asano Hideaki",
-"ja": "浅野英昭",
+"1470": {
+"id": "1470",
+"en": "Yoshida Yoichi 2",
+"zh_tw": "吉田洋逸",
+"zh_cn": "吉田洋逸",
+"ko": "Yoshida Yoichi 2",
+"ja": "吉田洋逸",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "asano-hideaki",
+"slug": "yoshida-yoichi-2",
 "aliases": []
 },
-"832": {
-"id": "832",
-"en": "Hagiwara Mutsumi",
-"zh_tw": "萩原睦",
-"zh_cn": "萩原睦",
-"ko": "Hagiwara Mutsumi",
-"ja": "萩原睦",
-"gender": "m",
+"nihon_kiin_000267": {
+"id": "nihon_kiin_000267",
+"en": "Miyashita Suzue",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "f",
 "region": "JP",
-"dob": "1957-02-17",
-"slug": "hagiwara-mutsumi",
+"dob": null,
+"slug": "miyashita-suzue",
 "aliases": []
 },
 "2198": {
@@ -18532,19 +19618,6 @@
 "slug": "sakai-takashi",
 "aliases": []
 },
-"2255": {
-"id": "2255",
-"en": "Honda Mariko",
-"zh_tw": "本田真理子",
-"zh_cn": "本田真理子",
-"ko": "Honda Mariko",
-"ja": "本田真理子",
-"gender": "f",
-"region": "JP",
-"dob": "2004-04-20",
-"slug": "honda-mariko",
-"aliases": []
-},
 "362": {
 "id": "362",
 "en": "Sakaguchi Ryuzo",
@@ -18556,32 +19629,6 @@
 "region": "JP",
 "dob": "1948-11-16",
 "slug": "sakaguchi-ryuzo",
-"aliases": []
-},
-"1748": {
-"id": "1748",
-"en": "Takiguchi Masaki",
-"zh_tw": "瀧口政季",
-"zh_cn": "泷口政季",
-"ko": "Takiguchi Masaki",
-"ja": "滝口政季",
-"gender": "m",
-"region": "JP",
-"dob": "1963-06-12",
-"slug": "takiguchi-masaki",
-"aliases": []
-},
-"216": {
-"id": "216",
-"en": "Hashimoto Shoji",
-"zh_tw": "橋本昌二",
-"zh_cn": "桥本昌二",
-"ko": "하시모토 쇼지",
-"ja": "橋本昌二",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "hashimoto-shoji",
 "aliases": []
 },
 "312": {
@@ -18597,30 +19644,147 @@
 "slug": "iwata-tatsuaki",
 "aliases": []
 },
-"771": {
-"id": "771",
-"en": "Sakai Takeshi",
-"zh_tw": "酒井猛",
-"zh_cn": "酒井猛",
-"ko": "사카이 다케시",
-"ja": "酒井猛",
-"gender": "m",
-"region": "JP",
-"dob": "1948-01-02",
-"slug": "sakai-takeshi",
-"aliases": []
-},
-"592": {
-"id": "592",
-"en": "Sakata Eio",
-"zh_tw": "坂田榮男",
-"zh_cn": "坂田荣男",
-"ko": "사카다 에이오",
-"ja": "坂田栄男",
+"293": {
+"id": "293",
+"en": "Fujisawa Hideyuki",
+"zh_tw": "藤澤秀行",
+"zh_cn": "藤泽秀行",
+"ko": "후지사와 히데유키",
+"ja": "藤沢秀行",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "sakata-eio",
+"slug": "fujisawa-hideyuki",
+"aliases": []
+},
+"799": {
+"id": "799",
+"en": "Haruyama Isamu",
+"zh_tw": "春山勇",
+"zh_cn": "春山勇",
+"ko": "Haruyama Isamu",
+"ja": "春山勇",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "haruyama-isamu",
+"aliases": []
+},
+"1041": {
+"id": "1041",
+"en": "Miyamoto Naoki",
+"zh_tw": "宮本直毅",
+"zh_cn": "宫本直毅",
+"ko": "Miyamoto Naoki",
+"ja": "宮本直毅",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "miyamoto-naoki",
+"aliases": []
+},
+"1357": {
+"id": "1357",
+"en": "Yokoyama Kunitada",
+"zh_tw": "橫山國忠",
+"zh_cn": "横山国忠",
+"ko": "Yokoyama Kunitada",
+"ja": "横山国忠",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "yokoyama-kunitada",
+"aliases": []
+},
+"918": {
+"id": "918",
+"en": "Magari Reiki",
+"zh_tw": "曲勵起",
+"zh_cn": "曲励起",
+"ko": "Magari Reiki",
+"ja": "曲励起",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "magari-reiki",
+"aliases": []
+},
+"1358": {
+"id": "1358",
+"en": "Kajiwara Takeo",
+"zh_tw": "梶原武雄",
+"zh_cn": "梶原武雄",
+"ko": "Kajiwara Takeo",
+"ja": "梶原武雄",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kajiwara-takeo",
+"aliases": []
+},
+"1376": {
+"id": "1376",
+"en": "Okubo Ichigen",
+"zh_tw": "大窪一玄",
+"zh_cn": "大洼一玄",
+"ko": "Okubo Ichigen",
+"ja": "大窪一玄",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "okubo-ichigen",
+"aliases": []
+},
+"1409": {
+"id": "1409",
+"en": "Hisai Keishi",
+"zh_tw": "久井敬史",
+"zh_cn": "久井敬史",
+"ko": "Hisai Keishi",
+"ja": "久井敬史",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "hisai-keishi",
+"aliases": []
+},
+"1323": {
+"id": "1323",
+"en": "Hashimoto Yoshimi",
+"zh_tw": "橋本誼",
+"zh_cn": "桥本谊",
+"ko": "Hashimoto Yoshimi",
+"ja": "橋本誼",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "hashimoto-yoshimi",
+"aliases": []
+},
+"593": {
+"id": "593",
+"en": "Takagawa Kaku",
+"zh_tw": "高川格",
+"zh_cn": "高川格",
+"ko": "Takagawa Kaku",
+"ja": "高川格",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "takagawa-kaku",
+"aliases": []
+},
+"868": {
+"id": "868",
+"en": "Sato Masaharu",
+"zh_tw": "佐藤昌晴",
+"zh_cn": "佐藤昌晴",
+"ko": "사토 마사하루",
+"ja": "佐藤昌晴",
+"gender": "m",
+"region": "JP",
+"dob": "1947-01-16",
+"slug": "sato-masaharu",
 "aliases": []
 },
 "588": {
@@ -18636,17 +19800,17 @@
 "slug": "hashimoto-utaro",
 "aliases": []
 },
-"1510": {
-"id": "1510",
-"en": "Xu Zexin",
-"zh_tw": "徐澤鑫",
-"zh_cn": "徐泽鑫",
-"ko": "쉬저신",
-"ja": "徐泽鑫",
+"883": {
+"id": "883",
+"en": "Handa Dogen",
+"zh_tw": "半田道玄",
+"zh_cn": "半田道玄",
+"ko": "Handa Dogen",
+"ja": "半田道玄",
 "gender": "m",
-"region": "CN",
-"dob": "1998-12-13",
-"slug": "xu-zexin",
+"region": "JP",
+"dob": null,
+"slug": "handa-dogen",
 "aliases": []
 },
 "34": {
@@ -18712,19 +19876,6 @@
 "region": "JP",
 "dob": "1942-11-06",
 "slug": "kurahashi-shozo",
-"aliases": []
-},
-"288": {
-"id": "288",
-"en": "Hane Yasumasa",
-"zh_tw": "羽根泰正",
-"zh_cn": "羽根泰正",
-"ko": "하네 야스마사",
-"ja": "羽根泰正",
-"gender": "m",
-"region": "JP",
-"dob": "1944-06-25",
-"slug": "hane-yasumasa",
 "aliases": []
 },
 "91": {
@@ -18870,17 +20021,17 @@
 "slug": "kang-changbae",
 "aliases": []
 },
-"kba_10000426": {
-"id": "kba_10000426",
+"907": {
+"id": "907",
 "en": "Park Jeongeun",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
+"zh_tw": "朴貞根",
+"zh_cn": "朴贞根",
+"ko": "박정근",
 "ja": null,
 "gender": "m",
 "region": "KR",
 "dob": "1986-01-06",
-"slug": "park-jeongeun",
+"slug": "park-jeongeun-907",
 "aliases": []
 },
 "573": {
@@ -18961,6 +20112,19 @@
 "slug": "kim-yoochan",
 "aliases": []
 },
+"1908": {
+"id": "1908",
+"en": "Jeong Seojoon",
+"zh_tw": "鄭誓儁",
+"zh_cn": "郑誓俊",
+"ko": "정서준",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "1995-10-15",
+"slug": "jeong-seojoon-1908",
+"aliases": []
+},
 "688": {
 "id": "688",
 "en": "Kim Hwansoo",
@@ -19011,19 +20175,6 @@
 "region": "CN",
 "dob": null,
 "slug": "chen-zude",
-"aliases": []
-},
-"151": {
-"id": "151",
-"en": "Chen Linxin",
-"zh_tw": "陳臨新",
-"zh_cn": "陈临新",
-"ko": "천린신",
-"ja": null,
-"gender": "m",
-"region": "CN",
-"dob": null,
-"slug": "chen-linxin",
 "aliases": []
 },
 "472": {
@@ -19087,7 +20238,7 @@
 "ja": null,
 "gender": "m",
 "region": "CN",
-"dob": null,
+"dob": "1960-04-27",
 "slug": "wang-yuan",
 "aliases": []
 },
@@ -19221,19 +20372,6 @@
 "slug": "hua-yigang",
 "aliases": []
 },
-"791": {
-"id": "791",
-"en": "Aragaki Takeshi",
-"zh_tw": "新垣武",
-"zh_cn": "新垣武",
-"ko": "Aragaki Takeshi",
-"ja": "新垣武",
-"gender": "m",
-"region": "JP",
-"dob": "1956-06-04",
-"slug": "aragaki-takeshi",
-"aliases": []
-},
 "708": {
 "id": "708",
 "en": "Li Yang",
@@ -19245,19 +20383,6 @@
 "region": "JP",
 "dob": null,
 "slug": "li-yang",
-"aliases": []
-},
-"1710": {
-"id": "1710",
-"en": "Lu Yiquan",
-"zh_tw": "盧奕銓",
-"zh_cn": "卢奕铨",
-"ko": "루이취안",
-"ja": "盧奕銓",
-"gender": "m",
-"region": "TW",
-"dob": "2001-03-29",
-"slug": "lu-yiquan",
 "aliases": []
 },
 "2446": {
@@ -19377,19 +20502,6 @@
 "slug": "im-sanggyu",
 "aliases": []
 },
-"1327": {
-"id": "1327",
-"en": "Lin Junyan",
-"zh_tw": "林君諺",
-"zh_cn": "林君谚",
-"ko": "린쥔옌",
-"ja": "林君諺",
-"gender": "m",
-"region": "TW",
-"dob": "1997-11-26",
-"slug": "lin-junyan",
-"aliases": []
-},
 "2414": {
 "id": "2414",
 "en": "Kim Seunggu",
@@ -19429,30 +20541,17 @@
 "slug": "kwon-hyojin-m",
 "aliases": []
 },
-"2193": {
-"id": "2193",
-"en": "Cho Wankyu",
-"zh_tw": "趙完珪",
-"zh_cn": "赵完珪",
-"ko": "조완규",
-"ja": "趙完珪",
+"2188": {
+"id": "2188",
+"en": "Kim Donghee (s)",
+"zh_tw": "金桐熙",
+"zh_cn": "金桐熙",
+"ko": "김동희(小)",
+"ja": null,
 "gender": "m",
 "region": "KR",
-"dob": "2001-03-26",
-"slug": "cho-wankyu",
-"aliases": []
-},
-"2077": {
-"id": "2077",
-"en": "Xu Jingen",
-"zh_tw": "徐靖恩",
-"zh_cn": "徐靖恩",
-"ko": "쉬징언",
-"ja": "徐靖恩",
-"gender": "m",
-"region": "TW",
-"dob": "2006-12-26",
-"slug": "xu-jingen",
+"dob": "2000-02-04",
+"slug": "kim-donghee-s",
 "aliases": []
 },
 "kba_10000480": {
@@ -19520,6 +20619,19 @@
 "slug": "kim-wonbin",
 "aliases": []
 },
+"987": {
+"id": "987",
+"en": "Takabayashi Takuji",
+"zh_tw": "高林拓二",
+"zh_cn": "高林拓二",
+"ko": "Takabayashi Takuji",
+"ja": "高林拓二",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "takabayashi-takuji",
+"aliases": []
+},
 "2439": {
 "id": "2439",
 "en": "Ikawa Ryougo",
@@ -19533,17 +20645,17 @@
 "slug": "ikawa-ryougo",
 "aliases": []
 },
-"781": {
-"id": "781",
-"en": "Enda Hideki",
-"zh_tw": "円田秀樹",
-"zh_cn": "円田秀树",
-"ko": "엔다 히데키",
-"ja": "円田秀樹",
+"253": {
+"id": "253",
+"en": "Lin Yuxiang",
+"zh_tw": "林宇翔",
+"zh_cn": "林宇翔",
+"ko": "Lin Yuxiang",
+"ja": null,
 "gender": "m",
-"region": "JP",
-"dob": "1966-07-19",
-"slug": "enda-hideki",
+"region": "TW",
+"dob": "1984-09-10",
+"slug": "lin-yuxiang",
 "aliases": []
 },
 "2351": {
@@ -19557,6 +20669,19 @@
 "region": "JP",
 "dob": "2003-11-22",
 "slug": "yoda-ozora",
+"aliases": []
+},
+"1268": {
+"id": "1268",
+"en": "Takahashi Masumi",
+"zh_tw": "高橋真澄",
+"zh_cn": "高桥真澄",
+"ko": "다카하시 마스미",
+"ja": "高橋真澄",
+"gender": "m",
+"region": "JP",
+"dob": "1989-04-06",
+"slug": "takahashi-masumi",
 "aliases": []
 },
 "1964": {
@@ -19613,12 +20738,12 @@
 },
 "kba_10001333": {
 "id": "kba_10001333",
-"en": "이우주",
+"en": "Lee Woojoo",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "f",
 "region": "KR",
 "dob": "2004-03-16",
 "slug": "player-kba_10001333",
@@ -19635,6 +20760,84 @@
 "region": "KR",
 "dob": "2009-03-21",
 "slug": "ki-minchan",
+"aliases": []
+},
+"2256": {
+"id": "2256",
+"en": "Choi Minseo",
+"zh_tw": "崔珉瑞",
+"zh_cn": "崔珉瑞",
+"ko": "최민서(남)",
+"ja": "崔珉瑞",
+"gender": "m",
+"region": "KR",
+"dob": "2007-03-06",
+"slug": "choi-minseo",
+"aliases": []
+},
+"2490": {
+"id": "2490",
+"en": "Yang Jongchan",
+"zh_tw": "梁鐘燦",
+"zh_cn": "梁钟灿",
+"ko": "양종찬",
+"ja": "梁鐘燦",
+"gender": "m",
+"region": "KR",
+"dob": "2005-04-30",
+"slug": "yang-jongchan",
+"aliases": []
+},
+"2515": {
+"id": "2515",
+"en": "Lee Seungmin",
+"zh_tw": "李昇珉",
+"zh_cn": "李升珉",
+"ko": "이승민",
+"ja": "李昇珉",
+"gender": "m",
+"region": "KR",
+"dob": "2006-12-04",
+"slug": "lee-seungmin",
+"aliases": []
+},
+"2129": {
+"id": "2129",
+"en": "Moon Jihwan",
+"zh_tw": "文智煥",
+"zh_cn": "文智焕",
+"ko": "문지환",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "2003-06-04",
+"slug": "moon-jihwan",
+"aliases": []
+},
+"2377": {
+"id": "2377",
+"en": "Won Jehun",
+"zh_tw": "元齊焄",
+"zh_cn": "元齐焄",
+"ko": "원제훈",
+"ja": "元齊焄",
+"gender": "m",
+"region": "KR",
+"dob": "2005-02-09",
+"slug": "won-jehun",
+"aliases": []
+},
+"2298": {
+"id": "2298",
+"en": "Kim Beomseo",
+"zh_tw": "金凡瑞",
+"zh_cn": "金凡瑞",
+"ko": "김범서",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "2004-04-06",
+"slug": "kim-beomseo",
 "aliases": []
 },
 "292": {
@@ -19702,6 +20905,45 @@
 "slug": "qian-yuping",
 "aliases": []
 },
+"1460": {
+"id": "1460",
+"en": "Tanimura Yoshiyuki",
+"zh_tw": "谷村義行",
+"zh_cn": "谷村义行",
+"ko": "Tanimura Yoshiyuki",
+"ja": "谷村義行",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "tanimura-yoshiyuki",
+"aliases": []
+},
+"806": {
+"id": "806",
+"en": "Yanagawa Hiromasa",
+"zh_tw": "梁川裕政",
+"zh_cn": "梁川裕政",
+"ko": "Yanagawa Hiromasa",
+"ja": "梁川裕政",
+"gender": "m",
+"region": "JP",
+"dob": "1962-09-15",
+"slug": "yanagawa-hiromasa",
+"aliases": []
+},
+"386": {
+"id": "386",
+"en": "Zhao Dong",
+"zh_tw": "趙棟",
+"zh_cn": "赵栋",
+"ko": "자오둥",
+"ja": "赵栋",
+"gender": "m",
+"region": "CN",
+"dob": "1971-05-05",
+"slug": "zhao-dong",
+"aliases": []
+},
 "7": {
 "id": "7",
 "en": "Ma Shi",
@@ -19728,17 +20970,30 @@
 "slug": "tan-yanwu",
 "aliases": []
 },
-"293": {
-"id": "293",
-"en": "Fujisawa Hideyuki",
-"zh_tw": "藤澤秀行",
-"zh_cn": "藤泽秀行",
-"ko": "후지사와 히데유키",
-"ja": "藤沢秀行",
+"547": {
+"id": "547",
+"en": "Xu Rongxin",
+"zh_tw": "徐榮新",
+"zh_cn": "徐荣新",
+"ko": "쉬롱신",
+"ja": null,
 "gender": "m",
-"region": "JP",
+"region": "CN",
 "dob": null,
-"slug": "fujisawa-hideyuki",
+"slug": "xu-rongxin",
+"aliases": []
+},
+"154": {
+"id": "154",
+"en": "Cheng Xiaoliu",
+"zh_tw": "程曉流",
+"zh_cn": "程晓流",
+"ko": "청샤오류",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": null,
+"slug": "cheng-xiaoliu",
 "aliases": []
 },
 "361": {
@@ -19806,6 +21061,19 @@
 "slug": "huang-dexun",
 "aliases": []
 },
+"167": {
+"id": "167",
+"en": "Tono Hiroaki",
+"zh_tw": "東野弘昭",
+"zh_cn": "东野弘昭",
+"ko": "Tono Hiroaki",
+"ja": "東野弘昭",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "tono-hiroaki",
+"aliases": []
+},
 "387": {
 "id": "387",
 "en": "Liu Li",
@@ -19819,17 +21087,17 @@
 "slug": "liu-li",
 "aliases": []
 },
-"847": {
-"id": "847",
-"en": "Ohira Shuzo",
-"zh_tw": "大平修三",
-"zh_cn": "大平修三",
-"ko": "오히라 슈조",
-"ja": "大平修三",
+"1455": {
+"id": "1455",
+"en": "Hayase Hiroshi",
+"zh_tw": "早瀨弘",
+"zh_cn": "早濑弘",
+"ko": "Hayase Hiroshi",
+"ja": "早瀬弘",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "ohira-shuzo",
+"slug": "hayase-hiroshi",
 "aliases": []
 },
 "2412": {
@@ -19878,7 +21146,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1992-01-01",
 "slug": "player-kba_10000939",
@@ -20118,6 +21386,58 @@
 "slug": "xu-changzheng",
 "aliases": []
 },
+"1696": {
+"id": "1696",
+"en": "Gao Yun",
+"zh_tw": "高昀",
+"zh_cn": "高昀",
+"ko": "Gao Yun",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1993-11-14",
+"slug": "gao-yun",
+"aliases": []
+},
+"2406": {
+"id": "2406",
+"en": "Huang Jiayin",
+"zh_tw": "黃家胤",
+"zh_cn": "黄家胤",
+"ko": "Huang Jiayin",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2007-08-14",
+"slug": "huang-jiayin",
+"aliases": []
+},
+"575": {
+"id": "575",
+"en": "Chen Yida",
+"zh_tw": "陳逸達",
+"zh_cn": "陈逸达",
+"ko": "천이다",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1983-11-23",
+"slug": "chen-yida",
+"aliases": []
+},
+"1694": {
+"id": "1694",
+"en": "Huang Shiyuan",
+"zh_tw": "黃世元",
+"zh_cn": "黄世元",
+"ko": "황스위안",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2000-08-31",
+"slug": "huang-shiyuan",
+"aliases": []
+},
 "578": {
 "id": "578",
 "en": "Yang Mengyun",
@@ -20170,6 +21490,32 @@
 "slug": "lin-shengxian",
 "aliases": []
 },
+"579": {
+"id": "579",
+"en": "Wei Haoting",
+"zh_tw": "魏豪廷",
+"zh_cn": "魏豪廷",
+"ko": "웨이하오팅",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1993-10-11",
+"slug": "wei-haoting",
+"aliases": []
+},
+"1566": {
+"id": "1566",
+"en": "Huang Chengyi",
+"zh_tw": "黃丞毅",
+"zh_cn": "黄丞毅",
+"ko": "황청이",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1992-12-06",
+"slug": "huang-chengyi",
+"aliases": []
+},
 "1568": {
 "id": "1568",
 "en": "Zhang Huaiyi",
@@ -20196,6 +21542,19 @@
 "slug": "liu-yaowen",
 "aliases": []
 },
+"560": {
+"id": "560",
+"en": "Yang Zhide",
+"zh_tw": "楊志德",
+"zh_cn": "杨志德",
+"ko": "양즈더",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1956-10-27",
+"slug": "yang-zhide",
+"aliases": []
+},
 "1562": {
 "id": "1562",
 "en": "Chen Qingyu",
@@ -20207,6 +21566,19 @@
 "region": "TW",
 "dob": "1990-08-16",
 "slug": "chen-qingyu",
+"aliases": []
+},
+"1865": {
+"id": "1865",
+"en": "Wang Yunzhong",
+"zh_tw": "王允中",
+"zh_cn": "王允中",
+"ko": "왕윈중",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "wang-yunzhong",
 "aliases": []
 },
 "2459": {
@@ -20300,6 +21672,84 @@
 "slug": "zhu-yanming",
 "aliases": []
 },
+"2307": {
+"id": "2307",
+"en": "Li Jiaxin",
+"zh_tw": "李嘉馨",
+"zh_cn": "李嘉馨",
+"ko": "리자신",
+"ja": "李嘉馨",
+"gender": "f",
+"region": "TW",
+"dob": "2008-09-14",
+"slug": "li-jiaxin",
+"aliases": []
+},
+"568": {
+"id": "568",
+"en": "Cai Wenhe",
+"zh_tw": "蔡文河",
+"zh_cn": "蔡文河",
+"ko": "Cai Wenhe",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "cai-wenhe",
+"aliases": []
+},
+"2482": {
+"id": "2482",
+"en": "Wang Dunkai",
+"zh_tw": "王惇楷",
+"zh_cn": "王惇楷",
+"ko": "왕둔카이",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2007-03-13",
+"slug": "wang-dunkai",
+"aliases": []
+},
+"2078": {
+"id": "2078",
+"en": "Huang Wei",
+"zh_tw": "黃偉",
+"zh_cn": "黄伟",
+"ko": "황웨이",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "huang-wei",
+"aliases": []
+},
+"2009": {
+"id": "2009",
+"en": "Zhan Yidian",
+"zh_tw": "詹宜典",
+"zh_cn": "詹宜典",
+"ko": "잔이디엔",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1993-07-29",
+"slug": "zhan-yidian",
+"aliases": []
+},
+"1560": {
+"id": "1560",
+"en": "Yu Chengrui",
+"zh_tw": "余承叡",
+"zh_cn": "余承叡",
+"ko": "Yu Chengrui",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "yu-chengrui",
+"aliases": []
+},
 "576": {
 "id": "576",
 "en": "Li Kuihan",
@@ -20311,6 +21761,32 @@
 "region": "TW",
 "dob": "1987-10-23",
 "slug": "li-kuihan",
+"aliases": []
+},
+"1891": {
+"id": "1891",
+"en": "Jian Yihong",
+"zh_tw": "簡意弘",
+"zh_cn": "简意弘",
+"ko": "젠지홍",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2000-10-26",
+"slug": "jian-yihong",
+"aliases": []
+},
+"1691": {
+"id": "1691",
+"en": "Xu Yuqi",
+"zh_tw": "許育祺",
+"zh_cn": "许育祺",
+"ko": "Xu Yuqi",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1993-12-03",
+"slug": "xu-yuqi",
 "aliases": []
 },
 "1698": {
@@ -20365,6 +21841,19 @@
 "slug": "ding-shaojie",
 "aliases": []
 },
+"330": {
+"id": "330",
+"en": "Huang Xiangren",
+"zh_tw": "黃祥任",
+"zh_cn": "黄祥任",
+"ko": "황샹런",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1974-06-22",
+"slug": "huang-xiangren",
+"aliases": []
+},
 "582": {
 "id": "582",
 "en": "Rao Ruiyong",
@@ -20376,19 +21865,6 @@
 "region": "TW",
 "dob": null,
 "slug": "rao-ruiyong",
-"aliases": []
-},
-"575": {
-"id": "575",
-"en": "Chen Yida",
-"zh_tw": "陳逸達",
-"zh_cn": "陈逸达",
-"ko": "천이다",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1983-11-23",
-"slug": "chen-yida",
 "aliases": []
 },
 "1324": {
@@ -20430,6 +21906,19 @@
 "slug": "utani-syunta",
 "aliases": []
 },
+"1761": {
+"id": "1761",
+"en": "Lin Yancheng",
+"zh_tw": "林彥丞",
+"zh_cn": "林彦丞",
+"ko": "린옌청",
+"ja": "林彥丞",
+"gender": "m",
+"region": "TW",
+"dob": "2001-09-18",
+"slug": "lin-yancheng",
+"aliases": []
+},
 "1693": {
 "id": "1693",
 "en": "Cai Chengwei",
@@ -20456,17 +21945,30 @@
 "slug": "yu-binghuang",
 "aliases": []
 },
-"583": {
-"id": "583",
-"en": "Chen Yixiang",
-"zh_tw": "陳義翔",
-"zh_cn": "陈义翔",
-"ko": "천이샹",
+"333": {
+"id": "333",
+"en": "Chen Yongan",
+"zh_tw": "陳永安",
+"zh_cn": "陈永安",
+"ko": "천융안",
 "ja": null,
 "gender": "m",
 "region": "TW",
-"dob": "1983-11-07",
-"slug": "chen-yixiang",
+"dob": "1953-06-04",
+"slug": "chen-yongan",
+"aliases": []
+},
+"567": {
+"id": "567",
+"en": "Zhou Keping",
+"zh_tw": "周可平",
+"zh_cn": "周可平",
+"ko": "저우커핑",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1967-07-19",
+"slug": "zhou-keping",
 "aliases": []
 },
 "863": {
@@ -20482,17 +21984,212 @@
 "slug": "yoo-kyeongmin",
 "aliases": []
 },
-"1865": {
-"id": "1865",
-"en": "Wang Yunzhong",
-"zh_tw": "王允中",
-"zh_cn": "王允中",
-"ko": "왕윈중",
+"2408": {
+"id": "2408",
+"en": "Xie Chenghan",
+"zh_tw": "謝承翰",
+"zh_cn": "谢承翰",
+"ko": "Xie Chenghan",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2009-03-26",
+"slug": "xie-chenghan",
+"aliases": []
+},
+"1894": {
+"id": "1894",
+"en": "Chen Shoulian",
+"zh_tw": "陳首廉",
+"zh_cn": "陈首廉",
+"ko": "천쇼우렌",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2003-01-02",
+"slug": "chen-shoulian",
+"aliases": []
+},
+"2480": {
+"id": "2480",
+"en": "Ke Peichen",
+"zh_tw": "柯沛辰",
+"zh_cn": "柯沛辰",
+"ko": "Ke Peichen",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2010-01-17",
+"slug": "ke-peichen",
+"aliases": []
+},
+"1762": {
+"id": "1762",
+"en": "Wang Zhihong",
+"zh_tw": "王智弘",
+"zh_cn": "王智弘",
+"ko": "왕즈홍",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2000-09-13",
+"slug": "wang-zhihong",
+"aliases": []
+},
+"2548": {
+"id": "2548",
+"en": "Lin Yiwei",
+"zh_tw": "林佾緯",
+"zh_cn": "林佾纬",
+"ko": "Lin Yiwei",
 "ja": null,
 "gender": "m",
 "region": "TW",
 "dob": null,
-"slug": "wang-yunzhong",
+"slug": "lin-yiwei",
+"aliases": []
+},
+"2210": {
+"id": "2210",
+"en": "Lin Yuting",
+"zh_tw": "林鈺娗",
+"zh_cn": "林钰娗",
+"ko": "린위딩",
+"ja": null,
+"gender": "f",
+"region": "TW",
+"dob": null,
+"slug": "lin-yuting",
+"aliases": []
+},
+"2549": {
+"id": "2549",
+"en": "Chen Yingjia",
+"zh_tw": "陳映嘉",
+"zh_cn": "陈映嘉",
+"ko": "천잉자",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "chen-yingjia",
+"aliases": []
+},
+"558": {
+"id": "558",
+"en": "Chen Guoxing",
+"zh_tw": "陳國興",
+"zh_cn": "陈国兴",
+"ko": "천궈싱",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1945-08-03",
+"slug": "chen-guoxing",
+"aliases": []
+},
+"1890": {
+"id": "1890",
+"en": "Lin Xinwei",
+"zh_tw": "林新為",
+"zh_cn": "林新为",
+"ko": "린신웨이",
+"ja": "林新為",
+"gender": "m",
+"region": "TW",
+"dob": "1999-01-10",
+"slug": "lin-xinwei",
+"aliases": []
+},
+"2483": {
+"id": "2483",
+"en": "Sun Liyan",
+"zh_tw": "孫立言",
+"zh_cn": "孙立言",
+"ko": "쑨리옌",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2005-11-03",
+"slug": "sun-liyan",
+"aliases": []
+},
+"2306": {
+"id": "2306",
+"en": "Lin Yiting",
+"zh_tw": "林怡廷",
+"zh_cn": "林怡廷",
+"ko": "린이팅",
+"ja": null,
+"gender": "f",
+"region": "TW",
+"dob": null,
+"slug": "lin-yiting",
+"aliases": []
+},
+"2403": {
+"id": "2403",
+"en": "Zheng Yuhao",
+"zh_tw": "鄭予皓",
+"zh_cn": "郑予皓",
+"ko": "정위하오",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "zheng-yuhao",
+"aliases": []
+},
+"2407": {
+"id": "2407",
+"en": "Shen Yien",
+"zh_tw": "沈逸恩",
+"zh_cn": "沈逸恩",
+"ko": "Shen Yien",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2005-05-13",
+"slug": "shen-yien",
+"aliases": []
+},
+"2216": {
+"id": "2216",
+"en": "Zeng Pinjie",
+"zh_tw": "曾品傑",
+"zh_cn": "曾品杰",
+"ko": "Zeng Pinjie",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2000-12-12",
+"slug": "zeng-pinjie",
+"aliases": []
+},
+"1684": {
+"id": "1684",
+"en": "Zhuang Chengjun",
+"zh_tw": "莊承濬",
+"zh_cn": "庄承濬",
+"ko": "좡청준",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1999-11-29",
+"slug": "zhuang-chengjun",
+"aliases": []
+},
+"2386": {
+"id": "2386",
+"en": "Chen Pinhua",
+"zh_tw": "陳品樺",
+"zh_cn": "陈品桦",
+"ko": "천핀화",
+"ja": null,
+"gender": "f",
+"region": "TW",
+"dob": "2008-11-02",
+"slug": "chen-pinhua",
 "aliases": []
 },
 "1912": {
@@ -20508,6 +22205,19 @@
 "slug": "chen-shaoquan",
 "aliases": []
 },
+"2015": {
+"id": "2015",
+"en": "Chen Weiting",
+"zh_tw": "陳威廷",
+"zh_cn": "陈威廷",
+"ko": "천웨이팅",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2000-01-30",
+"slug": "chen-weiting",
+"aliases": []
+},
 "2076": {
 "id": "2076",
 "en": "Zhang Jiahuan",
@@ -20521,30 +22231,56 @@
 "slug": "zhang-jiahuan",
 "aliases": []
 },
-"333": {
-"id": "333",
-"en": "Chen Yongan",
-"zh_tw": "陳永安",
-"zh_cn": "陈永安",
-"ko": "천융안",
+"555": {
+"id": "555",
+"en": "Dai Jiashen",
+"zh_tw": "戴嘉伸",
+"zh_cn": "戴嘉伸",
+"ko": "다이자선",
 "ja": null,
 "gender": "m",
 "region": "TW",
-"dob": "1953-06-04",
-"slug": "chen-yongan",
+"dob": "1958-06-02",
+"slug": "dai-jiashen",
 "aliases": []
 },
-"1761": {
-"id": "1761",
-"en": "Lin Yancheng",
-"zh_tw": "林彥丞",
-"zh_cn": "林彦丞",
-"ko": "린옌청",
-"ja": "林彥丞",
+"2260": {
+"id": "2260",
+"en": "Lin Hanzhang",
+"zh_tw": "林瀚彰",
+"zh_cn": "林瀚彰",
+"ko": "Lin Hanzhang",
+"ja": null,
 "gender": "m",
 "region": "TW",
-"dob": "2001-09-18",
-"slug": "lin-yancheng",
+"dob": "2004-11-01",
+"slug": "lin-hanzhang",
+"aliases": []
+},
+"2211": {
+"id": "2211",
+"en": "Huang Xiupu",
+"zh_tw": "黃袖圃",
+"zh_cn": "黄袖圃",
+"ko": "황쉬푸",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2005-02-19",
+"slug": "huang-xiupu",
+"aliases": []
+},
+"1559": {
+"id": "1559",
+"en": "Chen Xi",
+"zh_tw": "陳禧",
+"zh_cn": "陈禧",
+"ko": "Chen Xi",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1995-09-30",
+"slug": "chen-xi",
 "aliases": []
 },
 "1913": {
@@ -20560,17 +22296,17 @@
 "slug": "niu-shite",
 "aliases": []
 },
-"253": {
-"id": "253",
-"en": "Lin Yuxiang",
-"zh_tw": "林宇翔",
-"zh_cn": "林宇翔",
-"ko": "Lin Yuxiang",
+"2208": {
+"id": "2208",
+"en": "Huang Youteng",
+"zh_tw": "黃宥騰",
+"zh_cn": "黄宥腾",
+"ko": "Huang Youteng",
 "ja": null,
 "gender": "m",
 "region": "TW",
-"dob": "1984-09-10",
-"slug": "lin-yuxiang",
+"dob": null,
+"slug": "huang-youteng",
 "aliases": []
 },
 "1917": {
@@ -20599,32 +22335,6 @@
 "slug": "ye-hongyuan",
 "aliases": []
 },
-"567": {
-"id": "567",
-"en": "Zhou Keping",
-"zh_tw": "周可平",
-"zh_cn": "周可平",
-"ko": "저우커핑",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1967-07-19",
-"slug": "zhou-keping",
-"aliases": []
-},
-"1691": {
-"id": "1691",
-"en": "Xu Yuqi",
-"zh_tw": "許育祺",
-"zh_cn": "许育祺",
-"ko": "Xu Yuqi",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1993-12-03",
-"slug": "xu-yuqi",
-"aliases": []
-},
 "1898": {
 "id": "1898",
 "en": "He Chengwei",
@@ -20636,84 +22346,6 @@
 "region": "TW",
 "dob": "1997-07-05",
 "slug": "he-chengwei",
-"aliases": []
-},
-"330": {
-"id": "330",
-"en": "Huang Xiangren",
-"zh_tw": "黃祥任",
-"zh_cn": "黄祥任",
-"ko": "황샹런",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1974-06-22",
-"slug": "huang-xiangren",
-"aliases": []
-},
-"1569": {
-"id": "1569",
-"en": "Zhang Yuanrong",
-"zh_tw": "張原榮",
-"zh_cn": "张原荣",
-"ko": "장위안룽",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1985-03-08",
-"slug": "zhang-yuanrong",
-"aliases": []
-},
-"1560": {
-"id": "1560",
-"en": "Yu Chengrui",
-"zh_tw": "余承叡",
-"zh_cn": "余承叡",
-"ko": "Yu Chengrui",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": null,
-"slug": "yu-chengrui",
-"aliases": []
-},
-"1566": {
-"id": "1566",
-"en": "Huang Chengyi",
-"zh_tw": "黃丞毅",
-"zh_cn": "黄丞毅",
-"ko": "황청이",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1992-12-06",
-"slug": "huang-chengyi",
-"aliases": []
-},
-"560": {
-"id": "560",
-"en": "Yang Zhide",
-"zh_tw": "楊志德",
-"zh_cn": "杨志德",
-"ko": "양즈더",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1956-10-27",
-"slug": "yang-zhide",
-"aliases": []
-},
-"555": {
-"id": "555",
-"en": "Dai Jiashen",
-"zh_tw": "戴嘉伸",
-"zh_cn": "戴嘉伸",
-"ko": "다이자선",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1958-06-02",
-"slug": "dai-jiashen",
 "aliases": []
 },
 "1183": {
@@ -20807,19 +22439,6 @@
 "slug": "wang-yimin",
 "aliases": []
 },
-"2375": {
-"id": "2375",
-"en": "Kim Seonbin",
-"zh_tw": "金先彬",
-"zh_cn": "金先彬",
-"ko": "김선빈",
-"ja": null,
-"gender": "f",
-"region": "KR",
-"dob": "2001-09-23",
-"slug": "kim-seonbin",
-"aliases": []
-},
 "1766": {
 "id": "1766",
 "en": "Kim Kibum",
@@ -20831,45 +22450,6 @@
 "region": "KR",
 "dob": "1997-07-14",
 "slug": "kim-kibum",
-"aliases": []
-},
-"1741": {
-"id": "1741",
-"en": "Cho Yeonwoo",
-"zh_tw": "趙涓祐",
-"zh_cn": "赵涓祐",
-"ko": "조연우",
-"ja": null,
-"gender": "f",
-"region": "KR",
-"dob": "1989-02-18",
-"slug": "cho-yeonwoo",
-"aliases": []
-},
-"1659": {
-"id": "1659",
-"en": "Liao Guanhong",
-"zh_tw": "廖冠泓",
-"zh_cn": "廖冠泓",
-"ko": "랴오관훙",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1993-02-25",
-"slug": "liao-guanhong",
-"aliases": []
-},
-"2362": {
-"id": "2362",
-"en": "Shigekawa Akashi",
-"zh_tw": "重川明司",
-"zh_cn": "重川 明司",
-"ko": "시게카와 아카시",
-"ja": "重川明司",
-"gender": "m",
-"region": "JP",
-"dob": "2006-08-28",
-"slug": "shigekawa-akashi",
 "aliases": []
 },
 "2369": {
@@ -20885,19 +22465,6 @@
 "slug": "miyatani-fuga",
 "aliases": []
 },
-"936": {
-"id": "936",
-"en": "Konagai Masaru",
-"zh_tw": "小長井克",
-"zh_cn": "小长井克",
-"ko": "Konagai Masaru",
-"ja": "小長井克",
-"gender": "m",
-"region": "JP",
-"dob": "1963-11-11",
-"slug": "konagai-masaru",
-"aliases": []
-},
 "2103": {
 "id": "2103",
 "en": "Yamanaka Toshio",
@@ -20911,6 +22478,19 @@
 "slug": "yamanaka-toshio",
 "aliases": []
 },
+"2266": {
+"id": "2266",
+"en": "Ko Suah",
+"zh_tw": "高戍我",
+"zh_cn": "高戍我",
+"ko": "고수아",
+"ja": null,
+"gender": "f",
+"region": "KR",
+"dob": null,
+"slug": "ko-suah",
+"aliases": []
+},
 "1127": {
 "id": "1127",
 "en": "Kuo Chyo Ching",
@@ -20922,6 +22502,19 @@
 "region": "JP",
 "dob": "1957-10-26",
 "slug": "kuo-chyo-ching",
+"aliases": []
+},
+"1796": {
+"id": "1796",
+"en": "Cho Sang Yeun",
+"zh_tw": "趙祥衍",
+"zh_cn": "赵祥衍",
+"ko": "조상연",
+"ja": "趙祥衍",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "cho-sang-yeun",
 "aliases": []
 },
 "2489": {
@@ -20976,19 +22569,6 @@
 "slug": "yun-seongsik",
 "aliases": []
 },
-"kba_10000941": {
-"id": "kba_10000941",
-"en": "Jeong Seojoon",
-"zh_tw": "鄭誓儁",
-"zh_cn": "郑誓俊",
-"ko": "정서준",
-"ja": "鄭誓儁",
-"gender": "m",
-"region": "KR",
-"dob": "1995-10-15",
-"slug": "jeong-seojoon",
-"aliases": []
-},
 "kba_10000768": {
 "id": "kba_10000768",
 "en": "최영찬",
@@ -20996,7 +22576,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1999-09-01",
 "slug": "player-kba_10000768",
@@ -21080,30 +22660,30 @@
 "slug": "li-xing",
 "aliases": []
 },
-"2256": {
-"id": "2256",
-"en": "Choi Minseo",
-"zh_tw": "崔珉瑞",
-"zh_cn": "崔珉瑞",
-"ko": "최민서(남)",
-"ja": "崔珉瑞",
-"gender": "m",
-"region": "KR",
-"dob": "2007-03-06",
-"slug": "choi-minseo",
-"aliases": []
-},
-"2298": {
-"id": "2298",
-"en": "Kim Beomseo",
-"zh_tw": "金凡瑞",
-"zh_cn": "金凡瑞",
-"ko": "김범서",
+"1570": {
+"id": "1570",
+"en": "Chen Guanwei",
+"zh_tw": "陳冠維",
+"zh_cn": "陈冠维",
+"ko": "천관웨이",
 "ja": null,
 "gender": "m",
-"region": "KR",
-"dob": "2004-04-06",
-"slug": "kim-beomseo",
+"region": "TW",
+"dob": "1996-11-20",
+"slug": "chen-guanwei",
+"aliases": []
+},
+"1889": {
+"id": "1889",
+"en": "Zhao Peizhe",
+"zh_tw": "趙佩哲",
+"zh_cn": "赵佩哲",
+"ko": "자오페이저",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1993-02-11",
+"slug": "zhao-peizhe",
 "aliases": []
 },
 "2221": {
@@ -21117,6 +22697,19 @@
 "region": "KR",
 "dob": "2004-08-17",
 "slug": "yang-yoojun",
+"aliases": []
+},
+"2621": {
+"id": "2621",
+"en": "Kim Donghan",
+"zh_tw": "金桐漢",
+"zh_cn": "金桐汉",
+"ko": "김동한",
+"ja": "金桐漢",
+"gender": "m",
+"region": "KR",
+"dob": "1993-02-03",
+"slug": "kim-donghan",
 "aliases": []
 },
 "2512": {
@@ -21195,6 +22788,19 @@
 "region": "CN",
 "dob": "1977-11-01",
 "slug": "chu-fei",
+"aliases": []
+},
+"1303": {
+"id": "1303",
+"en": "Jeong Dooho",
+"zh_tw": "鄭鬥鎬",
+"zh_cn": "郑斗镐",
+"ko": "정두호",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "1992-10-01",
+"slug": "jeong-dooho",
 "aliases": []
 },
 "2339": {
@@ -21353,19 +22959,6 @@
 "slug": "ko-jaehee",
 "aliases": []
 },
-"kba_10000697": {
-"id": "kba_10000697",
-"en": "정두호",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
-"region": "KR",
-"dob": "1992-10-01",
-"slug": "player-kba_10000697",
-"aliases": []
-},
 "2458": {
 "id": "2458",
 "en": "Hamakado Hibiki",
@@ -21416,58 +23009,6 @@
 "region": "JP",
 "dob": "2002-08-24",
 "slug": "yasuda-akika",
-"aliases": []
-},
-"1570": {
-"id": "1570",
-"en": "Chen Guanwei",
-"zh_tw": "陳冠維",
-"zh_cn": "陈冠维",
-"ko": "천관웨이",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1996-11-20",
-"slug": "chen-guanwei",
-"aliases": []
-},
-"1762": {
-"id": "1762",
-"en": "Wang Zhihong",
-"zh_tw": "王智弘",
-"zh_cn": "王智弘",
-"ko": "왕즈홍",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "2000-09-13",
-"slug": "wang-zhihong",
-"aliases": []
-},
-"1894": {
-"id": "1894",
-"en": "Chen Shoulian",
-"zh_tw": "陳首廉",
-"zh_cn": "陈首廉",
-"ko": "천쇼우렌",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "2003-01-02",
-"slug": "chen-shoulian",
-"aliases": []
-},
-"1696": {
-"id": "1696",
-"en": "Gao Yun",
-"zh_tw": "高昀",
-"zh_cn": "高昀",
-"ko": "Gao Yun",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1993-11-14",
-"slug": "gao-yun",
 "aliases": []
 },
 "1916": {
@@ -21522,17 +23063,17 @@
 "slug": "gansheng-shi",
 "aliases": []
 },
-"1268": {
-"id": "1268",
-"en": "Takahashi Masumi",
-"zh_tw": "高橋真澄",
-"zh_cn": "高桥真澄",
-"ko": "다카하시 마스미",
-"ja": "高橋真澄",
+"586": {
+"id": "586",
+"en": "Qin Shi",
+"zh_tw": "秦士",
+"zh_cn": "秦士",
+"ko": "Qin Shi",
+"ja": null,
 "gender": "m",
-"region": "JP",
-"dob": "1989-04-06",
-"slug": "takahashi-masumi",
+"region": "TW",
+"dob": null,
+"slug": "qin-shi",
 "aliases": []
 },
 "2242": {
@@ -21550,12 +23091,12 @@
 },
 "kba_10000873": {
 "id": "kba_10000873",
-"en": "이어덕둥",
+"en": "Lee Uhdukdoong",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1998-04-13",
 "slug": "player-kba_10000873",
@@ -21572,32 +23113,6 @@
 "region": "KR",
 "dob": "1999-03-26",
 "slug": "kim-jiwoo",
-"aliases": []
-},
-"940": {
-"id": "940",
-"en": "Izumitani Masanori",
-"zh_tw": "泉谷政憲",
-"zh_cn": "泉谷政宪",
-"ko": "Izumitani Masanori",
-"ja": "泉谷政憲",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "izumitani-masanori",
-"aliases": []
-},
-"987": {
-"id": "987",
-"en": "Takabayashi Takuji",
-"zh_tw": "高林拓二",
-"zh_cn": "高林拓二",
-"ko": "Takabayashi Takuji",
-"ja": "高林拓二",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "takabayashi-takuji",
 "aliases": []
 },
 "2583": {
@@ -21624,19 +23139,6 @@
 "region": "CN",
 "dob": "1981-08-23",
 "slug": "sun-yuan",
-"aliases": []
-},
-"386": {
-"id": "386",
-"en": "Zhao Dong",
-"zh_tw": "趙棟",
-"zh_cn": "赵栋",
-"ko": "자오둥",
-"ja": "赵栋",
-"gender": "m",
-"region": "CN",
-"dob": "1971-05-05",
-"slug": "zhao-dong",
 "aliases": []
 },
 "2042": {
@@ -21743,19 +23245,6 @@
 "slug": "che-zewu",
 "aliases": []
 },
-"318": {
-"id": "318",
-"en": "Shiraishi Yutaka",
-"zh_tw": "白石裕",
-"zh_cn": "白石裕",
-"ko": "시라이시 유타카",
-"ja": "白石裕",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "shiraishi-yutaka",
-"aliases": []
-},
 "1440": {
 "id": "1440",
 "en": "Niu Lili",
@@ -21780,19 +23269,6 @@
 "region": "CN",
 "dob": null,
 "slug": "tang-yi-2",
-"aliases": []
-},
-"1035": {
-"id": "1035",
-"en": "Kanno Kiyonori",
-"zh_tw": "菅野清規",
-"zh_cn": "菅野清规",
-"ko": "간노 기요노리",
-"ja": "菅野清規",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kanno-kiyonori",
 "aliases": []
 },
 "1446": {
@@ -21899,6 +23375,19 @@
 "slug": "wang-mian",
 "aliases": []
 },
+"2300": {
+"id": "2300",
+"en": "Rafif Shidqi Fitrah",
+"zh_tw": "拉菲夫·希迪克·菲特拉",
+"zh_cn": "拉菲夫·希迪克·菲特拉",
+"ko": "Rafif Shidqi Fitrah",
+"ja": "フィトラ・R・S",
+"gender": "m",
+"region": "JP",
+"dob": "2002-08-12",
+"slug": "rafif-shidqi-fitrah",
+"aliases": []
+},
 "2424": {
 "id": "2424",
 "en": "Zhang Qin",
@@ -21951,19 +23440,6 @@
 "slug": "fujii-koki",
 "aliases": []
 },
-"775": {
-"id": "775",
-"en": "Ito Yoji",
-"zh_tw": "伊藤庸二",
-"zh_cn": "伊藤庸二",
-"ko": "Ito Yoji",
-"ja": "伊藤庸二",
-"gender": "m",
-"region": "JP",
-"dob": "1958-12-31",
-"slug": "ito-yoji",
-"aliases": []
-},
 "2301": {
 "id": "2301",
 "en": "Suzukawa Natsumi",
@@ -21975,6 +23451,19 @@
 "region": "JP",
 "dob": "2003-07-18",
 "slug": "suzukawa-natsumi",
+"aliases": []
+},
+"2177": {
+"id": "2177",
+"en": "Lin Shengyi",
+"zh_tw": "林聖弈",
+"zh_cn": "林圣弈",
+"ko": "Lin Shengyi",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1992-11-10",
+"slug": "lin-shengyi",
 "aliases": []
 },
 "835": {
@@ -22016,17 +23505,17 @@
 "slug": "zhu-ayi",
 "aliases": []
 },
-"kba_10001185": {
-"id": "kba_10001185",
+"2379": {
+"id": "2379",
 "en": "Lim Kyeongchan",
 "zh_tw": "任敬讚",
 "zh_cn": "任敬赞",
 "ko": "임경찬",
-"ja": "任敬讚",
+"ja": null,
 "gender": "m",
 "region": "KR",
 "dob": "2006-02-10",
-"slug": "lim-kyeongchan",
+"slug": "lim-kyeongchan-2379",
 "aliases": []
 },
 "2608": {
@@ -22055,19 +23544,6 @@
 "slug": "choi-hwanyoung",
 "aliases": []
 },
-"kba_10001341": {
-"id": "kba_10001341",
-"en": "Kim Sangyeong",
-"zh_tw": "金尙泠",
-"zh_cn": "金尙泠",
-"ko": "김상영",
-"ja": "金尙泠",
-"gender": "m",
-"region": "KR",
-"dob": "2007-07-04",
-"slug": "kim-sangyeong",
-"aliases": []
-},
 "2568": {
 "id": "2568",
 "en": "Lim Jiho",
@@ -22079,32 +23555,6 @@
 "region": "KR",
 "dob": "2009-09-08",
 "slug": "lim-jiho",
-"aliases": []
-},
-"2515": {
-"id": "2515",
-"en": "Lee Seungmin",
-"zh_tw": "李昇珉",
-"zh_cn": "李升珉",
-"ko": "이승민",
-"ja": "李昇珉",
-"gender": "m",
-"region": "KR",
-"dob": "2006-12-04",
-"slug": "lee-seungmin",
-"aliases": []
-},
-"2377": {
-"id": "2377",
-"en": "Won Jehun",
-"zh_tw": "元齊焄",
-"zh_cn": "元齐焄",
-"ko": "원제훈",
-"ja": "元齊焄",
-"gender": "m",
-"region": "KR",
-"dob": "2005-02-09",
-"slug": "won-jehun",
 "aliases": []
 },
 "1981": {
@@ -22211,6 +23661,19 @@
 "slug": "wang-yucheng",
 "aliases": []
 },
+"833": {
+"id": "833",
+"en": "Kasai Koji",
+"zh_tw": "笠井浩二",
+"zh_cn": "笠井浩二",
+"ko": "가사이 고지",
+"ja": "笠井浩二",
+"gender": "m",
+"region": "JP",
+"dob": "1947-10-24",
+"slug": "kasai-koji",
+"aliases": []
+},
 "1211": {
 "id": "1211",
 "en": "Kawai Tetsuyuki",
@@ -22224,30 +23687,17 @@
 "slug": "kawai-tetsuyuki",
 "aliases": []
 },
-"1758": {
-"id": "1758",
-"en": "Yoshida Harumi",
-"zh_tw": "吉田晴美",
-"zh_cn": "吉田晴美",
-"ko": "Yoshida Harumi",
-"ja": "吉田晴美",
-"gender": "f",
-"region": "JP",
-"dob": null,
-"slug": "yoshida-harumi",
-"aliases": []
-},
-"kba_10001013": {
-"id": "kba_10001013",
-"en": "도은교",
+"2023": {
+"id": "2023",
+"en": "Do Eungyo",
 "zh_tw": "都恩敎",
 "zh_cn": "都恩教",
 "ko": "도은교",
-"ja": "都恩敎",
-"gender": null,
+"ja": null,
+"gender": "f",
 "region": "KR",
 "dob": "1985-08-10",
-"slug": "player-kba_10001013",
+"slug": "do-eungyo",
 "aliases": []
 },
 "kba_10001243": {
@@ -22257,7 +23707,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1998-04-29",
 "slug": "player-kba_10001243",
@@ -22276,6 +23726,19 @@
 "slug": "qin-jialin",
 "aliases": []
 },
+"1830": {
+"id": "1830",
+"en": "Kirimoto Kazuo",
+"zh_tw": "桐本和夫",
+"zh_cn": "桐本和夫",
+"ko": "기리모토 카즈오",
+"ja": "桐本和夫",
+"gender": "m",
+"region": "JP",
+"dob": "1953-02-28",
+"slug": "kirimoto-kazuo",
+"aliases": []
+},
 "2435": {
 "id": "2435",
 "en": "Alexander Qi",
@@ -22287,19 +23750,6 @@
 "region": "NA",
 "dob": null,
 "slug": "alexander-qi",
-"aliases": []
-},
-"2188": {
-"id": "2188",
-"en": "Kim Donghee (s)",
-"zh_tw": "金桐熙",
-"zh_cn": "金桐熙",
-"ko": "김동희(小)",
-"ja": null,
-"gender": "m",
-"region": "KR",
-"dob": "2000-02-04",
-"slug": "kim-donghee-s",
 "aliases": []
 },
 "983": {
@@ -22326,6 +23776,58 @@
 "region": "JP",
 "dob": null,
 "slug": "miyamoto-yoshihisa",
+"aliases": []
+},
+"2114": {
+"id": "2114",
+"en": "Yoshida Takuji",
+"zh_tw": "吉田宅治",
+"zh_cn": "吉田宅治",
+"ko": "Yoshida Takuji",
+"ja": "吉田宅治",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "yoshida-takuji",
+"aliases": []
+},
+"975": {
+"id": "975",
+"en": "Den Isei",
+"zh_tw": "田亦聖",
+"zh_cn": "田亦圣",
+"ko": "Den Isei",
+"ja": "田亦聖",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "den-isei",
+"aliases": []
+},
+"kba_10001371": {
+"id": "kba_10001371",
+"en": "Choi Yunsang",
+"zh_tw": "崔允祥",
+"zh_cn": "崔允祥",
+"ko": "최윤상",
+"ja": "崔允祥",
+"gender": "m",
+"region": "KR",
+"dob": "2002-08-21",
+"slug": "player-kba_10001371",
+"aliases": []
+},
+"2491": {
+"id": "2491",
+"en": "Kang Jaewoo",
+"zh_tw": "康材宇",
+"zh_cn": "康材宇",
+"ko": "강재우",
+"ja": "康材宇",
+"gender": "m",
+"region": "KR",
+"dob": "1998-11-08",
+"slug": "kang-jaewoo",
 "aliases": []
 },
 "13": {
@@ -22363,7 +23865,7 @@
 "ja": null,
 "gender": "m",
 "region": "CN",
-"dob": null,
+"dob": "1973-05-14",
 "slug": "xu-shuxiang",
 "aliases": []
 },
@@ -22471,32 +23973,6 @@
 "slug": "takei-taishin",
 "aliases": []
 },
-"568": {
-"id": "568",
-"en": "Cai Wenhe",
-"zh_tw": "蔡文河",
-"zh_cn": "蔡文河",
-"ko": "Cai Wenhe",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": null,
-"slug": "cai-wenhe",
-"aliases": []
-},
-"nihon_kiin_000531": {
-"id": "nihon_kiin_000531",
-"en": "Seki  Ryosuke",
-"zh_tw": "關涼介",
-"zh_cn": "Seki  Ryosuke",
-"ko": "Seki  Ryosuke",
-"ja": "関涼介",
-"gender": "m",
-"region": "JP",
-"dob": "2007-01-03",
-"slug": "seki-ryosuke",
-"aliases": []
-},
 "2247": {
 "id": "2247",
 "en": "Kondo Toshiki",
@@ -22510,17 +23986,134 @@
 "slug": "kondo-toshiki",
 "aliases": []
 },
-"809": {
-"id": "809",
-"en": "Maeda Ryoji",
-"zh_tw": "前田良二",
-"zh_cn": "前田良二",
-"ko": "Maeda Ryoji",
-"ja": "前田良二",
+"2580": {
+"id": "2580",
+"en": "Huang Boren",
+"zh_tw": "黃柏人",
+"zh_cn": "黄柏人",
+"ko": "황바이런",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "huang-boren",
+"aliases": []
+},
+"1914": {
+"id": "1914",
+"en": "Li Zhenxiong",
+"zh_tw": "李真雄",
+"zh_cn": "李真雄",
+"ko": "이진웅",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1994-09-15",
+"slug": "li-zhenxiong",
+"aliases": []
+},
+"2265": {
+"id": "2265",
+"en": "Wu Yanchen",
+"zh_tw": "吳彥諶",
+"zh_cn": "吴彦谌",
+"ko": "우옌천",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2009-01-20",
+"slug": "wu-yanchen",
+"aliases": []
+},
+"2479": {
+"id": "2479",
+"en": "Xu Mingjun",
+"zh_tw": "徐銘均",
+"zh_cn": "徐铭均",
+"ko": "Xu Mingjun",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2007-04-12",
+"slug": "xu-mingjun",
+"aliases": []
+},
+"2259": {
+"id": "2259",
+"en": "Sun Weixun",
+"zh_tw": "孫偉勛",
+"zh_cn": "孙伟勋",
+"ko": "Sun Weixun",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2005-03-27",
+"slug": "sun-weixun",
+"aliases": []
+},
+"2346": {
+"id": "2346",
+"en": "You Haoyu",
+"zh_tw": "尤浩宇",
+"zh_cn": "尤浩宇",
+"ko": "위하오위",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2006-05-17",
+"slug": "you-haoyu",
+"aliases": []
+},
+"2262": {
+"id": "2262",
+"en": "Zhang Tingwei",
+"zh_tw": "張庭維",
+"zh_cn": "张庭维",
+"ko": "Zhang Tingwei",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2003-10-29",
+"slug": "zhang-tingwei",
+"aliases": []
+},
+"2209": {
+"id": "2209",
+"en": "Liu Yifang",
+"zh_tw": "劉一芳",
+"zh_cn": "刘一芳",
+"ko": "류이팡",
+"ja": null,
+"gender": "f",
+"region": "TW",
+"dob": "1998-05-08",
+"slug": "liu-yifang",
+"aliases": []
+},
+"2215": {
+"id": "2215",
+"en": "Liu Chuanting",
+"zh_tw": "劉川霆",
+"zh_cn": "刘川霆",
+"ko": "Liu Chuanting",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2002-02-19",
+"slug": "liu-chuanting",
+"aliases": []
+},
+"nihon_kiin_000531": {
+"id": "nihon_kiin_000531",
+"en": "Seki  Ryosuke",
+"zh_tw": "關涼介",
+"zh_cn": "Seki  Ryosuke",
+"ko": "Seki  Ryosuke",
+"ja": "関涼介",
 "gender": "m",
 "region": "JP",
-"dob": "1960-07-13",
-"slug": "maeda-ryoji",
+"dob": "2007-01-03",
+"slug": "seki-ryosuke",
 "aliases": []
 },
 "2554": {
@@ -22608,7 +24201,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1994-09-09",
 "slug": "player-kba_10000822",
@@ -22718,19 +24311,6 @@
 "slug": "kang-jibum",
 "aliases": []
 },
-"2396": {
-"id": "2396",
-"en": "Kim Yuntae (s)",
-"zh_tw": "金玧臺",
-"zh_cn": "金玧台",
-"ko": "김윤태(小)",
-"ja": "金玧台",
-"gender": "m",
-"region": "KR",
-"dob": "2004-02-05",
-"slug": "kim-yuntae-s",
-"aliases": []
-},
 "737": {
 "id": "737",
 "en": "Ge Fanfan",
@@ -22768,19 +24348,6 @@
 "region": "CN",
 "dob": "2012-12-02",
 "slug": "zou-ziyang",
-"aliases": []
-},
-"kansai_kiin_fujisawananami": {
-"id": "kansai_kiin_fujisawananami",
-"en": "藤澤ななみ",
-"zh_tw": "藤澤ななみ",
-"zh_cn": "藤泽ななみ",
-"ko": "藤澤ななみ",
-"ja": "藤澤ななみ",
-"gender": "f",
-"region": "JP",
-"dob": "2008-11-06",
-"slug": "player-kansai_kiin_fujisawananami",
 "aliases": []
 },
 "2425": {
@@ -22835,17 +24402,17 @@
 "slug": "lee-jooyoung",
 "aliases": []
 },
-"167": {
-"id": "167",
-"en": "Tono Hiroaki",
-"zh_tw": "東野弘昭",
-"zh_cn": "东野弘昭",
-"ko": "Tono Hiroaki",
-"ja": "東野弘昭",
+"kba_10001339": {
+"id": "kba_10001339",
+"en": "Park Jongwuk",
+"zh_tw": "朴鍾昱",
+"zh_cn": "朴钟昱",
+"ko": "박종욱",
+"ja": "朴鍾昱",
 "gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "tono-hiroaki",
+"region": "KR",
+"dob": "1992-08-05",
+"slug": "player-kba_10001339",
 "aliases": []
 },
 "269": {
@@ -22861,17 +24428,17 @@
 "slug": "hans-pietsch",
 "aliases": []
 },
-"kba_10001259": {
-"id": "kba_10001259",
-"en": "노우진",
+"2567": {
+"id": "2567",
+"en": "Noh Woojin",
 "zh_tw": "魯禹真",
 "zh_cn": "魯禹真",
 "ko": "노우진",
-"ja": "魯禹眞",
-"gender": null,
+"ja": null,
+"gender": "m",
 "region": "KR",
 "dob": "2008-06-11",
-"slug": "player-kba_10001259",
+"slug": "noh-woojin",
 "aliases": []
 },
 "813": {
@@ -22887,56 +24454,56 @@
 "slug": "hagiya-kazuhiro",
 "aliases": []
 },
-"1216": {
-"id": "1216",
-"en": "Inoue Hatsue",
-"zh_tw": "井上初枝",
-"zh_cn": "井上初枝",
-"ko": "이노우에 하츠에",
-"ja": "井上初枝",
-"gender": "f",
-"region": "JP",
-"dob": "1945-11-06",
-"slug": "inoue-hatsue",
-"aliases": []
-},
-"1247": {
-"id": "1247",
-"en": "Kitani Toshimi",
-"zh_tw": "木谷好美",
-"zh_cn": "木谷好美",
-"ko": "기타니 도시미",
-"ja": "木谷好美",
-"gender": "f",
-"region": "JP",
-"dob": "1952-07-23",
-"slug": "kitani-toshimi",
-"aliases": []
-},
-"1904": {
-"id": "1904",
-"en": "Tanimura Kuniko",
-"zh_tw": "谷村久仁子",
-"zh_cn": "谷村久仁子",
-"ko": "Tanimura Kuniko",
-"ja": "谷村久仁子",
-"gender": "f",
+"2069": {
+"id": "2069",
+"en": "Sakai Masanori",
+"zh_tw": "酒井正則",
+"zh_cn": "酒井正则",
+"ko": "Sakai Masanori",
+"ja": "酒井正則",
+"gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "tanimura-kuniko",
+"slug": "sakai-masanori",
 "aliases": []
 },
-"1905": {
-"id": "1905",
-"en": "Sato Machiko",
-"zh_tw": "佐藤真知子",
-"zh_cn": "佐藤真知子",
-"ko": "Sato Machiko",
-"ja": "佐藤真知子",
-"gender": "f",
+"873": {
+"id": "873",
+"en": "Umeki Suguru",
+"zh_tw": "梅木英",
+"zh_cn": "梅木英",
+"ko": "Umeki Suguru",
+"ja": "梅木英",
+"gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "sato-machiko",
+"slug": "umeki-suguru",
+"aliases": []
+},
+"1212": {
+"id": "1212",
+"en": "Oto Shozo",
+"zh_tw": "大戶省三",
+"zh_cn": "大户省三",
+"ko": "Oto Shozo",
+"ja": "大戸省三",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "oto-shozo",
+"aliases": []
+},
+"1474": {
+"id": "1474",
+"en": "Watanabe Reiji",
+"zh_tw": "渡邊禮二",
+"zh_cn": "渡边礼二",
+"ko": "Watanabe Reiji",
+"ja": "渡辺礼二",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "watanabe-reiji",
 "aliases": []
 },
 "2602": {
@@ -22965,45 +24532,6 @@
 "slug": "kang-kyeonghyeon",
 "aliases": []
 },
-"2490": {
-"id": "2490",
-"en": "Yang Jongchan",
-"zh_tw": "梁鐘燦",
-"zh_cn": "梁钟灿",
-"ko": "양종찬",
-"ja": "梁鐘燦",
-"gender": "m",
-"region": "KR",
-"dob": "2005-04-30",
-"slug": "yang-jongchan",
-"aliases": []
-},
-"2621": {
-"id": "2621",
-"en": "Kim Donghan",
-"zh_tw": "金桐漢",
-"zh_cn": "金桐汉",
-"ko": "김동한",
-"ja": "金桐漢",
-"gender": "m",
-"region": "KR",
-"dob": "1993-02-03",
-"slug": "kim-donghan",
-"aliases": []
-},
-"2491": {
-"id": "2491",
-"en": "Kang Jaewoo",
-"zh_tw": "康材宇",
-"zh_cn": "康材宇",
-"ko": "강재우",
-"ja": "康材宇",
-"gender": "m",
-"region": "KR",
-"dob": "1998-11-08",
-"slug": "kang-jaewoo",
-"aliases": []
-},
 "kba_10001232": {
 "id": "kba_10001232",
 "en": "이서영(大)",
@@ -23011,7 +24539,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "f",
 "region": "KR",
 "dob": "2005-08-12",
 "slug": "player-kba_10001232",
@@ -23121,32 +24649,6 @@
 "slug": "zhao-wei",
 "aliases": []
 },
-"1694": {
-"id": "1694",
-"en": "Huang Shiyuan",
-"zh_tw": "黃世元",
-"zh_cn": "黄世元",
-"ko": "황스위안",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "2000-08-31",
-"slug": "huang-shiyuan",
-"aliases": []
-},
-"1684": {
-"id": "1684",
-"en": "Zhuang Chengjun",
-"zh_tw": "莊承濬",
-"zh_cn": "庄承濬",
-"ko": "좡청준",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1999-11-29",
-"slug": "zhuang-chengjun",
-"aliases": []
-},
 "2429": {
 "id": "2429",
 "en": "Asahiyujun",
@@ -23219,23 +24721,10 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1995-03-12",
 "slug": "player-kba_10000778",
-"aliases": []
-},
-"kba_10001339": {
-"id": "kba_10001339",
-"en": "박종욱",
-"zh_tw": "朴鍾昱",
-"zh_cn": "朴钟昱",
-"ko": "박종욱",
-"ja": "朴鍾昱",
-"gender": null,
-"region": "KR",
-"dob": "1992-08-05",
-"slug": "player-kba_10001339",
 "aliases": []
 },
 "kba_10000413": {
@@ -23245,7 +24734,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": null,
 "slug": "player-kba_10000413",
@@ -23277,19 +24766,6 @@
 "slug": "luo-jianwen",
 "aliases": []
 },
-"154": {
-"id": "154",
-"en": "Cheng Xiaoliu",
-"zh_tw": "程曉流",
-"zh_cn": "程晓流",
-"ko": "청샤오류",
-"ja": null,
-"gender": "m",
-"region": "CN",
-"dob": null,
-"slug": "cheng-xiaoliu",
-"aliases": []
-},
 "15": {
 "id": "15",
 "en": "Li Yuchuan",
@@ -23303,82 +24779,95 @@
 "slug": "li-yuchuan",
 "aliases": []
 },
-"547": {
-"id": "547",
-"en": "Xu Rongxin",
-"zh_tw": "徐榮新",
-"zh_cn": "徐荣新",
-"ko": "쉬롱신",
-"ja": null,
-"gender": "m",
-"region": "CN",
-"dob": null,
-"slug": "xu-rongxin",
-"aliases": []
-},
-"1323": {
-"id": "1323",
-"en": "Hashimoto Yoshimi",
-"zh_tw": "橋本誼",
-"zh_cn": "桥本谊",
-"ko": "Hashimoto Yoshimi",
-"ja": "橋本誼",
+"1192": {
+"id": "1192",
+"en": "Saijo Masataka",
+"zh_tw": "西條雅孝",
+"zh_cn": "西条雅孝",
+"ko": "Saijo Masataka",
+"ja": "西條雅孝",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "hashimoto-yoshimi",
+"slug": "saijo-masataka",
 "aliases": []
 },
-"1358": {
-"id": "1358",
-"en": "Kajiwara Takeo",
-"zh_tw": "梶原武雄",
-"zh_cn": "梶原武雄",
-"ko": "Kajiwara Takeo",
-"ja": "梶原武雄",
+"1720": {
+"id": "1720",
+"en": "Segawa Yoshio",
+"zh_tw": "瀨川良雄",
+"zh_cn": "濑川良雄",
+"ko": "Segawa Yoshio",
+"ja": "瀬川良雄",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "kajiwara-takeo",
+"slug": "segawa-yoshio",
 "aliases": []
 },
-"2209": {
-"id": "2209",
-"en": "Liu Yifang",
-"zh_tw": "劉一芳",
-"zh_cn": "刘一芳",
-"ko": "류이팡",
+"1079": {
+"id": "1079",
+"en": "Kubouchi Shuchi",
+"zh_tw": "窪內秀知",
+"zh_cn": "洼内秀知",
+"ko": "Kubouchi Shuchi",
+"ja": "窪内秀知",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kubouchi-shuchi",
+"aliases": []
+},
+"2572": {
+"id": "2572",
+"en": "Huang Mingfen",
+"zh_tw": "黃名棻",
+"zh_cn": "黄名棻",
+"ko": "Huang Mingfen",
 "ja": null,
 "gender": "f",
 "region": "TW",
-"dob": "1998-05-08",
-"slug": "liu-yifang",
+"dob": null,
+"slug": "huang-mingfen",
 "aliases": []
 },
-"2015": {
-"id": "2015",
-"en": "Chen Weiting",
-"zh_tw": "陳威廷",
-"zh_cn": "陈威廷",
-"ko": "천웨이팅",
+"2353": {
+"id": "2353",
+"en": "Zhang Xiyuan",
+"zh_tw": "張曦元",
+"zh_cn": "张曦元",
+"ko": "장시위안",
+"ja": null,
+"gender": "f",
+"region": "CN",
+"dob": "2004-07-28",
+"slug": "zhang-xiyuan",
+"aliases": []
+},
+"2399": {
+"id": "2399",
+"en": "Yin Jiayue",
+"zh_tw": "殷嘉悅",
+"zh_cn": "殷嘉悦",
+"ko": "인자웨",
+"ja": null,
+"gender": "f",
+"region": "CN",
+"dob": "2010-03-13",
+"slug": "yin-jiayue",
+"aliases": []
+},
+"1697": {
+"id": "1697",
+"en": "Lin Ziyuan",
+"zh_tw": "林子元",
+"zh_cn": "林子元",
+"ko": "Lin Ziyuan",
 "ja": null,
 "gender": "m",
 "region": "TW",
-"dob": "2000-01-30",
-"slug": "chen-weiting",
-"aliases": []
-},
-"579": {
-"id": "579",
-"en": "Wei Haoting",
-"zh_tw": "魏豪廷",
-"zh_cn": "魏豪廷",
-"ko": "웨이하오팅",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1993-10-11",
-"slug": "wei-haoting",
+"dob": "1994-10-19",
+"slug": "lin-ziyuan",
 "aliases": []
 },
 "1892": {
@@ -23392,21 +24881,6 @@
 "region": "TW",
 "dob": "1991-10-24",
 "slug": "peng-zunde",
-"aliases": [
-"彭鐏德"
-]
-},
-"558": {
-"id": "558",
-"en": "Chen Guoxing",
-"zh_tw": "陳國興",
-"zh_cn": "陈国兴",
-"ko": "천궈싱",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1945-08-03",
-"slug": "chen-guoxing",
 "aliases": []
 },
 "1459": {
@@ -23429,7 +24903,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2002-05-13",
 "slug": "player-kba_10001066",
@@ -23455,7 +24929,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2007-04-17",
 "slug": "player-kba_10001335",
@@ -23472,19 +24946,6 @@
 "region": "CN",
 "dob": "1996-11-19",
 "slug": "xu-yuhao",
-"aliases": []
-},
-"594": {
-"id": "594",
-"en": "Sugiuchi Masao",
-"zh_tw": "杉內雅男",
-"zh_cn": "杉内雅男",
-"ko": "스기우치 마사오",
-"ja": "杉内雅男",
-"gender": "m",
-"region": "JP",
-"dob": "1920-10-20",
-"slug": "sugiuchi-masao",
 "aliases": []
 },
 "1574": {
@@ -23565,6 +25026,19 @@
 "slug": "zhang-qian",
 "aliases": []
 },
+"kba_10001375": {
+"id": "kba_10001375",
+"en": "Shim Hyojun",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "2011-11-10",
+"slug": "player-kba_10001375",
+"aliases": []
+},
 "1937": {
 "id": "1937",
 "en": "Yun Minjung",
@@ -23617,30 +25091,17 @@
 "slug": "kitazawa-masaaki",
 "aliases": []
 },
-"1266": {
-"id": "1266",
-"en": "Tanimiya Ayako",
-"zh_tw": "谷宮絢子",
-"zh_cn": "谷宫绚子",
-"ko": "아오야마 아야코",
-"ja": "谷宮絢子",
-"gender": "f",
-"region": "JP",
-"dob": "1946-02-02",
-"slug": "tanimiya-ayako",
-"aliases": []
-},
-"1893": {
-"id": "1893",
-"en": "Suzuki Tsuna",
-"zh_tw": "鈴木津奈",
-"zh_cn": "铃木津奈",
-"ko": "Suzuki Tsuna",
-"ja": "鈴木津奈",
-"gender": "f",
+"953": {
+"id": "953",
+"en": "Koyama Hideo",
+"zh_tw": "小山秀雄",
+"zh_cn": "小山秀雄",
+"ko": "Koyama Hideo",
+"ja": "小山秀雄",
+"gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "suzuki-tsuna",
+"slug": "koyama-hideo",
 "aliases": []
 },
 "932": {
@@ -23680,6 +25141,84 @@
 "region": "KR",
 "dob": null,
 "slug": "yun-jaewung",
+"aliases": []
+},
+"1461": {
+"id": "1461",
+"en": "Toriki Hiroshi",
+"zh_tw": "等力博",
+"zh_cn": "等力博",
+"ko": "Toriki Hiroshi",
+"ja": "等力博",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "toriki-hiroshi",
+"aliases": []
+},
+"1466": {
+"id": "1466",
+"en": "Kosugi Kiyoshi",
+"zh_tw": "小杉清",
+"zh_cn": "小杉清",
+"ko": "Kosugi Kiyoshi",
+"ja": "小杉清",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kosugi-kiyoshi",
+"aliases": []
+},
+"1036": {
+"id": "1036",
+"en": "Sakakibara Shoji",
+"zh_tw": "榊原章二",
+"zh_cn": "榊原章二",
+"ko": "Sakakibara Shoji",
+"ja": "榊原章二",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "sakakibara-shoji",
+"aliases": []
+},
+"1487": {
+"id": "1487",
+"en": "Morikawa Masao",
+"zh_tw": "森川正夫",
+"zh_cn": "森川正夫",
+"ko": "모리카와 마사오",
+"ja": "森川正夫",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "morikawa-masao",
+"aliases": []
+},
+"885": {
+"id": "885",
+"en": "Gaku Yuzuru",
+"zh_tw": "額謙",
+"zh_cn": "额谦",
+"ko": "Gaku Yuzuru",
+"ja": "額謙",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "gaku-yuzuru",
+"aliases": []
+},
+"1679": {
+"id": "1679",
+"en": "Iguchi Seiji",
+"zh_tw": "井口精治",
+"zh_cn": "井口精治",
+"ko": "Iguchi Seiji",
+"ja": "井口精治",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "iguchi-seiji",
 "aliases": []
 },
 "2291": {
@@ -23734,19 +25273,6 @@
 "slug": "player-cwa_CWA000876",
 "aliases": []
 },
-"2037": {
-"id": "2037",
-"en": "Han Zhuoran",
-"zh_tw": "韓卓然",
-"zh_cn": "韩卓然",
-"ko": "한줘란",
-"ja": "韩卓然",
-"gender": "m",
-"region": "CN",
-"dob": "2005-01-26",
-"slug": "han-zhuoran",
-"aliases": []
-},
 "cwa_CWA000786": {
 "id": "cwa_CWA000786",
 "en": "袁斯童",
@@ -23758,19 +25284,6 @@
 "region": "CN",
 "dob": "1990-12-15",
 "slug": "player-cwa_CWA000786",
-"aliases": []
-},
-"kba_10001371": {
-"id": "kba_10001371",
-"en": "최윤상",
-"zh_tw": "崔允祥",
-"zh_cn": "崔允祥",
-"ko": "최윤상",
-"ja": "崔允祥",
-"gender": null,
-"region": "KR",
-"dob": "2002-08-21",
-"slug": "player-kba_10001371",
 "aliases": []
 },
 "2613": {
@@ -23837,34 +25350,6 @@
 "dob": null,
 "slug": "yan-an",
 "aliases": []
-},
-"1079": {
-"id": "1079",
-"en": "Kubouchi Shuchi",
-"zh_tw": "窪內秀知",
-"zh_cn": "洼内秀知",
-"ko": "Kubouchi Shuchi",
-"ja": "窪内秀知",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kubouchi-shuchi",
-"aliases": []
-},
-"2403": {
-"id": "2403",
-"en": "Zheng Yuhao",
-"zh_tw": "鄭予皓",
-"zh_cn": "郑予皓",
-"ko": "정위하오",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": null,
-"slug": "zheng-yuhao",
-"aliases": [
-"鄭予皓"
-]
 },
 "2338": {
 "id": "2338",
@@ -23944,19 +25429,6 @@
 "slug": "ezura-yuichi",
 "aliases": []
 },
-"2361": {
-"id": "2361",
-"en": "Shinoda Yuya",
-"zh_tw": "篠田優也",
-"zh_cn": "筿田优也",
-"ko": "Shinoda Yuya",
-"ja": "篠田優也",
-"gender": "m",
-"region": "JP",
-"dob": "2011-05-05",
-"slug": "shinoda-yuya",
-"aliases": []
-},
 "2522": {
 "id": "2522",
 "en": "Nakane Daiki",
@@ -23983,32 +25455,6 @@
 "slug": "tokimoto-hajime",
 "aliases": []
 },
-"831": {
-"id": "831",
-"en": "Koyama Shizuo",
-"zh_tw": "小山鎮男",
-"zh_cn": "小山镇男",
-"ko": "Koyama Shizuo",
-"ja": "小山鎮男",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "koyama-shizuo",
-"aliases": []
-},
-"1036": {
-"id": "1036",
-"en": "Sakakibara Shoji",
-"zh_tw": "榊原章二",
-"zh_cn": "榊原章二",
-"ko": "Sakakibara Shoji",
-"ja": "榊原章二",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "sakakibara-shoji",
-"aliases": []
-},
 "920": {
 "id": "920",
 "en": "Tanimiya Teiji",
@@ -24020,6 +25466,19 @@
 "region": "JP",
 "dob": null,
 "slug": "tanimiya-teiji",
+"aliases": []
+},
+"1362": {
+"id": "1362",
+"en": "Morishima Kaoru",
+"zh_tw": "森島薰",
+"zh_cn": "森岛薰",
+"ko": "Morishima Kaoru",
+"ja": "森島薫",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "morishima-kaoru",
 "aliases": []
 },
 "823": {
@@ -24035,30 +25494,17 @@
 "slug": "hoshino-masaki",
 "aliases": []
 },
-"803": {
-"id": "803",
-"en": "Kitamura Hiroshi",
-"zh_tw": "北村洋司",
-"zh_cn": "北村洋司",
-"ko": "Kitamura Hiroshi",
-"ja": "北村洋司",
+"922": {
+"id": "922",
+"en": "Sanno Hirotaka",
+"zh_tw": "三王裕孝",
+"zh_cn": "三王裕孝",
+"ko": "Sanno Hirotaka",
+"ja": "三王裕孝",
 "gender": "m",
 "region": "JP",
-"dob": null,
-"slug": "kitamura-hiroshi",
-"aliases": []
-},
-"814": {
-"id": "814",
-"en": "Kanagawa Masaaki",
-"zh_tw": "金川正明",
-"zh_cn": "金川正明",
-"ko": "Kanagawa Masaaki",
-"ja": "金川正明",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kanagawa-masaaki",
+"dob": "1940-05-29",
+"slug": "sanno-hirotaka",
 "aliases": []
 },
 "926": {
@@ -24074,17 +25520,30 @@
 "slug": "baba-shigeru",
 "aliases": []
 },
-"1337": {
-"id": "1337",
-"en": "Nakayama Noriyuki",
-"zh_tw": "中山典之",
-"zh_cn": "中山典之",
-"ko": "Nakayama Noriyuki",
-"ja": "中山典之",
+"1484": {
+"id": "1484",
+"en": "Inagaki Koichi",
+"zh_tw": "稻垣弘一",
+"zh_cn": "稻垣弘一",
+"ko": "Inagaki Koichi",
+"ja": "稲垣弘一",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "nakayama-noriyuki",
+"slug": "inagaki-koichi",
+"aliases": []
+},
+"1677": {
+"id": "1677",
+"en": "Hotta Seiji",
+"zh_tw": "堀田誠司",
+"zh_cn": "堀田诚司",
+"ko": "Hotta Seiji",
+"ja": "堀田誠司",
+"gender": "m",
+"region": "JP",
+"dob": "1962-07-11",
+"slug": "hotta-seiji",
 "aliases": []
 },
 "925": {
@@ -24100,19 +25559,6 @@
 "slug": "tsuchida-masamitsu",
 "aliases": []
 },
-"1484": {
-"id": "1484",
-"en": "Inagaki Koichi",
-"zh_tw": "稻垣弘一",
-"zh_cn": "稻垣弘一",
-"ko": "Inagaki Koichi",
-"ja": "稲垣弘一",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "inagaki-koichi",
-"aliases": []
-},
 "2380": {
 "id": "2380",
 "en": "Kim Hyunbin",
@@ -24124,6 +25570,19 @@
 "region": "KR",
 "dob": "2004-07-21",
 "slug": "kim-hyunbin",
+"aliases": []
+},
+"2226": {
+"id": "2226",
+"en": "Choi Jinwon",
+"zh_tw": "崔晉源",
+"zh_cn": "崔晋源",
+"ko": "최진원",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "1998-05-02",
+"slug": "choi-jinwon",
 "aliases": []
 },
 "1354": {
@@ -24163,9 +25622,7 @@
 "region": "TW",
 "dob": null,
 "slug": "wu-juncheng",
-"aliases": [
-"吳君成"
-]
+"aliases": []
 },
 "1671": {
 "id": "1671",
@@ -24219,58 +25676,56 @@
 "slug": "kim-seongrae",
 "aliases": []
 },
-"2210": {
-"id": "2210",
-"en": "Lin Yuting",
-"zh_tw": "林鈺娗",
-"zh_cn": "林钰娗",
-"ko": "린위딩",
+"494": {
+"id": "494",
+"en": "Liu Yuanbo",
+"zh_tw": "劉元博",
+"zh_cn": "刘元博",
+"ko": "류위안보",
 "ja": null,
-"gender": "f",
-"region": "TW",
+"gender": "m",
+"region": "CN",
 "dob": null,
-"slug": "lin-yuting",
+"slug": "liu-yuanbo",
 "aliases": []
 },
-"2078": {
-"id": "2078",
-"en": "Huang Wei",
-"zh_tw": "黃偉",
-"zh_cn": "黄伟",
-"ko": "황웨이",
-"ja": null,
+"2120": {
+"id": "2120",
+"en": "Shi Jingyao",
+"zh_tw": "施景堯",
+"zh_cn": "施景尧",
+"ko": "스징야오",
+"ja": "施景堯",
 "gender": "m",
 "region": "TW",
-"dob": null,
-"slug": "huang-wei",
-"aliases": [
-"黃偉"
-]
-},
-"1559": {
-"id": "1559",
-"en": "Chen Xi",
-"zh_tw": "陳禧",
-"zh_cn": "陈禧",
-"ko": "Chen Xi",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1995-09-30",
-"slug": "chen-xi",
+"dob": "2003-04-30",
+"slug": "shi-jingyao",
 "aliases": []
 },
-"1891": {
-"id": "1891",
-"en": "Jian Yihong",
-"zh_tw": "簡意弘",
-"zh_cn": "简意弘",
-"ko": "젠지홍",
+"2409": {
+"id": "2409",
+"en": "Chen Bosong",
+"zh_tw": "陳柏菘",
+"zh_cn": "陈柏菘",
+"ko": "Chen Bosong",
 "ja": null,
 "gender": "m",
 "region": "TW",
-"dob": "2000-10-26",
-"slug": "jian-yihong",
+"dob": "2003-03-12",
+"slug": "chen-bosong",
+"aliases": []
+},
+"1690": {
+"id": "1690",
+"en": "Huang Daolong",
+"zh_tw": "黃道隆",
+"zh_cn": "黄道隆",
+"ko": "황도륭",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "1998-01-11",
+"slug": "huang-daolong",
 "aliases": []
 },
 "2066": {
@@ -24286,19 +25741,6 @@
 "slug": "xie-donglin",
 "aliases": []
 },
-"1890": {
-"id": "1890",
-"en": "Lin Xinwei",
-"zh_tw": "林新為",
-"zh_cn": "林新为",
-"ko": "린신웨이",
-"ja": "林新為",
-"gender": "m",
-"region": "TW",
-"dob": "1999-01-10",
-"slug": "lin-xinwei",
-"aliases": []
-},
 "574": {
 "id": "574",
 "en": "Chen Qiulong",
@@ -24310,19 +25752,6 @@
 "region": "TW",
 "dob": "1952-08-27",
 "slug": "chen-qiulong",
-"aliases": []
-},
-"806": {
-"id": "806",
-"en": "Yanagawa Hiromasa",
-"zh_tw": "梁川裕政",
-"zh_cn": "梁川裕政",
-"ko": "Yanagawa Hiromasa",
-"ja": "梁川裕政",
-"gender": "m",
-"region": "JP",
-"dob": "1962-09-15",
-"slug": "yanagawa-hiromasa",
 "aliases": []
 },
 "2400": {
@@ -24449,7 +25878,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2000-03-13",
 "slug": "player-kba_10000821",
@@ -24468,69 +25897,17 @@
 "slug": "park-seunsoo",
 "aliases": []
 },
-"868": {
-"id": "868",
-"en": "Sato Masaharu",
-"zh_tw": "佐藤昌晴",
-"zh_cn": "佐藤昌晴",
-"ko": "사토 마사하루",
-"ja": "佐藤昌晴",
+"2622": {
+"id": "2622",
+"en": "Hirata Toji",
+"zh_tw": "平田董士",
+"zh_cn": "平田董士",
+"ko": "Hirata Toji",
+"ja": "平田董士",
 "gender": "m",
 "region": "JP",
-"dob": "1947-01-16",
-"slug": "sato-masaharu",
-"aliases": []
-},
-"922": {
-"id": "922",
-"en": "Sanno Hirotaka",
-"zh_tw": "三王裕孝",
-"zh_cn": "三王裕孝",
-"ko": "Sanno Hirotaka",
-"ja": "三王裕孝",
-"gender": "m",
-"region": "JP",
-"dob": "1940-05-29",
-"slug": "sanno-hirotaka",
-"aliases": []
-},
-"1690": {
-"id": "1690",
-"en": "Huang Daolong",
-"zh_tw": "黃道隆",
-"zh_cn": "黄道隆",
-"ko": "황도륭",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1998-01-11",
-"slug": "huang-daolong",
-"aliases": []
-},
-"1889": {
-"id": "1889",
-"en": "Zhao Peizhe",
-"zh_tw": "趙佩哲",
-"zh_cn": "赵佩哲",
-"ko": "자오페이저",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1993-02-11",
-"slug": "zhao-peizhe",
-"aliases": []
-},
-"1830": {
-"id": "1830",
-"en": "Kirimoto Kazuo",
-"zh_tw": "桐本和夫",
-"zh_cn": "桐本和夫",
-"ko": "기리모토 카즈오",
-"ja": "桐本和夫",
-"gender": "m",
-"region": "JP",
-"dob": "1953-02-28",
-"slug": "kirimoto-kazuo",
+"dob": "2008-12-02",
+"slug": "hirata-toji",
 "aliases": []
 },
 "2155": {
@@ -24626,7 +26003,7 @@
 },
 "cwa_CWA001405": {
 "id": "cwa_CWA001405",
-"en": "章毅",
+"en": "Zhang Yi",
 "zh_tw": "章毅",
 "zh_cn": "章毅",
 "ko": "章毅",
@@ -24652,7 +26029,7 @@
 },
 "cwa_CWA001065": {
 "id": "cwa_CWA001065",
-"en": "Huang Yu",
+"en": "黄誉",
 "zh_tw": "黃譽",
 "zh_cn": "黄誉",
 "ko": "Huang Yu",
@@ -24687,32 +26064,6 @@
 "region": "CN",
 "dob": "2003-01-29",
 "slug": "xue-hongzhe",
-"aliases": []
-},
-"2129": {
-"id": "2129",
-"en": "Moon Jihwan",
-"zh_tw": "文智煥",
-"zh_cn": "文智焕",
-"ko": "문지환",
-"ja": null,
-"gender": "m",
-"region": "KR",
-"dob": "2003-06-04",
-"slug": "moon-jihwan",
-"aliases": []
-},
-"1677": {
-"id": "1677",
-"en": "Hotta Seiji",
-"zh_tw": "堀田誠司",
-"zh_cn": "堀田诚司",
-"ko": "Hotta Seiji",
-"ja": "堀田誠司",
-"gender": "m",
-"region": "JP",
-"dob": "1962-07-11",
-"slug": "hotta-seiji",
 "aliases": []
 },
 "1855": {
@@ -24845,19 +26196,6 @@
 "slug": "zhu-yikai",
 "aliases": []
 },
-"2120": {
-"id": "2120",
-"en": "Shi Jingyao",
-"zh_tw": "施景堯",
-"zh_cn": "施景尧",
-"ko": "스징야오",
-"ja": "施景堯",
-"gender": "m",
-"region": "TW",
-"dob": "2003-04-30",
-"slug": "shi-jingyao",
-"aliases": []
-},
 "2163": {
 "id": "2163",
 "en": "Cheng Xiaoqing",
@@ -24870,21 +26208,6 @@
 "dob": "2000-04-29",
 "slug": "cheng-xiaoqing",
 "aliases": []
-},
-"2211": {
-"id": "2211",
-"en": "Huang Xiupu",
-"zh_tw": "黃袖圃",
-"zh_cn": "黄袖圃",
-"ko": "황쉬푸",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "2005-02-19",
-"slug": "huang-xiupu",
-"aliases": [
-"黃袖圃"
-]
 },
 "cwa_CWA000898": {
 "id": "cwa_CWA000898",
@@ -25029,6 +26352,45 @@
 "slug": "nobuta-shigehito",
 "aliases": []
 },
+"531": {
+"id": "531",
+"en": "Liang Chunchen",
+"zh_tw": "梁春晨",
+"zh_cn": "梁春晨",
+"ko": "량춘천",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": null,
+"slug": "liang-chunchen",
+"aliases": []
+},
+"758": {
+"id": "758",
+"en": "Jiang Zhiqiang",
+"zh_tw": "姜志強",
+"zh_cn": "姜志强",
+"ko": "강지강",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": null,
+"slug": "jiang-zhiqiang",
+"aliases": []
+},
+"477": {
+"id": "477",
+"en": "Wang Hongwei",
+"zh_tw": "王宏偉",
+"zh_cn": "王宏伟",
+"ko": "왕훙위에",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": null,
+"slug": "wang-hongwei",
+"aliases": []
+},
 "1962": {
 "id": "1962",
 "en": "Chen Jiaming",
@@ -25068,6 +26430,19 @@
 "slug": "sun-pengyu",
 "aliases": []
 },
+"2131": {
+"id": "2131",
+"en": "Sim Junseop",
+"zh_tw": "沈準燮",
+"zh_cn": "沈准燮",
+"ko": "심준섭",
+"ja": null,
+"gender": "m",
+"region": "KR",
+"dob": "2003-12-23",
+"slug": "sim-junseop",
+"aliases": []
+},
 "cwa_CWA001196": {
 "id": "cwa_CWA001196",
 "en": "杨诚",
@@ -25080,21 +26455,6 @@
 "dob": "2013-02-21",
 "slug": "player-cwa_CWA001196",
 "aliases": []
-},
-"2549": {
-"id": "2549",
-"en": "Chen Yingjia",
-"zh_tw": "陳映嘉",
-"zh_cn": "陈映嘉",
-"ko": "천잉자",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": null,
-"slug": "chen-yingjia",
-"aliases": [
-"陳映嘉"
-]
 },
 "1958": {
 "id": "1958",
@@ -25161,32 +26521,6 @@
 "slug": "ding-yichen",
 "aliases": []
 },
-"531": {
-"id": "531",
-"en": "Liang Chunchen",
-"zh_tw": "梁春晨",
-"zh_cn": "梁春晨",
-"ko": "량춘천",
-"ja": null,
-"gender": "m",
-"region": "CN",
-"dob": null,
-"slug": "liang-chunchen",
-"aliases": []
-},
-"494": {
-"id": "494",
-"en": "Liu Yuanbo",
-"zh_tw": "劉元博",
-"zh_cn": "刘元博",
-"ko": "류위안보",
-"ja": null,
-"gender": "m",
-"region": "CN",
-"dob": null,
-"slug": "liu-yuanbo",
-"aliases": []
-},
 "kba_10000277": {
 "id": "kba_10000277",
 "en": "김선호",
@@ -25194,7 +26528,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": null,
 "slug": "player-kba_10000277",
@@ -25215,7 +26549,7 @@
 },
 "cwa_CWA001384": {
 "id": "cwa_CWA001384",
-"en": "武庭菲",
+"en": "Wu Tingfei",
 "zh_tw": "武庭菲",
 "zh_cn": "武庭菲",
 "ko": "武庭菲",
@@ -25252,69 +26586,17 @@
 "slug": "kim-heesoo-f",
 "aliases": []
 },
-"2587": {
-"id": "2587",
-"en": "Nakagawa Takumi",
-"zh_tw": "中川拓海",
-"zh_cn": "中川拓海",
-"ko": "Nakagawa Takumi",
-"ja": "中川拓海",
-"gender": "m",
-"region": "JP",
-"dob": "2008-10-18",
-"slug": "nakagawa-takumi",
-"aliases": []
-},
-"1467": {
-"id": "1467",
-"en": "Kanai Tenpei",
-"zh_tw": "葉井天平",
-"zh_cn": "叶井天平",
-"ko": "가나이 덴페이",
-"ja": "叶井天平",
-"gender": "m",
-"region": "JP",
-"dob": "1950-07-18",
-"slug": "kanai-tenpei",
-"aliases": []
-},
-"1041": {
-"id": "1041",
-"en": "Miyamoto Naoki",
-"zh_tw": "宮本直毅",
-"zh_cn": "宫本直毅",
-"ko": "Miyamoto Naoki",
-"ja": "宮本直毅",
+"2087": {
+"id": "2087",
+"en": "Oka Nobumitsu",
+"zh_tw": "岡信光",
+"zh_cn": "冈信光",
+"ko": "Oka Nobumitsu",
+"ja": "岡信光",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "miyamoto-naoki",
-"aliases": []
-},
-"812": {
-"id": "812",
-"en": "Kurosawa Tadanao",
-"zh_tw": "黑澤忠尚",
-"zh_cn": "黑泽忠尚",
-"ko": "Kurosawa Tadanao",
-"ja": "黒沢忠尚",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kurosawa-tadanao",
-"aliases": []
-},
-"927": {
-"id": "927",
-"en": "Kanashima Tadashi",
-"zh_tw": "金島忠",
-"zh_cn": "金岛忠",
-"ko": "Kanashima Tadashi",
-"ja": "金島忠",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kanashima-tadashi",
+"slug": "oka-nobumitsu",
 "aliases": []
 },
 "819": {
@@ -25330,95 +26612,69 @@
 "slug": "fukui-susumu",
 "aliases": []
 },
-"142": {
-"id": "142",
-"en": "Abe Yoshiteru",
-"zh_tw": "安倍吉輝",
-"zh_cn": "安倍吉辉",
-"ko": "Abe Yoshiteru",
-"ja": "安倍吉輝",
+"1887": {
+"id": "1887",
+"en": "Mizuno Ichiro",
+"zh_tw": "水野一郎",
+"zh_cn": "水野一郎",
+"ko": "Mizuno Ichiro",
+"ja": "水野一郎",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "abe-yoshiteru",
+"slug": "mizuno-ichiro",
 "aliases": []
 },
-"1376": {
-"id": "1376",
-"en": "Okubo Ichigen",
-"zh_tw": "大窪一玄",
-"zh_cn": "大洼一玄",
-"ko": "Okubo Ichigen",
-"ja": "大窪一玄",
+"2587": {
+"id": "2587",
+"en": "Nakagawa Takumi",
+"zh_tw": "中川拓海",
+"zh_cn": "中川拓海",
+"ko": "Nakagawa Takumi",
+"ja": "中川拓海",
 "gender": "m",
 "region": "JP",
-"dob": null,
-"slug": "okubo-ichigen",
+"dob": "2008-10-18",
+"slug": "nakagawa-takumi",
 "aliases": []
 },
-"1461": {
-"id": "1461",
-"en": "Toriki Hiroshi",
-"zh_tw": "等力博",
-"zh_cn": "等力博",
-"ko": "Toriki Hiroshi",
-"ja": "等力博",
+"nihon_kiin_000122": {
+"id": "nihon_kiin_000122",
+"en": "Yamashita Yorimoto",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "toriki-hiroshi",
+"slug": "yamashita-yorimoto",
 "aliases": []
 },
-"918": {
-"id": "918",
-"en": "Magari Reiki",
-"zh_tw": "曲勵起",
-"zh_cn": "曲励起",
-"ko": "Magari Reiki",
-"ja": "曲励起",
+"776": {
+"id": "776",
+"en": "Hisajima Kunio",
+"zh_tw": "久島國夫",
+"zh_cn": "久岛国夫",
+"ko": "Hisajima Kunio",
+"ja": "久島国夫",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "magari-reiki",
+"slug": "hisajima-kunio",
 "aliases": []
 },
-"799": {
-"id": "799",
-"en": "Haruyama Isamu",
-"zh_tw": "春山勇",
-"zh_cn": "春山勇",
-"ko": "Haruyama Isamu",
-"ja": "春山勇",
+"1674": {
+"id": "1674",
+"en": "Hirano Masaaki",
+"zh_tw": "平野正明",
+"zh_cn": "平野正明",
+"ko": "Hirano Masaaki",
+"ja": "平野正明",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "haruyama-isamu",
-"aliases": []
-},
-"854": {
-"id": "854",
-"en": "Fujisawa Hosai",
-"zh_tw": "藤澤朋齋",
-"zh_cn": "藤泽朋斋",
-"ko": "Fujisawa Hosai",
-"ja": "藤沢朋斎",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "fujisawa-hosai",
-"aliases": []
-},
-"593": {
-"id": "593",
-"en": "Takagawa Kaku",
-"zh_tw": "高川格",
-"zh_cn": "高川格",
-"ko": "Takagawa Kaku",
-"ja": "高川格",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "takagawa-kaku",
+"slug": "hirano-masaaki",
 "aliases": []
 },
 "853": {
@@ -25434,6 +26690,19 @@
 "slug": "shimamura-toshihiro",
 "aliases": []
 },
+"1924": {
+"id": "1924",
+"en": "Yamashita Katsuhisa",
+"zh_tw": "山下克久",
+"zh_cn": "山下克久",
+"ko": "Yamashita Katsuhisa",
+"ja": "山下克久",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "yamashita-katsuhisa",
+"aliases": []
+},
 "930": {
 "id": "930",
 "en": "Ito Makoto",
@@ -25447,17 +26716,82 @@
 "slug": "ito-makoto",
 "aliases": []
 },
-"1359": {
-"id": "1359",
-"en": "Kada Katsuji",
-"zh_tw": "加田克司",
-"zh_cn": "加田克司",
-"ko": "Kada Katsuji",
-"ja": "加田克司",
+"1471": {
+"id": "1471",
+"en": "Maetani Shingo",
+"zh_tw": "前谷信吾",
+"zh_cn": "前谷信吾",
+"ko": "Maetani Shingo",
+"ja": "前谷信吾",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "kada-katsuji",
+"slug": "maetani-shingo",
+"aliases": []
+},
+"929": {
+"id": "929",
+"en": "Nishigami Yoshihiko",
+"zh_tw": "西上好彥",
+"zh_cn": "西上好彦",
+"ko": "Nishigami Yoshihiko",
+"ja": "西上好彦",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "nishigami-yoshihiko",
+"aliases": []
+},
+"211": {
+"id": "211",
+"en": "Amayake Nobuo",
+"zh_tw": "天宅信雄",
+"zh_cn": "天宅信雄",
+"ko": "Amayake Nobuo",
+"ja": "天宅信雄",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "amayake-nobuo",
+"aliases": []
+},
+"nihon_kiin_000119": {
+"id": "nihon_kiin_000119",
+"en": "Oka Mitsuo",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "oka-mitsuo",
+"aliases": []
+},
+"1994": {
+"id": "1994",
+"en": "Matsuoka Akira",
+"zh_tw": "松岡章",
+"zh_cn": "松冈章",
+"ko": "Matsuoka Akira",
+"ja": "松岡章",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "matsuoka-akira",
+"aliases": []
+},
+"927": {
+"id": "927",
+"en": "Kanashima Tadashi",
+"zh_tw": "金島忠",
+"zh_cn": "金岛忠",
+"ko": "Kanashima Tadashi",
+"ja": "金島忠",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kanashima-tadashi",
 "aliases": []
 },
 "989": {
@@ -25486,6 +26820,19 @@
 "slug": "kawamoto-noboru",
 "aliases": []
 },
+"941": {
+"id": "941",
+"en": "Kawamura Masamichi",
+"zh_tw": "川村匡迪",
+"zh_cn": "川村匡迪",
+"ko": "Kawamura Masamichi",
+"ja": "川村匡迪",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kawamura-masamichi",
+"aliases": []
+},
 "590": {
 "id": "590",
 "en": "Iwamoto Kaoru",
@@ -25499,17 +26846,30 @@
 "slug": "iwamoto-kaoru",
 "aliases": []
 },
-"1409": {
-"id": "1409",
-"en": "Hisai Keishi",
-"zh_tw": "久井敬史",
-"zh_cn": "久井敬史",
-"ko": "Hisai Keishi",
-"ja": "久井敬史",
+"523": {
+"id": "523",
+"en": "Shen Guosun",
+"zh_tw": "沈果孫",
+"zh_cn": "沈果孙",
+"ko": "선궈쑨",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": null,
+"slug": "shen-guosun",
+"aliases": []
+},
+"856": {
+"id": "856",
+"en": "Wu Qing Yuan",
+"zh_tw": "吳清源",
+"zh_cn": "吴清源",
+"ko": "오청원",
+"ja": "呉清源",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "hisai-keishi",
+"slug": "wu-qing-yuan",
 "aliases": []
 },
 "591": {
@@ -25525,17 +26885,17 @@
 "slug": "kitani-minoru",
 "aliases": []
 },
-"828": {
-"id": "828",
-"en": "Sakai Isao",
-"zh_tw": "酒井榮男",
-"zh_cn": "酒井荣男",
-"ko": "Sakai Isao",
-"ja": "酒井栄男",
+"nihon_kiin_001027": {
+"id": "nihon_kiin_001027",
+"en": "Ito Tamotsu",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "sakai-isao",
+"slug": "ito-tamotsu",
 "aliases": []
 },
 "cwa_CWA000885": {
@@ -25553,12 +26913,12 @@
 },
 "kba_10001009": {
 "id": "kba_10001009",
-"en": "유창주",
+"en": "Yoo Changjoo",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2005-08-12",
 "slug": "player-kba_10001009",
@@ -25590,20 +26950,31 @@
 "slug": "han-cheolkyun",
 "aliases": []
 },
-"2009": {
-"id": "2009",
-"en": "Zhan Yidian",
-"zh_tw": "詹宜典",
-"zh_cn": "詹宜典",
-"ko": "잔이디엔",
-"ja": null,
+"1022": {
+"id": "1022",
+"en": "Kaji Kazutame",
+"zh_tw": "梶和為",
+"zh_cn": "梶和为",
+"ko": "Kaji Kazutame",
+"ja": "梶和為",
 "gender": "m",
-"region": "TW",
-"dob": "1993-07-29",
-"slug": "zhan-yidian",
-"aliases": [
-"詹宜典"
-]
+"region": "JP",
+"dob": null,
+"slug": "kaji-kazutame",
+"aliases": []
+},
+"2075": {
+"id": "2075",
+"en": "Ukita Masayuki",
+"zh_tw": "浮田昌侑",
+"zh_cn": "浮田昌侑",
+"ko": "Ukita Masayuki",
+"ja": "浮田昌侑",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ukita-masayuki",
+"aliases": []
 },
 "1951": {
 "id": "1951",
@@ -25774,6 +27145,19 @@
 "slug": "kunimatsu-so",
 "aliases": []
 },
+"2445": {
+"id": "2445",
+"en": "Wang Zihan",
+"zh_tw": "王紫涵",
+"zh_cn": "王紫涵",
+"ko": "Wang Zihan",
+"ja": null,
+"gender": "f",
+"region": "TW",
+"dob": null,
+"slug": "wang-zihan",
+"aliases": []
+},
 "565": {
 "id": "565",
 "en": "Chen Yongqi",
@@ -25787,17 +27171,43 @@
 "slug": "chen-yongqi",
 "aliases": []
 },
-"kansai_kiin_yamaokaatsuya": {
-"id": "kansai_kiin_yamaokaatsuya",
-"en": "山岡篤弥",
+"2579": {
+"id": "2579",
+"en": "Cai Mingrui",
+"zh_tw": "蔡明叡",
+"zh_cn": "蔡明叡",
+"ko": "Cai Mingrui",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "cai-mingrui",
+"aliases": []
+},
+"2616": {
+"id": "2616",
+"en": "Yamaoka Atsuya",
 "zh_tw": "山岡篤彌",
 "zh_cn": "山冈笃弥",
-"ko": "山岡篤弥",
+"ko": "Yamaoka Atsuya",
 "ja": "山岡篤弥",
 "gender": "m",
 "region": "JP",
 "dob": "2011-06-07",
-"slug": "player-kansai_kiin_yamaokaatsuya",
+"slug": "yamaoka-atsuya",
+"aliases": []
+},
+"2261": {
+"id": "2261",
+"en": "Li Hanlin",
+"zh_tw": "李漢驎",
+"zh_cn": "李汉𬴊",
+"ko": "Li Hanlin",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": "2006-04-20",
+"slug": "li-hanlin",
 "aliases": []
 },
 "1941": {
@@ -25813,30 +27223,17 @@
 "slug": "yun-yeseong",
 "aliases": []
 },
-"1914": {
-"id": "1914",
-"en": "Li Zhenxiong",
-"zh_tw": "李真雄",
-"zh_cn": "李真雄",
-"ko": "이진웅",
+"1932": {
+"id": "1932",
+"en": "Zhu Shaowei",
+"zh_tw": "朱紹維",
+"zh_cn": "朱绍维",
+"ko": "Zhu Shaowei",
 "ja": null,
 "gender": "m",
 "region": "TW",
-"dob": "1994-09-15",
-"slug": "li-zhenxiong",
-"aliases": []
-},
-"1697": {
-"id": "1697",
-"en": "Lin Ziyuan",
-"zh_tw": "林子元",
-"zh_cn": "林子元",
-"ko": "Lin Ziyuan",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1994-10-19",
-"slug": "lin-ziyuan",
+"dob": "2001-09-26",
+"slug": "zhu-shaowei",
 "aliases": []
 },
 "2619": {
@@ -25891,19 +27288,6 @@
 "slug": "zhang-xuezhong",
 "aliases": []
 },
-"2208": {
-"id": "2208",
-"en": "Huang Youteng",
-"zh_tw": "黃宥騰",
-"zh_cn": "黄宥腾",
-"ko": "Huang Youteng",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": null,
-"slug": "huang-youteng",
-"aliases": []
-},
 "2122": {
 "id": "2122",
 "en": "Li Jingbin",
@@ -25917,17 +27301,30 @@
 "slug": "li-jingbin",
 "aliases": []
 },
-"586": {
-"id": "586",
-"en": "Qin Shi",
-"zh_tw": "秦士",
-"zh_cn": "秦士",
-"ko": "Qin Shi",
+"2347": {
+"id": "2347",
+"en": "Xiao Ruishan",
+"zh_tw": "蕭睿杉",
+"zh_cn": "萧睿杉",
+"ko": "Xiao Ruishan",
 "ja": null,
 "gender": "m",
 "region": "TW",
-"dob": null,
-"slug": "qin-shi",
+"dob": "2010-08-05",
+"slug": "xiao-ruishan",
+"aliases": []
+},
+"1977": {
+"id": "1977",
+"en": "Wang Jinghong",
+"zh_tw": "王景弘",
+"zh_cn": "王景弘",
+"ko": "왕징홍",
+"ja": "王景弘",
+"gender": "m",
+"region": "JP",
+"dob": "1987-12-04",
+"slug": "wang-jinghong",
 "aliases": []
 },
 "cwa_CWA001370": {
@@ -25943,19 +27340,6 @@
 "slug": "player-cwa_CWA001370",
 "aliases": []
 },
-"2386": {
-"id": "2386",
-"en": "Chen Pinhua",
-"zh_tw": "陳品樺",
-"zh_cn": "陈品桦",
-"ko": "천핀화",
-"ja": null,
-"gender": "f",
-"region": "TW",
-"dob": "2008-11-02",
-"slug": "chen-pinhua",
-"aliases": []
-},
 "nihon_kiin_000532": {
 "id": "nihon_kiin_000532",
 "en": "Kasahara Yuki",
@@ -25967,45 +27351,6 @@
 "region": "JP",
 "dob": "2002-06-06",
 "slug": "kasahara-yuki",
-"aliases": []
-},
-"946": {
-"id": "946",
-"en": "Kobayashi Kenji",
-"zh_tw": "小林健二",
-"zh_cn": "小林健二",
-"ko": "Kobayashi Kenji",
-"ja": "小林健二",
-"gender": "m",
-"region": "JP",
-"dob": "1958-03-17",
-"slug": "kobayashi-kenji",
-"aliases": []
-},
-"1239": {
-"id": "1239",
-"en": "Mashiko Fumihiko",
-"zh_tw": "益子富美彥",
-"zh_cn": "益子富美彦",
-"ko": "Mashiko Fumihiko",
-"ja": "益子富美彦",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "mashiko-fumihiko",
-"aliases": []
-},
-"776": {
-"id": "776",
-"en": "Hisajima Kunio",
-"zh_tw": "久島國夫",
-"zh_cn": "久岛国夫",
-"ko": "Hisajima Kunio",
-"ja": "久島国夫",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "hisajima-kunio",
 "aliases": []
 },
 "1378": {
@@ -26021,69 +27366,147 @@
 "slug": "kano-yoshinori",
 "aliases": []
 },
-"822": {
-"id": "822",
-"en": "Honma Akio",
-"zh_tw": "本間明男",
-"zh_cn": "本间明男",
-"ko": "Honma Akio",
-"ja": "本間明男",
+"1498": {
+"id": "1498",
+"en": "Matsuoka Teruo",
+"zh_tw": "松岡輝夫",
+"zh_cn": "松冈辉夫",
+"ko": "Matsuoka Teruo",
+"ja": "松岡輝夫",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "honma-akio",
+"slug": "matsuoka-teruo",
 "aliases": []
 },
-"1455": {
-"id": "1455",
-"en": "Hayase Hiroshi",
-"zh_tw": "早瀨弘",
-"zh_cn": "早濑弘",
-"ko": "Hayase Hiroshi",
-"ja": "早瀬弘",
+"1374": {
+"id": "1374",
+"en": "Sato Kaoru",
+"zh_tw": "佐藤馨",
+"zh_cn": "佐藤馨",
+"ko": "Sato Kaoru",
+"ja": "佐藤馨",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "hayase-hiroshi",
+"slug": "sato-kaoru",
 "aliases": []
 },
-"856": {
-"id": "856",
-"en": "Wu Qing Yuan",
-"zh_tw": "吳清源",
-"zh_cn": "吴清源",
-"ko": "오청원",
-"ja": "呉清源",
+"2086": {
+"id": "2086",
+"en": "Watanabe Hideo",
+"zh_tw": "渡邊英夫",
+"zh_cn": "渡边英夫",
+"ko": "Watanabe Hideo",
+"ja": "渡辺英夫",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "wu-qing-yuan",
+"slug": "watanabe-hideo",
 "aliases": []
 },
-"883": {
-"id": "883",
-"en": "Handa Dogen",
-"zh_tw": "半田道玄",
-"zh_cn": "半田道玄",
-"ko": "Handa Dogen",
-"ja": "半田道玄",
+"2085": {
+"id": "2085",
+"en": "Ishige Kakuo",
+"zh_tw": "石毛嘉久夫",
+"zh_cn": "石毛嘉久夫",
+"ko": "이시게 가쿠오",
+"ja": "石毛嘉久夫",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "handa-dogen",
+"slug": "ishige-kakuo",
 "aliases": []
 },
-"855": {
-"id": "855",
-"en": "Miyashita Shuyo",
-"zh_tw": "宮下秀洋",
-"zh_cn": "宫下秀洋",
-"ko": "Miyashita Shuyo",
-"ja": "宮下秀洋",
+"1485": {
+"id": "1485",
+"en": "Yokoyama Koichi",
+"zh_tw": "橫山孝一",
+"zh_cn": "横山孝一",
+"ko": "요코야마 고이치",
+"ja": "横山孝一",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "miyashita-shuyo",
+"slug": "yokoyama-koichi",
+"aliases": []
+},
+"2088": {
+"id": "2088",
+"en": "Matsumoto Tokuji",
+"zh_tw": "松本篤二",
+"zh_cn": "松本笃二",
+"ko": "Matsumoto Tokuji",
+"ja": "松本篤二",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "matsumoto-tokuji",
+"aliases": []
+},
+"1817": {
+"id": "1817",
+"en": "Suzuki Masaharu",
+"zh_tw": "鈴木政春",
+"zh_cn": "铃木政春",
+"ko": "스즈키 마사하루",
+"ja": "鈴木政春",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "suzuki-masaharu",
+"aliases": []
+},
+"919": {
+"id": "919",
+"en": "Oeda Yusuke",
+"zh_tw": "大枝雄介",
+"zh_cn": "大枝雄介",
+"ko": "오에다 유스케",
+"ja": "大枝雄介",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "oeda-yusuke",
+"aliases": []
+},
+"2090": {
+"id": "2090",
+"en": "Kodama Kunio",
+"zh_tw": "児玉國夫",
+"zh_cn": "児玉国夫",
+"ko": "Kodama Kunio",
+"ja": "児玉国夫",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "kodama-kunio",
+"aliases": []
+},
+"1672": {
+"id": "1672",
+"en": "Amano Masafumi",
+"zh_tw": "天野雅文",
+"zh_cn": "天野雅文",
+"ko": "Amano Masafumi",
+"ja": "天野雅文",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "amano-masafumi",
+"aliases": []
+},
+"nihon_kiin_000104": {
+"id": "nihon_kiin_000104",
+"en": "Ozaki Harumi",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ozaki-harumi",
 "aliases": []
 },
 "2382": {
@@ -26242,43 +27665,17 @@
 "slug": "kim-dongwoo",
 "aliases": []
 },
-"2226": {
-"id": "2226",
-"en": "Choi Jinwon",
-"zh_tw": "崔晉源",
-"zh_cn": "崔晋源",
-"ko": "최진원",
+"2477": {
+"id": "2477",
+"en": "Seo Junwoo",
+"zh_tw": "徐儁雨",
+"zh_cn": "徐俊雨",
+"ko": "서준우",
 "ja": null,
 "gender": "m",
-"region": "KR",
-"dob": "1998-05-02",
-"slug": "choi-jinwon",
-"aliases": []
-},
-"kba_10001216": {
-"id": "kba_10001216",
-"en": "서준우",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
 "region": "KR",
 "dob": "2007-10-17",
-"slug": "player-kba_10001216",
-"aliases": []
-},
-"2607": {
-"id": "2607",
-"en": "Kim Wondae",
-"zh_tw": "金垣垈",
-"zh_cn": "金垣垈",
-"ko": "김원대",
-"ja": "金垣垈",
-"gender": "m",
-"region": "KR",
-"dob": "2011-02-07",
-"slug": "kim-wondae",
+"slug": "seo-junwoo",
 "aliases": []
 },
 "2454": {
@@ -26359,32 +27756,6 @@
 "slug": "cai-lichen",
 "aliases": []
 },
-"2306": {
-"id": "2306",
-"en": "Lin Yiting",
-"zh_tw": "林怡廷",
-"zh_cn": "林怡廷",
-"ko": "린이팅",
-"ja": null,
-"gender": "f",
-"region": "TW",
-"dob": null,
-"slug": "lin-yiting",
-"aliases": []
-},
-"2307": {
-"id": "2307",
-"en": "Li Jiaxin",
-"zh_tw": "李嘉馨",
-"zh_cn": "李嘉馨",
-"ko": "리자신",
-"ja": "李嘉馨",
-"gender": "f",
-"region": "TW",
-"dob": "2008-09-14",
-"slug": "li-jiaxin",
-"aliases": []
-},
 "510": {
 "id": "510",
 "en": "Fu Binfang",
@@ -26398,30 +27769,30 @@
 "slug": "fu-binfang",
 "aliases": []
 },
-"833": {
-"id": "833",
-"en": "Kasai Koji",
-"zh_tw": "笠井浩二",
-"zh_cn": "笠井浩二",
-"ko": "가사이 고지",
-"ja": "笠井浩二",
-"gender": "m",
-"region": "JP",
-"dob": "1947-10-24",
-"slug": "kasai-koji",
-"aliases": []
-},
-"1674": {
-"id": "1674",
-"en": "Hirano Masaaki",
-"zh_tw": "平野正明",
-"zh_cn": "平野正明",
-"ko": "Hirano Masaaki",
-"ja": "平野正明",
+"1043": {
+"id": "1043",
+"en": "Hirano Norikazu",
+"zh_tw": "平野則一",
+"zh_cn": "平野则一",
+"ko": "Hirano Norikazu",
+"ja": "平野則一",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "hirano-masaaki",
+"slug": "hirano-norikazu",
+"aliases": []
+},
+"2481": {
+"id": "2481",
+"en": "Su Murong",
+"zh_tw": "粟睦蓉",
+"zh_cn": "粟睦蓉",
+"ko": "Su Murong",
+"ja": null,
+"gender": "f",
+"region": "TW",
+"dob": "2007-11-08",
+"slug": "su-murong",
 "aliases": []
 },
 "513": {
@@ -26450,33 +27821,18 @@
 "slug": "arai-kanta",
 "aliases": []
 },
-"2131": {
-"id": "2131",
-"en": "Sim Junseop",
-"zh_tw": "沈準燮",
-"zh_cn": "沈准燮",
-"ko": "심준섭",
+"527": {
+"id": "527",
+"en": "Chen Zhigang",
+"zh_tw": "陳志剛",
+"zh_cn": "陈志刚",
+"ko": "Chen Zhigang",
 "ja": null,
 "gender": "m",
-"region": "KR",
-"dob": "2003-12-23",
-"slug": "sim-junseop",
+"region": "CN",
+"dob": null,
+"slug": "chen-zhigang",
 "aliases": []
-},
-"2177": {
-"id": "2177",
-"en": "Lin Shengyi",
-"zh_tw": "林聖弈",
-"zh_cn": "林圣弈",
-"ko": "Lin Shengyi",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "1992-11-10",
-"slug": "lin-shengyi",
-"aliases": [
-"林聖弈"
-]
 },
 "cwa_CWA000870": {
 "id": "cwa_CWA000870",
@@ -26528,32 +27884,6 @@
 "region": "CN",
 "dob": "1972-08-17",
 "slug": "hui-jingchen",
-"aliases": []
-},
-"477": {
-"id": "477",
-"en": "Wang Hongwei",
-"zh_tw": "王宏偉",
-"zh_cn": "王宏伟",
-"ko": "왕훙위에",
-"ja": null,
-"gender": "m",
-"region": "CN",
-"dob": null,
-"slug": "wang-hongwei",
-"aliases": []
-},
-"1932": {
-"id": "1932",
-"en": "Zhu Shaowei",
-"zh_tw": "朱紹維",
-"zh_cn": "朱绍维",
-"ko": "Zhu Shaowei",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": "2001-09-26",
-"slug": "zhu-shaowei",
 "aliases": []
 },
 "nagofed_Guanyu Song": {
@@ -26621,6 +27951,19 @@
 "slug": "zhang-wenzheng",
 "aliases": []
 },
+"2031": {
+"id": "2031",
+"en": "Sha Xingyu",
+"zh_tw": "沙星宇",
+"zh_cn": "沙星宇",
+"ko": "사성우",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": "1994-08-25",
+"slug": "sha-xingyu",
+"aliases": []
+},
 "2182": {
 "id": "2182",
 "en": "Kim Chiwoo",
@@ -26634,19 +27977,6 @@
 "slug": "kim-chiwoo",
 "aliases": []
 },
-"945": {
-"id": "945",
-"en": "Tanaka Hideharu",
-"zh_tw": "田中秀春",
-"zh_cn": "田中秀春",
-"ko": "다나카 히데하루",
-"ja": "田中秀春",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "tanaka-hideharu",
-"aliases": []
-},
 "2533": {
 "id": "2533",
 "en": "Shin Donghyun",
@@ -26658,6 +27988,32 @@
 "region": "KR",
 "dob": "2005-02-05",
 "slug": "shin-donghyun",
+"aliases": []
+},
+"2551": {
+"id": "2551",
+"en": "Lin Lvan",
+"zh_tw": "林律安",
+"zh_cn": "林律安",
+"ko": "Lin Lvan",
+"ja": null,
+"gender": "f",
+"region": "TW",
+"dob": "2005-04-27",
+"slug": "lin-lvan",
+"aliases": []
+},
+"2578": {
+"id": "2578",
+"en": "Wang Boxun",
+"zh_tw": "王柏勛",
+"zh_cn": "王柏勋",
+"ko": "Wang Boxun",
+"ja": null,
+"gender": "m",
+"region": "TW",
+"dob": null,
+"slug": "wang-boxun",
 "aliases": []
 },
 "401": {
@@ -26712,53 +28068,27 @@
 "slug": "yao-jiahui",
 "aliases": []
 },
-"1817": {
-"id": "1817",
-"en": "Suzuki Masaharu",
-"zh_tw": "鈴木政春",
-"zh_cn": "铃木政春",
-"ko": "스즈키 마사하루",
-"ja": "鈴木政春",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "suzuki-masaharu",
-"aliases": []
-},
-"1192": {
-"id": "1192",
-"en": "Saijo Masataka",
-"zh_tw": "西條雅孝",
-"zh_cn": "西条雅孝",
-"ko": "Saijo Masataka",
-"ja": "西條雅孝",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "saijo-masataka",
-"aliases": []
-},
-"1470": {
-"id": "1470",
-"en": "Yoshida Yoichi 2",
-"zh_tw": "吉田洋逸",
-"zh_cn": "吉田洋逸",
-"ko": "Yoshida Yoichi 2",
-"ja": "吉田洋逸",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "yoshida-yoichi-2",
-"aliases": []
-},
-"kba_10001239": {
-"id": "kba_10001239",
-"en": "임채린",
+"nihon_kiin_000317": {
+"id": "nihon_kiin_000317",
+"en": "Nishimoto Kinya",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "nishimoto-kinya",
+"aliases": []
+},
+"kba_10001239": {
+"id": "kba_10001239",
+"en": "Im Chae-rin",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "f",
 "region": "KR",
 "dob": "2004-11-01",
 "slug": "player-kba_10001239",
@@ -26766,7 +28096,7 @@
 },
 "cwa_CWA001372": {
 "id": "cwa_CWA001372",
-"en": "温起",
+"en": "Wen Qi",
 "zh_tw": "溫起",
 "zh_cn": "温起",
 "ko": "温起",
@@ -26790,6 +28120,19 @@
 "slug": "taniguchi-toshinori",
 "aliases": []
 },
+"1883": {
+"id": "1883",
+"en": "Okumura Noboru",
+"zh_tw": "奧村登",
+"zh_cn": "奥村登",
+"ko": "오쿠무라 노보루",
+"ja": "奥村登",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "okumura-noboru",
+"aliases": []
+},
 "2288": {
 "id": "2288",
 "en": "Hu Shiqi",
@@ -26803,6 +28146,19 @@
 "slug": "hu-shiqi",
 "aliases": []
 },
+"1794": {
+"id": "1794",
+"en": "Ishibashi Chinami",
+"zh_tw": "石橋千濤",
+"zh_cn": "石桥千涛",
+"ko": "Ishibashi Chinami",
+"ja": "石橋千涛",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ishibashi-chinami",
+"aliases": []
+},
 "kba_10001242": {
 "id": "kba_10001242",
 "en": "이상빈",
@@ -26810,7 +28166,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1996-05-20",
 "slug": "player-kba_10001242",
@@ -26823,7 +28179,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "1997-02-14",
 "slug": "player-kba_10001211",
@@ -26907,32 +28263,6 @@
 "slug": "player-cwa_CWA000910",
 "aliases": []
 },
-"2593": {
-"id": "2593",
-"en": "Wen Yue",
-"zh_tw": "溫越",
-"zh_cn": "温越",
-"ko": "Wen Yue",
-"ja": "温越",
-"gender": "m",
-"region": "CN",
-"dob": "2011-08-06",
-"slug": "wen-yue",
-"aliases": []
-},
-"2300": {
-"id": "2300",
-"en": "Rafif Shidqi Fitrah",
-"zh_tw": "拉菲夫·希迪克·菲特拉",
-"zh_cn": "拉菲夫·希迪克·菲特拉",
-"ko": "Rafif Shidqi Fitrah",
-"ja": "フィトラ・R・S",
-"gender": "m",
-"region": "JP",
-"dob": "2002-08-12",
-"slug": "rafif-shidqi-fitrah",
-"aliases": []
-},
 "2183": {
 "id": "2183",
 "en": "Cha Booil",
@@ -26944,19 +28274,6 @@
 "region": "KR",
 "dob": "1999-09-02",
 "slug": "cha-booil",
-"aliases": []
-},
-"1022": {
-"id": "1022",
-"en": "Kaji Kazutame",
-"zh_tw": "梶和為",
-"zh_cn": "梶和为",
-"ko": "Kaji Kazutame",
-"ja": "梶和為",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kaji-kazutame",
 "aliases": []
 },
 "2267": {
@@ -26979,7 +28296,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2005-03-16",
 "slug": "player-kba_10001087",
@@ -27011,17 +28328,17 @@
 "slug": "weng-ziyu",
 "aliases": []
 },
-"527": {
-"id": "527",
-"en": "Chen Zhigang",
-"zh_tw": "陳志剛",
-"zh_cn": "陈志刚",
-"ko": "Chen Zhigang",
+"2573": {
+"id": "2573",
+"en": "Dai Xuchen",
+"zh_tw": "戴旭辰",
+"zh_cn": "戴旭辰",
+"ko": "Dai Xuchen",
 "ja": null,
 "gender": "m",
-"region": "CN",
+"region": "TW",
 "dob": null,
-"slug": "chen-zhigang",
+"slug": "dai-xuchen",
 "aliases": []
 },
 "cwa_CWA001455": {
@@ -27193,17 +28510,17 @@
 "slug": "player-cwa_CWA000875",
 "aliases": []
 },
-"1460": {
-"id": "1460",
-"en": "Tanimura Yoshiyuki",
-"zh_tw": "谷村義行",
-"zh_cn": "谷村义行",
-"ko": "Tanimura Yoshiyuki",
-"ja": "谷村義行",
+"1442": {
+"id": "1442",
+"en": "Li Qinghai",
+"zh_tw": "李青海",
+"zh_cn": "李青海",
+"ko": "Li Qinghai",
+"ja": null,
 "gender": "m",
-"region": "JP",
+"region": "CN",
 "dob": null,
-"slug": "tanimura-yoshiyuki",
+"slug": "li-qinghai",
 "aliases": []
 },
 "cwa_CWA000830": {
@@ -27258,6 +28575,19 @@
 "slug": "han-jinrui",
 "aliases": []
 },
+"2327": {
+"id": "2327",
+"en": "Meng Yongmei",
+"zh_tw": "孟詠梅",
+"zh_cn": "孟咏梅",
+"ko": "Meng Yongmei",
+"ja": null,
+"gender": "f",
+"region": "CN",
+"dob": "1994-09-07",
+"slug": "meng-yongmei",
+"aliases": []
+},
 "2056": {
 "id": "2056",
 "en": "Wang Zhen",
@@ -27284,6 +28614,32 @@
 "slug": "deng-xinyi",
 "aliases": []
 },
+"931": {
+"id": "931",
+"en": "Inoue Kunio",
+"zh_tw": "井上國夫",
+"zh_cn": "井上国夫",
+"ko": "Inoue Kunio",
+"ja": "井上国夫",
+"gender": "m",
+"region": "JP",
+"dob": "1948-01-19",
+"slug": "inoue-kunio",
+"aliases": []
+},
+"2102": {
+"id": "2102",
+"en": "Mikawa Shinji",
+"zh_tw": "三川新次",
+"zh_cn": "三川新次",
+"ko": "Mikawa Shinji",
+"ja": "三川新次",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "mikawa-shinji",
+"aliases": []
+},
 "cwa_CWA001063": {
 "id": "cwa_CWA001063",
 "en": "安鼎",
@@ -27295,6 +28651,19 @@
 "region": "CN",
 "dob": "2009-10-08",
 "slug": "player-cwa_CWA001063",
+"aliases": []
+},
+"nihon_kiin_000189": {
+"id": "nihon_kiin_000189",
+"en": "Tsutsui Katsumi",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "tsutsui-katsumi",
 "aliases": []
 },
 "763": {
@@ -27336,17 +28705,17 @@
 "slug": "lu-di",
 "aliases": []
 },
-"2622": {
-"id": "2622",
-"en": "Hirata Toji",
-"zh_tw": "平田董士",
-"zh_cn": "平田董士",
-"ko": "Hirata Toji",
-"ja": "平田董士",
+"2167": {
+"id": "2167",
+"en": "Yang Tingxuan",
+"zh_tw": "楊霆軒",
+"zh_cn": "杨霆轩",
+"ko": "Yang Tingxuan",
+"ja": null,
 "gender": "m",
-"region": "JP",
-"dob": "2008-12-02",
-"slug": "hirata-toji",
+"region": "CN",
+"dob": "2004-01-18",
+"slug": "yang-tingxuan",
 "aliases": []
 },
 "kba_10001252": {
@@ -27356,7 +28725,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2009-01-05",
 "slug": "player-kba_10001252",
@@ -27382,7 +28751,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2010-09-09",
 "slug": "player-kba_10001352",
@@ -27390,12 +28759,12 @@
 },
 "kba_10001330": {
 "id": "kba_10001330",
-"en": "박태준",
+"en": "Park Taejun",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2013-05-11",
 "slug": "player-kba_10001330",
@@ -27414,19 +28783,6 @@
 "slug": "lee-namgyeong",
 "aliases": []
 },
-"2562": {
-"id": "2562",
-"en": "Sekiyama Honoka",
-"zh_tw": "關山穗香",
-"zh_cn": "关山穗香",
-"ko": "Sekiyama Honoka",
-"ja": "関山穂香",
-"gender": "f",
-"region": "JP",
-"dob": "2007-06-26",
-"slug": "sekiyama-honoka",
-"aliases": []
-},
 "2151": {
 "id": "2151",
 "en": "Wang Wenqi",
@@ -27438,6 +28794,32 @@
 "region": "CN",
 "dob": "1996-02-13",
 "slug": "wang-wenqi",
+"aliases": []
+},
+"530": {
+"id": "530",
+"en": "Liang Zhimin",
+"zh_tw": "梁志敏",
+"zh_cn": "梁志敏",
+"ko": "량즈민",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": "1972-06-07",
+"slug": "liang-zhimin",
+"aliases": []
+},
+"2562": {
+"id": "2562",
+"en": "Sekiyama Honoka",
+"zh_tw": "關山穗香",
+"zh_cn": "关山穗香",
+"ko": "Sekiyama Honoka",
+"ja": "関山穂香",
+"gender": "f",
+"region": "JP",
+"dob": "2007-06-26",
+"slug": "sekiyama-honoka",
 "aliases": []
 },
 "1857": {
@@ -27466,45 +28848,6 @@
 "slug": "player-cwa_CWA001156",
 "aliases": []
 },
-"cwa_CWA001452": {
-"id": "cwa_CWA001452",
-"en": "李天意",
-"zh_tw": "李天意",
-"zh_cn": "李天意",
-"ko": "李天意",
-"ja": "李天意",
-"gender": "m",
-"region": "CN",
-"dob": "2011-05-01",
-"slug": "player-cwa_CWA001452",
-"aliases": []
-},
-"2353": {
-"id": "2353",
-"en": "Zhang Xiyuan",
-"zh_tw": "張曦元",
-"zh_cn": "张曦元",
-"ko": "장시위안",
-"ja": null,
-"gender": "f",
-"region": "CN",
-"dob": "2004-07-28",
-"slug": "zhang-xiyuan",
-"aliases": []
-},
-"2545": {
-"id": "2545",
-"en": "Liu Huafeng",
-"zh_tw": "劉華豐",
-"zh_cn": "刘华丰",
-"ko": "류화펑",
-"ja": "刘华丰",
-"gender": "m",
-"region": "CN",
-"dob": "1994-06-01",
-"slug": "liu-huafeng",
-"aliases": []
-},
 "2423": {
 "id": "2423",
 "en": "Yang Chukun",
@@ -27518,17 +28861,30 @@
 "slug": "yang-chukun",
 "aliases": []
 },
-"931": {
-"id": "931",
-"en": "Inoue Kunio",
-"zh_tw": "井上國夫",
-"zh_cn": "井上国夫",
-"ko": "Inoue Kunio",
-"ja": "井上国夫",
+"cwa_CWA001452": {
+"id": "cwa_CWA001452",
+"en": "李天意",
+"zh_tw": "李天意",
+"zh_cn": "李天意",
+"ko": "李天意",
+"ja": "李天意",
 "gender": "m",
-"region": "JP",
-"dob": "1948-01-19",
-"slug": "inoue-kunio",
+"region": "CN",
+"dob": "2011-05-01",
+"slug": "player-cwa_CWA001452",
+"aliases": []
+},
+"2545": {
+"id": "2545",
+"en": "Liu Huafeng",
+"zh_tw": "劉華豐",
+"zh_cn": "刘华丰",
+"ko": "류화펑",
+"ja": "刘华丰",
+"gender": "m",
+"region": "CN",
+"dob": "1994-06-01",
+"slug": "liu-huafeng",
 "aliases": []
 },
 "2336": {
@@ -27557,19 +28913,6 @@
 "slug": "kohhara-nono",
 "aliases": []
 },
-"2074": {
-"id": "2074",
-"en": "Takeda Misawo",
-"zh_tw": "武田美佐緒",
-"zh_cn": "武田美佐绪",
-"ko": "Takeda Misawo",
-"ja": "武田みさを",
-"gender": "f",
-"region": "JP",
-"dob": null,
-"slug": "takeda-misawo",
-"aliases": []
-},
 "1772": {
 "id": "1772",
 "en": "Shimohira Akio",
@@ -27583,17 +28926,30 @@
 "slug": "shimohira-akio",
 "aliases": []
 },
-"1215": {
-"id": "1215",
-"en": "Noguchi Hitoshi",
-"zh_tw": "野口仁",
-"zh_cn": "野口仁",
-"ko": "Noguchi Hitoshi",
-"ja": "野口仁",
+"nihon_kiin_001024": {
+"id": "nihon_kiin_001024",
+"en": "Ide Yaojiro",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "noguchi-hitoshi",
+"slug": "ide-yaojiro",
+"aliases": []
+},
+"1834": {
+"id": "1834",
+"en": "Sakamaki Kosuke",
+"zh_tw": "酒牧幸典",
+"zh_cn": "酒牧幸典",
+"ko": "Sakamaki Kosuke",
+"ja": "酒牧幸典",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "sakamaki-kosuke",
 "aliases": []
 },
 "1371": {
@@ -27609,56 +28965,82 @@
 "slug": "yoshida-yoichi-1",
 "aliases": []
 },
-"919": {
-"id": "919",
-"en": "Oeda Yusuke",
-"zh_tw": "大枝雄介",
-"zh_cn": "大枝雄介",
-"ko": "오에다 유스케",
-"ja": "大枝雄介",
+"2071": {
+"id": "2071",
+"en": "Tsujii Ryotaro",
+"zh_tw": "辻井良太郎",
+"zh_cn": "辻井良太郎",
+"ko": "Tsujii Ryotaro",
+"ja": "辻井良太郎",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "oeda-yusuke",
+"slug": "tsujii-ryotaro",
 "aliases": []
 },
-"1474": {
-"id": "1474",
-"en": "Watanabe Reiji",
-"zh_tw": "渡邊禮二",
-"zh_cn": "渡边礼二",
-"ko": "Watanabe Reiji",
-"ja": "渡辺礼二",
+"2093": {
+"id": "2093",
+"en": "Miyazaki Hiroshi",
+"zh_tw": "宮崎洋",
+"zh_cn": "宫崎洋",
+"ko": "미야자키 요우",
+"ja": "宮崎洋",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "watanabe-reiji",
+"slug": "miyazaki-hiroshi",
 "aliases": []
 },
-"1362": {
-"id": "1362",
-"en": "Morishima Kaoru",
-"zh_tw": "森島薰",
-"zh_cn": "森岛薰",
-"ko": "Morishima Kaoru",
-"ja": "森島薫",
+"kba_10001376": {
+"id": "kba_10001376",
+"en": "Ji Yuhwan",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "morishima-kaoru",
+"region": "KR",
+"dob": "2011-10-07",
+"slug": "player-kba_10001376",
 "aliases": []
 },
-"1883": {
-"id": "1883",
-"en": "Okumura Noboru",
-"zh_tw": "奧村登",
-"zh_cn": "奥村登",
-"ko": "오쿠무라 노보루",
-"ja": "奥村登",
+"2214": {
+"id": "2214",
+"en": "Konishi Taizo",
+"zh_tw": "小西泰三",
+"zh_cn": "小西泰三",
+"ko": "Konishi Taizo",
+"ja": "小西泰三",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "okumura-noboru",
+"slug": "konishi-taizo",
+"aliases": []
+},
+"1680": {
+"id": "1680",
+"en": "Ikezaki Tokinori",
+"zh_tw": "池崎世典",
+"zh_cn": "池崎世典",
+"ko": "Ikezaki Tokinori",
+"ja": "池崎世典",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ikezaki-tokinori",
+"aliases": []
+},
+"1884": {
+"id": "1884",
+"en": "Shimamura Michihiro",
+"zh_tw": "島村導弘",
+"zh_cn": "岛村导弘",
+"ko": "Shimamura Michihiro",
+"ja": "島村導弘",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "shimamura-michihiro",
 "aliases": []
 },
 "406": {
@@ -27687,20 +29069,18 @@
 "slug": "player-cwa_CWA001440",
 "aliases": []
 },
-"2265": {
-"id": "2265",
-"en": "Wu Yanchen",
-"zh_tw": "吳彥諶",
-"zh_cn": "吴彦谌",
-"ko": "우옌천",
+"kba_10001364": {
+"id": "kba_10001364",
+"en": "Jeon Jongchan",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
 "ja": null,
 "gender": "m",
-"region": "TW",
-"dob": "2009-01-20",
-"slug": "wu-yanchen",
-"aliases": [
-"吳彥諶"
-]
+"region": "KR",
+"dob": "2011-01-20",
+"slug": "player-kba_10001364",
+"aliases": []
 },
 "2268": {
 "id": "2268",
@@ -27741,6 +29121,19 @@
 "slug": "liu-dongyu",
 "aliases": []
 },
+"nihon_kiin_000548": {
+"id": "nihon_kiin_000548",
+"en": "Chen Yihang",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": "2010-10-13",
+"slug": "chen-yihang",
+"aliases": []
+},
 "2332": {
 "id": "2332",
 "en": "Yu Jingdong",
@@ -27767,19 +29160,6 @@
 "slug": "ren-jianming",
 "aliases": []
 },
-"2327": {
-"id": "2327",
-"en": "Meng Yongmei",
-"zh_tw": "孟詠梅",
-"zh_cn": "孟咏梅",
-"ko": "Meng Yongmei",
-"ja": null,
-"gender": "f",
-"region": "CN",
-"dob": "1994-09-07",
-"slug": "meng-yongmei",
-"aliases": []
-},
 "cwa_CWA000822": {
 "id": "cwa_CWA000822",
 "en": "王庆为",
@@ -27793,95 +29173,30 @@
 "slug": "player-cwa_CWA000822",
 "aliases": []
 },
-"873": {
-"id": "873",
-"en": "Umeki Suguru",
-"zh_tw": "梅木英",
-"zh_cn": "梅木英",
-"ko": "Umeki Suguru",
-"ja": "梅木英",
+"2117": {
+"id": "2117",
+"en": "Kubouchi Hideaki",
+"zh_tw": "窪內秀明",
+"zh_cn": "洼内秀明",
+"ko": "Kubouchi Hideaki",
+"ja": "窪内秀明",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "umeki-suguru",
+"slug": "kubouchi-hideaki",
 "aliases": []
 },
-"2090": {
-"id": "2090",
-"en": "Kodama Kunio",
-"zh_tw": "児玉國夫",
-"zh_cn": "児玉国夫",
-"ko": "Kodama Kunio",
-"ja": "児玉国夫",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kodama-kunio",
-"aliases": []
-},
-"953": {
-"id": "953",
-"en": "Koyama Hideo",
-"zh_tw": "小山秀雄",
-"zh_cn": "小山秀雄",
-"ko": "Koyama Hideo",
-"ja": "小山秀雄",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "koyama-hideo",
-"aliases": []
-},
-"942": {
-"id": "942",
-"en": "Hiroe Katsuhiko",
-"zh_tw": "廣江勝彥",
-"zh_cn": "广江胜彦",
-"ko": "Hiroe Katsuhiko",
-"ja": "広江勝彦",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "hiroe-katsuhiko",
-"aliases": []
-},
-"933": {
-"id": "933",
-"en": "Ogoshi Ichiro",
-"zh_tw": "尾越一郎",
-"zh_cn": "尾越一郎",
-"ko": "Ogoshi Ichiro",
-"ja": "尾越一郎",
-"gender": "m",
-"region": "JP",
-"dob": "1954-11-07",
-"slug": "ogoshi-ichiro",
-"aliases": []
-},
-"2623": {
-"id": "2623",
-"en": "Uchiyama Takeaki",
-"zh_tw": "內山武曉",
-"zh_cn": "内山武晓",
-"ko": "Uchiyama Takeaki",
-"ja": "内山武暁",
-"gender": "m",
-"region": "JP",
-"dob": "2009-05-26",
-"slug": "uchiyama-takeaki",
-"aliases": []
-},
-"kba_10001376": {
-"id": "kba_10001376",
-"en": "지유환",
+"nihon_kiin_000262": {
+"id": "nihon_kiin_000262",
+"en": "Sakuramoto Saburo",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
-"region": "KR",
-"dob": "2011-10-07",
-"slug": "player-kba_10001376",
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "sakuramoto-saburo",
 "aliases": []
 },
 "kba_10001372": {
@@ -27897,14 +29212,27 @@
 "slug": "jeong-wonchan",
 "aliases": []
 },
-"kba_10001213": {
-"id": "kba_10001213",
-"en": "조종신",
+"kba_10001360": {
+"id": "kba_10001360",
+"en": "Yun Seoyul",
 "zh_tw": null,
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
+"region": "KR",
+"dob": "2008-04-24",
+"slug": "player-kba_10001360",
+"aliases": []
+},
+"kba_10001213": {
+"id": "kba_10001213",
+"en": "Cho Jongsin",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
 "region": "KR",
 "dob": "2000-01-12",
 "slug": "player-kba_10001213",
@@ -27936,108 +29264,30 @@
 "slug": "yang-gyebong",
 "aliases": []
 },
-"825": {
-"id": "825",
-"en": "Takamizawa Tadao",
-"zh_tw": "高見澤忠夫",
-"zh_cn": "高见泽忠夫",
-"ko": "Takamizawa Tadao",
-"ja": "高見沢忠夫",
-"gender": "m",
-"region": "JP",
-"dob": "1938-07-20",
-"slug": "takamizawa-tadao",
-"aliases": []
-},
-"2094": {
-"id": "2094",
-"en": "Yamazaki Masuo",
-"zh_tw": "山崎祐男",
-"zh_cn": "山崎祐男",
-"ko": "Yamazaki Masuo",
-"ja": "山崎祐男",
+"1486": {
+"id": "1486",
+"en": "Nabeshima Akira",
+"zh_tw": "鍋島昭",
+"zh_cn": "锅岛昭",
+"ko": "Nabeshima Akira",
+"ja": "鍋島昭",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "yamazaki-masuo",
-"aliases": []
-},
-"1": {
-"id": "1",
-"en": "Ando Takeo",
-"zh_tw": "安藤武夫",
-"zh_cn": "安藤武夫",
-"ko": "Ando Takeo",
-"ja": "安藤武夫",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "ando-takeo",
-"aliases": []
-},
-"1185": {
-"id": "1185",
-"en": "Nakamura Kuniko",
-"zh_tw": "中村邦子",
-"zh_cn": "中村邦子",
-"ko": "나카무라 구니코",
-"ja": "中村邦子",
-"gender": "f",
-"region": "JP",
-"dob": null,
-"slug": "nakamura-kuniko",
-"aliases": []
-},
-"1466": {
-"id": "1466",
-"en": "Kosugi Kiyoshi",
-"zh_tw": "小杉清",
-"zh_cn": "小杉清",
-"ko": "Kosugi Kiyoshi",
-"ja": "小杉清",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kosugi-kiyoshi",
-"aliases": []
-},
-"kba_10001360": {
-"id": "kba_10001360",
-"en": "윤서율",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
-"region": "KR",
-"dob": "2008-04-24",
-"slug": "player-kba_10001360",
+"slug": "nabeshima-akira",
 "aliases": []
 },
 "kba_10001353": {
 "id": "kba_10001353",
-"en": "김동욱",
+"en": "金東煜",
 "zh_tw": "金東煜",
 "zh_cn": "金东煜",
 "ko": "김동욱",
 "ja": "金東煜",
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": "2011-02-08",
 "slug": "player-kba_10001353",
-"aliases": []
-},
-"kba_10001375": {
-"id": "kba_10001375",
-"en": "심효준",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
-"region": "KR",
-"dob": "2011-11-10",
-"slug": "player-kba_10001375",
 "aliases": []
 },
 "cwa_CWA000895": {
@@ -28051,19 +29301,6 @@
 "region": "CN",
 "dob": "1997-05-01",
 "slug": "player-cwa_CWA000895",
-"aliases": []
-},
-"kba_10001364": {
-"id": "kba_10001364",
-"en": "전종찬",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
-"region": "KR",
-"dob": "2011-01-20",
-"slug": "player-kba_10001364",
 "aliases": []
 },
 "2179": {
@@ -28092,58 +29329,6 @@
 "slug": "zeng-zerun",
 "aliases": []
 },
-"1357": {
-"id": "1357",
-"en": "Yokoyama Kunitada",
-"zh_tw": "橫山國忠",
-"zh_cn": "横山国忠",
-"ko": "Yokoyama Kunitada",
-"ja": "横山国忠",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "yokoyama-kunitada",
-"aliases": []
-},
-"1756": {
-"id": "1756",
-"en": "Inoue Ayako",
-"zh_tw": "井上綾子",
-"zh_cn": "井上绫子",
-"ko": "Inoue Ayako",
-"ja": "井上綾子",
-"gender": "f",
-"region": "JP",
-"dob": null,
-"slug": "inoue-ayako",
-"aliases": []
-},
-"2580": {
-"id": "2580",
-"en": "Huang Boren",
-"zh_tw": "黃柏人",
-"zh_cn": "黄柏人",
-"ko": "황바이런",
-"ja": null,
-"gender": "m",
-"region": "TW",
-"dob": null,
-"slug": "huang-boren",
-"aliases": []
-},
-"2599": {
-"id": "2599",
-"en": "Kikuchi Yoshio",
-"zh_tw": "菊地義雄",
-"zh_cn": "菊地义雄",
-"ko": "기쿠치 요시오",
-"ja": "菊地義雄",
-"gender": "m",
-"region": "JP",
-"dob": "1967-07-23",
-"slug": "kikuchi-yoshio",
-"aliases": []
-},
 "431": {
 "id": "431",
 "en": "Sun Zhanbo",
@@ -28170,30 +29355,56 @@
 "slug": "han-sangyeol",
 "aliases": []
 },
-"2088": {
-"id": "2088",
-"en": "Matsumoto Tokuji",
-"zh_tw": "松本篤二",
-"zh_cn": "松本笃二",
-"ko": "Matsumoto Tokuji",
-"ja": "松本篤二",
+"1604": {
+"id": "1604",
+"en": "Yang Yilun",
+"zh_tw": "楊以倫",
+"zh_cn": "杨以伦",
+"ko": "Yang Yilun",
+"ja": null,
 "gender": "m",
-"region": "JP",
+"region": "CN",
 "dob": null,
-"slug": "matsumoto-tokuji",
+"slug": "yang-yilun",
 "aliases": []
 },
-"1033": {
-"id": "1033",
-"en": "Naganuma Makoto",
-"zh_tw": "長沼信",
-"zh_cn": "长沼信",
-"ko": "Naganuma Makoto",
-"ja": "長沼信",
+"16": {
+"id": "16",
+"en": "Ando Toshiyuki",
+"zh_tw": "安藤俊行",
+"zh_cn": "安藤俊行",
+"ko": "Ando Toshiyuki",
+"ja": "安藤俊行",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "naganuma-makoto",
+"slug": "ando-toshiyuki",
+"aliases": []
+},
+"cwa_CWA000699": {
+"id": "cwa_CWA000699",
+"en": "Liu Kunpeng",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": null,
+"slug": "liu-kunpeng",
+"aliases": []
+},
+"718": {
+"id": "718",
+"en": "Xie Feng",
+"zh_tw": "謝峰",
+"zh_cn": "谢峰",
+"ko": "Xie Feng",
+"ja": null,
+"gender": "m",
+"region": "CN",
+"dob": null,
+"slug": "xie-feng",
 "aliases": []
 },
 "402": {
@@ -28209,43 +29420,56 @@
 "slug": "pang-yan",
 "aliases": []
 },
-"1374": {
-"id": "1374",
-"en": "Sato Kaoru",
-"zh_tw": "佐藤馨",
-"zh_cn": "佐藤馨",
-"ko": "Sato Kaoru",
-"ja": "佐藤馨",
+"543": {
+"id": "543",
+"en": "Hirako Sho",
+"zh_tw": "平光尚",
+"zh_cn": "平光尚",
+"ko": "Hirako Sho",
+"ja": "平光尚",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "sato-kaoru",
+"slug": "hirako-sho",
 "aliases": []
 },
-"996": {
-"id": "996",
-"en": "Sato Fumitoshi",
-"zh_tw": "佐藤文俊",
-"zh_cn": "佐藤文俊",
-"ko": "Sato Fumitoshi",
-"ja": "佐藤文俊",
-"gender": "m",
-"region": "JP",
-"dob": "1958-01-28",
-"slug": "sato-fumitoshi",
-"aliases": []
-},
-"2075": {
-"id": "2075",
-"en": "Ukita Masayuki",
-"zh_tw": "浮田昌侑",
-"zh_cn": "浮田昌侑",
-"ko": "Ukita Masayuki",
-"ja": "浮田昌侑",
+"nihon_kiin_000263": {
+"id": "nihon_kiin_000263",
+"en": "Tamaki Shoji",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "ukita-masayuki",
+"slug": "tamaki-shoji",
+"aliases": []
+},
+"nihon_kiin_001028": {
+"id": "nihon_kiin_001028",
+"en": "Sakai Yoshimitsu",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "sakai-yoshimitsu",
+"aliases": []
+},
+"nihon_kiin_001025": {
+"id": "nihon_kiin_001025",
+"en": "Okatani Mitsuo",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "okatani-mitsuo",
 "aliases": []
 },
 "kba_10000086": {
@@ -28255,7 +29479,7 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "m",
 "region": "KR",
 "dob": null,
 "slug": "player-kba_10000086",
@@ -28313,45 +29537,6 @@
 "slug": "yun-jongseob",
 "aliases": []
 },
-"1486": {
-"id": "1486",
-"en": "Nabeshima Akira",
-"zh_tw": "鍋島昭",
-"zh_cn": "锅岛昭",
-"ko": "Nabeshima Akira",
-"ja": "鍋島昭",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "nabeshima-akira",
-"aliases": []
-},
-"1793": {
-"id": "1793",
-"en": "James Kerwin",
-"zh_tw": "詹姆斯科文",
-"zh_cn": "詹姆斯科文",
-"ko": "James Kerwin",
-"ja": "Ｊ.カーウィン",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "james-kerwin",
-"aliases": []
-},
-"2102": {
-"id": "2102",
-"en": "Mikawa Shinji",
-"zh_tw": "三川新次",
-"zh_cn": "三川新次",
-"ko": "Mikawa Shinji",
-"ja": "三川新次",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "mikawa-shinji",
-"aliases": []
-},
 "716": {
 "id": "716",
 "en": "Wu Qi Sr.",
@@ -28365,56 +29550,30 @@
 "slug": "wu-qi-sr",
 "aliases": []
 },
-"1468": {
-"id": "1468",
-"en": "Shirae Haruhiko",
-"zh_tw": "白江治彥",
-"zh_cn": "白江治彦",
-"ko": "Shirae Haruhiko",
-"ja": "白江治彦",
+"cwa_CWA001129": {
+"id": "cwa_CWA001129",
+"en": "Sun Zhigang",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
-"region": "JP",
+"region": "CN",
 "dob": null,
-"slug": "shirae-haruhiko",
+"slug": "sun-zhigang",
 "aliases": []
 },
-"1887": {
-"id": "1887",
-"en": "Mizuno Ichiro",
-"zh_tw": "水野一郎",
-"zh_cn": "水野一郎",
-"ko": "Mizuno Ichiro",
-"ja": "水野一郎",
-"gender": "m",
-"region": "JP",
+"871": {
+"id": "871",
+"en": "Zhang Chenghua",
+"zh_tw": "張成華",
+"zh_cn": "张成华",
+"ko": "Zhang Chenghua",
+"ja": null,
+"gender": "f",
+"region": "CN",
 "dob": null,
-"slug": "mizuno-ichiro",
-"aliases": []
-},
-"213": {
-"id": "213",
-"en": "Ando Akio",
-"zh_tw": "安東明雄",
-"zh_cn": "安东明雄",
-"ko": "Ando Akio",
-"ja": "安東明雄",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "ando-akio",
-"aliases": []
-},
-"805": {
-"id": "805",
-"en": "Seki Kazuya",
-"zh_tw": "關和也",
-"zh_cn": "关和也",
-"ko": "Seki Kazuya",
-"ja": "関和也",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "seki-kazuya",
+"slug": "zhang-chenghua",
 "aliases": []
 },
 "425": {
@@ -28428,32 +29587,6 @@
 "region": "CN",
 "dob": null,
 "slug": "chen-jia",
-"aliases": []
-},
-"758": {
-"id": "758",
-"en": "Jiang Zhiqiang",
-"zh_tw": "姜志強",
-"zh_cn": "姜志强",
-"ko": "강지강",
-"ja": null,
-"gender": "m",
-"region": "CN",
-"dob": null,
-"slug": "jiang-zhiqiang",
-"aliases": []
-},
-"1487": {
-"id": "1487",
-"en": "Morikawa Masao",
-"zh_tw": "森川正夫",
-"zh_cn": "森川正夫",
-"ko": "모리카와 마사오",
-"ja": "森川正夫",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "morikawa-masao",
 "aliases": []
 },
 "761": {
@@ -28495,19 +29628,6 @@
 "slug": "cao-hongyu",
 "aliases": []
 },
-"1604": {
-"id": "1604",
-"en": "Yang Yilun",
-"zh_tw": "楊以倫",
-"zh_cn": "杨以伦",
-"ko": "Yang Yilun",
-"ja": null,
-"gender": "m",
-"region": "CN",
-"dob": null,
-"slug": "yang-yilun",
-"aliases": []
-},
 "633": {
 "id": "633",
 "en": "Kim Haksu (s)",
@@ -28532,19 +29652,6 @@
 "region": "CN",
 "dob": "1951-07-24",
 "slug": "rong-jianxing",
-"aliases": []
-},
-"1471": {
-"id": "1471",
-"en": "Maetani Shingo",
-"zh_tw": "前谷信吾",
-"zh_cn": "前谷信吾",
-"ko": "Maetani Shingo",
-"ja": "前谷信吾",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "maetani-shingo",
 "aliases": []
 },
 "1458": {
@@ -28573,45 +29680,6 @@
 "slug": "shen-xuewen",
 "aliases": []
 },
-"871": {
-"id": "871",
-"en": "Zhang Chenghua",
-"zh_tw": "張成華",
-"zh_cn": "张成华",
-"ko": "Zhang Chenghua",
-"ja": null,
-"gender": "f",
-"region": "CN",
-"dob": null,
-"slug": "zhang-chenghua",
-"aliases": []
-},
-"2069": {
-"id": "2069",
-"en": "Sakai Masanori",
-"zh_tw": "酒井正則",
-"zh_cn": "酒井正则",
-"ko": "Sakai Masanori",
-"ja": "酒井正則",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "sakai-masanori",
-"aliases": []
-},
-"1794": {
-"id": "1794",
-"en": "Ishibashi Chinami",
-"zh_tw": "石橋千濤",
-"zh_cn": "石桥千涛",
-"ko": "Ishibashi Chinami",
-"ja": "石橋千涛",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "ishibashi-chinami",
-"aliases": []
-},
 "1944": {
 "id": "1944",
 "en": "Ao Liting",
@@ -28625,82 +29693,69 @@
 "slug": "ao-liting",
 "aliases": []
 },
-"1212": {
-"id": "1212",
-"en": "Oto Shozo",
-"zh_tw": "大戶省三",
-"zh_cn": "大户省三",
-"ko": "Oto Shozo",
-"ja": "大戸省三",
+"656": {
+"id": "656",
+"en": "Kong Byeongjoo",
+"zh_tw": "孔炳柱",
+"zh_cn": "孔炳柱",
+"ko": "공병주",
+"ja": null,
 "gender": "m",
-"region": "JP",
+"region": "KR",
 "dob": null,
-"slug": "oto-shozo",
+"slug": "kong-byeongjoo",
 "aliases": []
 },
-"1720": {
-"id": "1720",
-"en": "Segawa Yoshio",
-"zh_tw": "瀨川良雄",
-"zh_cn": "濑川良雄",
-"ko": "Segawa Yoshio",
-"ja": "瀬川良雄",
+"cwa_CWA001392": {
+"id": "cwa_CWA001392",
+"en": "Guo Tisheng",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
-"region": "JP",
+"region": "CN",
 "dob": null,
-"slug": "segawa-yoshio",
+"slug": "guo-tisheng",
 "aliases": []
 },
-"950": {
-"id": "950",
-"en": "Cheng Ming Chi",
-"zh_tw": "鄭銘琦",
-"zh_cn": "郑铭琦",
-"ko": "Cheng Ming Chi",
-"ja": "鄭銘琦",
+"cwa_CWA001391": {
+"id": "cwa_CWA001391",
+"en": "Huang Yongji",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
-"region": "JP",
+"region": "CN",
 "dob": null,
-"slug": "cheng-ming-chi",
+"slug": "huang-yongji",
 "aliases": []
 },
-"1796": {
-"id": "1796",
-"en": "Cho Sang Yeun",
-"zh_tw": "趙祥衍",
-"zh_cn": "赵祥衍",
-"ko": "조상연",
-"ja": "趙祥衍",
-"gender": "m",
-"region": "JP",
+"cwa_CWA001398": {
+"id": "cwa_CWA001398",
+"en": "Song Li",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "f",
+"region": "CN",
 "dob": null,
-"slug": "cho-sang-yeun",
+"slug": "song-li",
 "aliases": []
 },
-"1834": {
-"id": "1834",
-"en": "Sakamaki Kosuke",
-"zh_tw": "酒牧幸典",
-"zh_cn": "酒牧幸典",
-"ko": "Sakamaki Kosuke",
-"ja": "酒牧幸典",
-"gender": "m",
-"region": "JP",
+"528": {
+"id": "528",
+"en": "Huang Miaoling",
+"zh_tw": "黃妙玲",
+"zh_cn": "黄妙玲",
+"ko": "황먀오링",
+"ja": null,
+"gender": "f",
+"region": "CN",
 "dob": null,
-"slug": "sakamaki-kosuke",
-"aliases": []
-},
-"1680": {
-"id": "1680",
-"en": "Ikezaki Tokinori",
-"zh_tw": "池崎世典",
-"zh_cn": "池崎世典",
-"ko": "Ikezaki Tokinori",
-"ja": "池崎世典",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "ikezaki-tokinori",
+"slug": "huang-miaoling",
 "aliases": []
 },
 "710": {
@@ -28716,199 +29771,95 @@
 "slug": "ji-rongqiang",
 "aliases": []
 },
-"1442": {
-"id": "1442",
-"en": "Li Qinghai",
-"zh_tw": "李青海",
-"zh_cn": "李青海",
-"ko": "Li Qinghai",
+"nihon_kiin_000260": {
+"id": "nihon_kiin_000260",
+"en": "Ozaki Hiroshi",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": "m",
+"region": "JP",
+"dob": null,
+"slug": "ozaki-hiroshi",
+"aliases": []
+},
+"546": {
+"id": "546",
+"en": "Chen Anqi",
+"zh_tw": "陳安齊",
+"zh_cn": "陈安齐",
+"ko": "Chen Anqi",
 "ja": null,
 "gender": "m",
 "region": "CN",
 "dob": null,
-"slug": "li-qinghai",
+"slug": "chen-anqi",
 "aliases": []
 },
-"2072": {
-"id": "2072",
-"en": "Sekine Naohisa",
-"zh_tw": "關根直久",
-"zh_cn": "关根直久",
-"ko": "Sekine Naohisa",
-"ja": "関根直久",
+"nihon_kiin_000192": {
+"id": "nihon_kiin_000192",
+"en": "Ota Masahito",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "sekine-naohisa",
+"slug": "ota-masahito",
 "aliases": []
 },
-"1498": {
-"id": "1498",
-"en": "Matsuoka Teruo",
-"zh_tw": "松岡輝夫",
-"zh_cn": "松冈辉夫",
-"ko": "Matsuoka Teruo",
-"ja": "松岡輝夫",
+"2119": {
+"id": "2119",
+"en": "Okahashi Hirotada",
+"zh_tw": "岡橋弘忠",
+"zh_cn": "冈桥弘忠",
+"ko": "Okahashi Hirotada",
+"ja": "岡橋弘忠",
 "gender": "m",
 "region": "JP",
 "dob": null,
-"slug": "matsuoka-teruo",
+"slug": "okahashi-hirotada",
 "aliases": []
 },
-"885": {
-"id": "885",
-"en": "Gaku Yuzuru",
-"zh_tw": "額謙",
-"zh_cn": "额谦",
-"ko": "Gaku Yuzuru",
-"ja": "額謙",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "gaku-yuzuru",
+"kansai_kiin_yamaokaatsuya": {
+"id": "kansai_kiin_yamaokaatsuya",
+"en": "山岡篤弥",
+"zh_tw": "山岡篤彌",
+"zh_cn": "山冈笃弥",
+"ko": "山岡篤弥",
+"ja": "山岡篤弥",
+"gender": null,
+"region": null,
+"dob": "2011-06-07",
+"slug": "player-kansai_kiin_yamaokaatsuya",
 "aliases": []
 },
-"1485": {
-"id": "1485",
-"en": "Yokoyama Koichi",
-"zh_tw": "橫山孝一",
-"zh_cn": "横山孝一",
-"ko": "요코야마 고이치",
-"ja": "横山孝一",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "yokoyama-koichi",
+"kba_10000041": {
+"id": "kba_10000041",
+"en": "박진열",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": null,
+"region": null,
+"dob": "1942-02-18",
+"slug": "player-kba_10000041",
 "aliases": []
 },
-"2093": {
-"id": "2093",
-"en": "Miyazaki Hiroshi",
-"zh_tw": "宮崎洋",
-"zh_cn": "宫崎洋",
-"ko": "미야자키 요우",
-"ja": "宮崎洋",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "miyazaki-hiroshi",
-"aliases": []
-},
-"2087": {
-"id": "2087",
-"en": "Oka Nobumitsu",
-"zh_tw": "岡信光",
-"zh_cn": "冈信光",
-"ko": "Oka Nobumitsu",
-"ja": "岡信光",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "oka-nobumitsu",
-"aliases": []
-},
-"941": {
-"id": "941",
-"en": "Kawamura Masamichi",
-"zh_tw": "川村匡迪",
-"zh_cn": "川村匡迪",
-"ko": "Kawamura Masamichi",
-"ja": "川村匡迪",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "kawamura-masamichi",
-"aliases": []
-},
-"2071": {
-"id": "2071",
-"en": "Tsujii Ryotaro",
-"zh_tw": "辻井良太郎",
-"zh_cn": "辻井良太郎",
-"ko": "Tsujii Ryotaro",
-"ja": "辻井良太郎",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "tsujii-ryotaro",
-"aliases": []
-},
-"16": {
-"id": "16",
-"en": "Ando Toshiyuki",
-"zh_tw": "安藤俊行",
-"zh_cn": "安藤俊行",
-"ko": "Ando Toshiyuki",
-"ja": "安藤俊行",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "ando-toshiyuki",
-"aliases": []
-},
-"1043": {
-"id": "1043",
-"en": "Hirano Norikazu",
-"zh_tw": "平野則一",
-"zh_cn": "平野则一",
-"ko": "Hirano Norikazu",
-"ja": "平野則一",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "hirano-norikazu",
-"aliases": []
-},
-"929": {
-"id": "929",
-"en": "Nishigami Yoshihiko",
-"zh_tw": "西上好彥",
-"zh_cn": "西上好彦",
-"ko": "Nishigami Yoshihiko",
-"ja": "西上好彦",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "nishigami-yoshihiko",
-"aliases": []
-},
-"975": {
-"id": "975",
-"en": "Den Isei",
-"zh_tw": "田亦聖",
-"zh_cn": "田亦圣",
-"ko": "Den Isei",
-"ja": "田亦聖",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "den-isei",
-"aliases": []
-},
-"2086": {
-"id": "2086",
-"en": "Watanabe Hideo",
-"zh_tw": "渡邊英夫",
-"zh_cn": "渡边英夫",
-"ko": "Watanabe Hideo",
-"ja": "渡辺英夫",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "watanabe-hideo",
-"aliases": []
-},
-"2085": {
-"id": "2085",
-"en": "Ishige Kakuo",
-"zh_tw": "石毛嘉久夫",
-"zh_cn": "石毛嘉久夫",
-"ko": "이시게 가쿠오",
-"ja": "石毛嘉久夫",
-"gender": "m",
-"region": "JP",
-"dob": null,
-"slug": "ishige-kakuo",
+"kba_10000426": {
+"id": "kba_10000426",
+"en": "Park Jeongeun",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": null,
+"region": null,
+"dob": "1986-01-06",
+"slug": "park-jeongeun",
 "aliases": []
 },
 "kba_10000486": {
@@ -28918,10 +29869,127 @@
 "zh_cn": null,
 "ko": null,
 "ja": null,
-"gender": null,
+"gender": "f",
 "region": "KR",
 "dob": "1983-08-14",
 "slug": "player-kba_10000486",
+"aliases": []
+},
+"kba_10000697": {
+"id": "kba_10000697",
+"en": "정두호",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": null,
+"region": null,
+"dob": "1992-10-01",
+"slug": "player-kba_10000697",
+"aliases": []
+},
+"kba_10000941": {
+"id": "kba_10000941",
+"en": "Jeong Seojoon",
+"zh_tw": "鄭誓儁",
+"zh_cn": "郑誓俊",
+"ko": "정서준",
+"ja": "鄭誓儁",
+"gender": null,
+"region": null,
+"dob": "1995-10-15",
+"slug": "jeong-seojoon",
+"aliases": []
+},
+"kba_10001013": {
+"id": "kba_10001013",
+"en": "도은교",
+"zh_tw": "都恩敎",
+"zh_cn": "都恩教",
+"ko": "도은교",
+"ja": "都恩敎",
+"gender": null,
+"region": null,
+"dob": "1985-08-10",
+"slug": "player-kba_10001013",
+"aliases": []
+},
+"kba_10001185": {
+"id": "kba_10001185",
+"en": "Lim Kyeongchan",
+"zh_tw": "任敬讚",
+"zh_cn": "任敬赞",
+"ko": "임경찬",
+"ja": "任敬讚",
+"gender": "m",
+"region": "KR",
+"dob": "2006-02-10",
+"slug": "lim-kyeongchan",
+"aliases": []
+},
+"kba_10001341": {
+"id": "kba_10001341",
+"en": "Kim Sangyeong",
+"zh_tw": "金尙泠",
+"zh_cn": "金尙泠",
+"ko": "김상영",
+"ja": "金尙泠",
+"gender": "m",
+"region": "KR",
+"dob": "2007-07-04",
+"slug": "kim-sangyeong",
+"aliases": []
+},
+"kba_10001259": {
+"id": "kba_10001259",
+"en": "노우진",
+"zh_tw": "魯禹真",
+"zh_cn": "魯禹真",
+"ko": "노우진",
+"ja": "魯禹眞",
+"gender": null,
+"region": "KR",
+"dob": "2008-06-11",
+"slug": "player-kba_10001259",
+"aliases": []
+},
+"kba_10001216": {
+"id": "kba_10001216",
+"en": "서준우",
+"zh_tw": null,
+"zh_cn": null,
+"ko": null,
+"ja": null,
+"gender": null,
+"region": "KR",
+"dob": "2007-10-17",
+"slug": "player-kba_10001216",
+"aliases": []
+},
+"kba_10001281": {
+"id": "kba_10001281",
+"en": "Yoon Seowon",
+"zh_tw": "尹嶼願",
+"zh_cn": "尹屿愿",
+"ko": "윤서원",
+"ja": "尹嶼愿",
+"gender": "m",
+"region": "KR",
+"dob": "2008-04-24",
+"slug": "yoon-seowon",
+"aliases": []
+},
+"kba_10001367": {
+"id": "kba_10001367",
+"en": "악지우",
+"zh_tw": "嶽祉佑",
+"zh_cn": "岳祉佑",
+"ko": "악지우",
+"ja": "岳祉佑",
+"gender": null,
+"region": "KR",
+"dob": "2009-05-27",
+"slug": "player-kba_10001367",
 "aliases": []
 }
 }
