@@ -5406,6 +5406,40 @@
       "winner": "887"
     },
     {
+      "black": "222",
+      "date": "2026-12-17",
+      "edition": null,
+      "event_id": "jp_kisei-unknown",
+      "moves": null,
+      "name": "日本棋聖戰",
+      "players": [
+        {
+          "id": "222",
+          "name": "石田芳夫"
+        },
+        {
+          "id": "782",
+          "name": "大橋拓文"
+        }
+      ],
+      "result": "W+R",
+      "round": "預選（FT）",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "A",
+      "time": null,
+      "tournament": "jp_kisei",
+      "updated": "2026-12-19T19:35:23+08:00",
+      "white": "782",
+      "winner": "782"
+    },
+    {
       "black": "223",
       "date": "2026-12-17",
       "edition": null,
@@ -12226,7 +12260,7 @@
   ],
   "latest_result": "2026-12-18",
   "start": "2026-12-05",
-  "updated": "2026-12-19T21:06:31+08:00",
+  "updated": "2026-12-19T21:19:27+08:00",
   "windows": [
     {
       "date": "2026-12-02",
