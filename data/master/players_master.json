@@ -1708,7 +1708,14 @@
 "region": "KR",
 "dob": "2008-04-24",
 "slug": "yoon-seowon-2556",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"Yoon Seowon",
+"尹屿愿",
+"尹嶼愿",
+"尹嶼願",
+"윤서원"
+]
 },
 "1812": {
 "id": "1812",
@@ -5614,7 +5621,9 @@
 "region": "JP",
 "dob": "1948-08-15",
 "slug": "ishida-yoshio",
-"aliases": []
+"aliases": [
+"二十四世本因坊秀芳"
+]
 },
 "1230": {
 "id": "1230",
@@ -16100,7 +16109,12 @@
 "region": "KR",
 "dob": "2007-07-04",
 "slug": "kim-sangyeong-2570",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"Kim Sangyeong",
+"金尙泠",
+"김상영"
+]
 },
 "1710": {
 "id": "1710",
@@ -18622,7 +18636,10 @@
 "region": "KR",
 "dob": "1942-02-18",
 "slug": "park-jinyeol",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"박진열"
+]
 },
 "687": {
 "id": "687",
@@ -18856,7 +18873,13 @@
 "region": "KR",
 "dob": "2009-05-27",
 "slug": "ak-jiwoo",
-"aliases": []
+"aliases": [
+"岳智友"
+],
+"merged_aliases": [
+"岳祉佑",
+"악지우"
+]
 },
 "2532": {
 "id": "2532",
@@ -20052,7 +20075,10 @@
 "region": "KR",
 "dob": "1986-01-06",
 "slug": "park-jeongeun-907",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"Park Jeongeun"
+]
 },
 "573": {
 "id": "573",
@@ -20143,7 +20169,13 @@
 "region": "KR",
 "dob": "1995-10-15",
 "slug": "jeong-seojoon-1908",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"Jeong Seojoon",
+"郑誓俊",
+"鄭誓儁",
+"정서준"
+]
 },
 "688": {
 "id": "688",
@@ -22831,7 +22863,10 @@
 "region": "KR",
 "dob": "1992-10-01",
 "slug": "jeong-dooho",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"정두호"
+]
 },
 "2339": {
 "id": "2339",
@@ -23548,7 +23583,13 @@
 "region": "KR",
 "dob": "2006-02-10",
 "slug": "lim-kyeongchan-2379",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"Lim Kyeongchan",
+"任敬讚",
+"任敬赞",
+"임경찬"
+]
 },
 "2608": {
 "id": "2608",
@@ -23730,7 +23771,12 @@
 "region": "KR",
 "dob": "1985-08-10",
 "slug": "do-eungyo",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"都恩敎",
+"都恩教",
+"도은교"
+]
 },
 "kba_10001243": {
 "id": "kba_10001243",
@@ -24473,7 +24519,12 @@
 "region": "KR",
 "dob": "2008-06-11",
 "slug": "noh-woojin",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"노우진",
+"魯禹眞",
+"魯禹真"
+]
 },
 "813": {
 "id": "813",
@@ -27233,7 +27284,12 @@
 "region": "JP",
 "dob": "2011-06-07",
 "slug": "yamaoka-atsuya",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"山冈笃弥",
+"山岡篤弥",
+"山岡篤彌"
+]
 },
 "2261": {
 "id": "2261",
@@ -27714,7 +27770,10 @@
 "region": "KR",
 "dob": "2007-10-17",
 "slug": "seo-junwoo",
-"aliases": []
+"aliases": [],
+"merged_aliases": [
+"서준우"
+]
 },
 "2454": {
 "id": "2454",
@@ -29861,45 +29920,6 @@
 "slug": "okahashi-hirotada",
 "aliases": []
 },
-"kansai_kiin_yamaokaatsuya": {
-"id": "kansai_kiin_yamaokaatsuya",
-"en": "山岡篤弥",
-"zh_tw": "山岡篤彌",
-"zh_cn": "山冈笃弥",
-"ko": "山岡篤弥",
-"ja": "山岡篤弥",
-"gender": null,
-"region": null,
-"dob": "2011-06-07",
-"slug": "player-kansai_kiin_yamaokaatsuya",
-"aliases": []
-},
-"kba_10000041": {
-"id": "kba_10000041",
-"en": "박진열",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
-"region": null,
-"dob": "1942-02-18",
-"slug": "player-kba_10000041",
-"aliases": []
-},
-"kba_10000426": {
-"id": "kba_10000426",
-"en": "Park Jeongeun",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
-"region": null,
-"dob": "1986-01-06",
-"slug": "park-jeongeun",
-"aliases": []
-},
 "kba_10000486": {
 "id": "kba_10000486",
 "en": "디아나",
@@ -29912,125 +29932,6 @@
 "dob": "1983-08-14",
 "slug": "player-kba_10000486",
 "aliases": []
-},
-"kba_10000697": {
-"id": "kba_10000697",
-"en": "정두호",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
-"region": null,
-"dob": "1992-10-01",
-"slug": "player-kba_10000697",
-"aliases": []
-},
-"kba_10000941": {
-"id": "kba_10000941",
-"en": "Jeong Seojoon",
-"zh_tw": "鄭誓儁",
-"zh_cn": "郑誓俊",
-"ko": "정서준",
-"ja": "鄭誓儁",
-"gender": null,
-"region": null,
-"dob": "1995-10-15",
-"slug": "jeong-seojoon",
-"aliases": []
-},
-"kba_10001013": {
-"id": "kba_10001013",
-"en": "도은교",
-"zh_tw": "都恩敎",
-"zh_cn": "都恩教",
-"ko": "도은교",
-"ja": "都恩敎",
-"gender": null,
-"region": null,
-"dob": "1985-08-10",
-"slug": "player-kba_10001013",
-"aliases": []
-},
-"kba_10001185": {
-"id": "kba_10001185",
-"en": "Lim Kyeongchan",
-"zh_tw": "任敬讚",
-"zh_cn": "任敬赞",
-"ko": "임경찬",
-"ja": "任敬讚",
-"gender": "m",
-"region": "KR",
-"dob": "2006-02-10",
-"slug": "lim-kyeongchan",
-"aliases": []
-},
-"kba_10001341": {
-"id": "kba_10001341",
-"en": "Kim Sangyeong",
-"zh_tw": "金尙泠",
-"zh_cn": "金尙泠",
-"ko": "김상영",
-"ja": "金尙泠",
-"gender": "m",
-"region": "KR",
-"dob": "2007-07-04",
-"slug": "kim-sangyeong",
-"aliases": []
-},
-"kba_10001259": {
-"id": "kba_10001259",
-"en": "노우진",
-"zh_tw": "魯禹真",
-"zh_cn": "魯禹真",
-"ko": "노우진",
-"ja": "魯禹眞",
-"gender": null,
-"region": "KR",
-"dob": "2008-06-11",
-"slug": "player-kba_10001259",
-"aliases": []
-},
-"kba_10001216": {
-"id": "kba_10001216",
-"en": "서준우",
-"zh_tw": null,
-"zh_cn": null,
-"ko": null,
-"ja": null,
-"gender": null,
-"region": "KR",
-"dob": "2007-10-17",
-"slug": "player-kba_10001216",
-"aliases": []
-},
-"kba_10001281": {
-"id": "kba_10001281",
-"en": "Yoon Seowon",
-"zh_tw": "尹嶼願",
-"zh_cn": "尹屿愿",
-"ko": "윤서원",
-"ja": "尹嶼愿",
-"gender": "m",
-"region": "KR",
-"dob": "2008-04-24",
-"slug": "yoon-seowon",
-"aliases": []
-},
-"kba_10001367": {
-"id": "kba_10001367",
-"en": "악지우",
-"zh_tw": "岳祉佑",
-"zh_cn": "岳祉佑",
-"ko": "악지우",
-"ja": "岳祉佑",
-"gender": null,
-"region": "KR",
-"dob": "2009-05-27",
-"slug": "player-kba_10001367",
-"aliases": [
-"岳智友"
-]
 }
 }
 }

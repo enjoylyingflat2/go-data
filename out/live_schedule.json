@@ -1,1041 +1,6 @@
 {
-  "end": "2027-02-17",
+  "end": "2027-02-18",
   "games": [
-    {
-      "black": "1223",
-      "date": "2026-12-05",
-      "edition": 9,
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "moves": 284,
-      "name": "吳清源盃世界女子圍棋賽",
-      "players": [
-        {
-          "id": "1223",
-          "name": "崔精"
-        },
-        {
-          "id": "1225",
-          "name": "於之瑩"
-        }
-      ],
-      "result": "W+0.5",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "A+",
-      "time": null,
-      "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1225",
-      "winner": "1225"
-    },
-    {
-      "black": "1926",
-      "date": "2026-12-05",
-      "edition": 9,
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "moves": 197,
-      "name": "吳清源盃世界女子圍棋賽",
-      "players": [
-        {
-          "id": "1926",
-          "name": "金恩持"
-        },
-        {
-          "id": "1563",
-          "name": "羅楚玥"
-        }
-      ],
-      "result": "B+R",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "A+",
-      "time": null,
-      "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1563",
-      "winner": "1926"
-    },
-    {
-      "black": "1646",
-      "date": "2026-12-05",
-      "edition": 9,
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "moves": 167,
-      "name": "吳清源盃世界女子圍棋賽",
-      "players": [
-        {
-          "id": "1646",
-          "name": "周泓余"
-        },
-        {
-          "id": "1754",
-          "name": "上野愛咲美"
-        }
-      ],
-      "result": "B+R",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "A+",
-      "time": null,
-      "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1754",
-      "winner": "1646"
-    },
-    {
-      "black": "2137",
-      "date": "2026-12-05",
-      "edition": 9,
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "moves": 283,
-      "name": "吳清源盃世界女子圍棋賽",
-      "players": [
-        {
-          "id": "2137",
-          "name": "仲邑菫"
-        },
-        {
-          "id": "2175",
-          "name": "李思璇"
-        }
-      ],
-      "result": "B+R",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "A+",
-      "time": null,
-      "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2175",
-      "winner": "2137"
-    },
-    {
-      "black": "1128",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "1128",
-          "name": "李元道"
-        },
-        {
-          "id": "kba_10001372",
-          "name": "鄭元燦"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "kba_10001372",
-      "winner": "1128"
-    },
-    {
-      "black": "1166",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "1166",
-          "name": "李志賢"
-        },
-        {
-          "id": "kba_10001087",
-          "name": "박동주"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "kba_10001087",
-      "winner": "1166"
-    },
-    {
-      "black": "1181",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "1181",
-          "name": "金基原"
-        },
-        {
-          "id": "1611",
-          "name": "金縷里"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1611",
-      "winner": "1181"
-    },
-    {
-      "black": "1221",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "1221",
-          "name": "李炯珍"
-        },
-        {
-          "id": "58",
-          "name": "權孝珍"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "58",
-      "winner": "1221"
-    },
-    {
-      "black": "1229",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "1229",
-          "name": "金世東"
-        },
-        {
-          "id": "536",
-          "name": "李廷宇"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "536",
-      "winner": "1229"
-    },
-    {
-      "black": "1619",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "1619",
-          "name": "宋知勳"
-        },
-        {
-          "id": null,
-          "name": "김태헌",
-          "source_names": [
-            "김태헌"
-          ]
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": null,
-      "winner": "1619"
-    },
-    {
-      "black": "2396",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2396",
-          "name": "金玧臺"
-        },
-        {
-          "id": "1766",
-          "name": "金基范"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1766",
-      "winner": "2396"
-    },
-    {
-      "black": "1873",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "1873",
-          "name": "韓相朝"
-        },
-        {
-          "id": null,
-          "name": "전종찬",
-          "source_names": [
-            "전종찬"
-          ]
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": null,
-      "winner": "1873"
-    },
-    {
-      "black": "2581",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2581",
-          "name": "表見佑"
-        },
-        {
-          "id": "195",
-          "name": "金秀壯"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "195",
-      "winner": "2581"
-    },
-    {
-      "black": "2016",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2016",
-          "name": "金旻奭"
-        },
-        {
-          "id": "2063",
-          "name": "尹聖植"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2063",
-      "winner": "2016"
-    },
-    {
-      "black": "2016",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2016",
-          "name": "金旻奭"
-        },
-        {
-          "id": "2448",
-          "name": "崔桓榮"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2448",
-      "winner": "2016"
-    },
-    {
-      "black": "2490",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2490",
-          "name": "梁鐘燦"
-        },
-        {
-          "id": "2132",
-          "name": "李 沇"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2132",
-      "winner": "2490"
-    },
-    {
-      "black": null,
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": null,
-          "name": "박태준",
-          "source_names": [
-            "박태준"
-          ]
-        },
-        {
-          "id": "2193",
-          "name": "趙完珪"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2193",
-      "winner": null
-    },
-    {
-      "black": "2396",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2396",
-          "name": "金玧臺"
-        },
-        {
-          "id": null,
-          "name": "윤서율",
-          "source_names": [
-            "윤서율"
-          ]
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": null,
-      "winner": "2396"
-    },
-    {
-      "black": "2619",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2619",
-          "name": "宋民爀"
-        },
-        {
-          "id": "2417",
-          "name": "朱炫禹"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2417",
-      "winner": "2619"
-    },
-    {
-      "black": "2455",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2455",
-          "name": "金楨玹"
-        },
-        {
-          "id": "2509",
-          "name": "金多彬"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2509",
-      "winner": "2455"
-    },
-    {
-      "black": "2491",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2491",
-          "name": "康材宇"
-        },
-        {
-          "id": "2478",
-          "name": "洪晙善"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2478",
-      "winner": "2491"
-    },
-    {
-      "black": "2602",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2602",
-          "name": "金周炯"
-        },
-        {
-          "id": "2490",
-          "name": "梁鐘燦"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2490",
-      "winner": "2602"
-    },
-    {
-      "black": "2491",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2491",
-          "name": "康材宇"
-        },
-        {
-          "id": "kba_10001352",
-          "name": "김단유"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "kba_10001352",
-      "winner": "2491"
-    },
-    {
-      "black": "2492",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2492",
-          "name": "趙相衍"
-        },
-        {
-          "id": "649",
-          "name": "車修權"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "649",
-      "winner": "2492"
-    },
-    {
-      "black": "2509",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2509",
-          "name": "金多彬"
-        },
-        {
-          "id": "2588",
-          "name": "金士宇"
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "2588",
-      "winner": "2509"
-    },
-    {
-      "black": "2581",
-      "date": "2026-12-05",
-      "edition": 3,
-      "event_id": "2026-taebaeksan-open",
-      "moves": null,
-      "name": "太白山盃圍棋公開賽",
-      "players": [
-        {
-          "id": "2581",
-          "name": "表見佑"
-        },
-        {
-          "id": null,
-          "name": "지유환",
-          "source_names": [
-            "지유환"
-          ]
-        }
-      ],
-      "result": "B+",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": null,
-      "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": null,
-      "winner": "2581"
-    },
-    {
-      "black": "114",
-      "date": "2026-12-05",
-      "edition": null,
-      "event_id": "kr_kb_league-unknown",
-      "moves": 320,
-      "name": "KB國民銀行韓國圍棋聯賽",
-      "players": [
-        {
-          "id": "114",
-          "name": "元晟溱"
-        },
-        {
-          "id": "1627",
-          "name": "崔宰榮"
-        }
-      ],
-      "result": "B+4.5",
-      "round": "第 1 輪",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "C",
-      "time": null,
-      "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1627",
-      "winner": "114"
-    },
-    {
-      "black": "1314",
-      "date": "2026-12-05",
-      "edition": null,
-      "event_id": "kr_kb_league-unknown",
-      "moves": 215,
-      "name": "KB國民銀行韓國圍棋聯賽",
-      "players": [
-        {
-          "id": "1314",
-          "name": "申旻埈"
-        },
-        {
-          "id": "1290",
-          "name": "卞相壹"
-        }
-      ],
-      "result": "B+R",
-      "round": "第 1 輪",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "C",
-      "time": null,
-      "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1290",
-      "winner": "1314"
-    },
-    {
-      "black": "1620",
-      "date": "2026-12-05",
-      "edition": null,
-      "event_id": "kr_kb_league-unknown",
-      "moves": 325,
-      "name": "KB國民銀行韓國圍棋聯賽",
-      "players": [
-        {
-          "id": "1620",
-          "name": "朴河旼"
-        },
-        {
-          "id": "340",
-          "name": "洪性志"
-        }
-      ],
-      "result": "W+4.5",
-      "round": "第 1 輪",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "C",
-      "time": null,
-      "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "340",
-      "winner": "340"
-    },
-    {
-      "black": "2032",
-      "date": "2026-12-05",
-      "edition": null,
-      "event_id": "kr_kb_league-unknown",
-      "moves": 181,
-      "name": "KB國民銀行韓國圍棋聯賽",
-      "players": [
-        {
-          "id": "2032",
-          "name": "金禹丞"
-        },
-        {
-          "id": "1731",
-          "name": "宋圭相"
-        }
-      ],
-      "result": "B+R",
-      "round": "第 1 輪",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "C",
-      "time": null,
-      "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1731",
-      "winner": "2032"
-    },
     {
       "black": "1225",
       "date": "2026-12-06",
@@ -1057,6 +22,11 @@
       "round": "準決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1225.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -1066,7 +36,7 @@
       "tier": "A+",
       "time": null,
       "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "2137",
       "winner": "1225"
     },
@@ -1091,6 +61,11 @@
       "round": "準決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1926.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -1100,7 +75,7 @@
       "tier": "A+",
       "time": null,
       "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1646",
       "winner": "1646"
     },
@@ -1159,6 +134,11 @@
       "round": "八強",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/299.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -1168,7 +148,7 @@
       "tier": "B",
       "time": null,
       "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1619",
       "winner": "1619"
     },
@@ -1227,6 +207,11 @@
       "round": "八強",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1873.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -1236,7 +221,7 @@
       "tier": "B",
       "time": null,
       "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "2414",
       "winner": "2414"
     },
@@ -1987,6 +972,11 @@
       "round": "第 1 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1197.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -1996,7 +986,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1132",
       "winner": "1132"
     },
@@ -2021,6 +1011,11 @@
       "round": "第 1 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1173.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2030,7 +1025,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1364",
       "winner": "1364"
     },
@@ -2055,6 +1050,11 @@
       "round": "第 1 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1178.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2064,7 +1064,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1622",
       "winner": "1622"
     },
@@ -2089,6 +1089,11 @@
       "round": "第 1 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1875.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2098,7 +1103,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1202",
       "winner": "1202"
     },
@@ -2123,6 +1128,11 @@
       "round": "決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1619.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2132,7 +1142,7 @@
       "tier": "B",
       "time": null,
       "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1229",
       "winner": "1229"
     },
@@ -2157,6 +1167,11 @@
       "round": "準決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2414.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2166,7 +1181,7 @@
       "tier": "B",
       "time": null,
       "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1229",
       "winner": "1229"
     },
@@ -2191,6 +1206,11 @@
       "round": "準決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1638.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2200,7 +1220,7 @@
       "tier": "B",
       "time": null,
       "tournament": "kr_taebaek",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1619",
       "winner": "1619"
     },
@@ -2225,6 +1245,11 @@
       "round": "決賽第 1 局",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1646.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2234,7 +1259,7 @@
       "tier": "A+",
       "time": null,
       "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1225",
       "winner": "1646"
     },
@@ -2298,6 +1323,11 @@
       "round": "八強",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1195.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2307,7 +1337,7 @@
       "tier": "S",
       "time": null,
       "tournament": "chunlan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1511",
       "winner": "1511"
     },
@@ -2332,6 +1362,11 @@
       "round": "八強",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1275.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2341,7 +1376,7 @@
       "tier": "S",
       "time": null,
       "tournament": "chunlan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1282",
       "winner": "1282"
     },
@@ -2454,6 +1489,11 @@
       "round": "決賽第 2 局",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1225.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2463,7 +1503,7 @@
       "tier": "A+",
       "time": null,
       "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1646",
       "winner": "1225"
     },
@@ -2488,6 +1528,11 @@
       "round": "決賽第 3 局",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1646.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2497,7 +1542,7 @@
       "tier": "A+",
       "time": null,
       "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1225",
       "winner": "1225"
     },
@@ -2522,6 +1567,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1178.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2531,7 +1581,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "114",
       "winner": "1178"
     },
@@ -2556,6 +1606,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1197.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2565,7 +1620,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "340",
       "winner": "340"
     },
@@ -2590,6 +1645,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1290.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2599,7 +1659,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1423",
       "winner": "1290"
     },
@@ -2624,6 +1684,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2032.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2633,7 +1698,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1364",
       "winner": "2032"
     },
@@ -2756,6 +1821,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1166.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2765,7 +1835,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1619",
       "winner": "1166"
     },
@@ -2790,6 +1860,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1210.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2799,7 +1874,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "313",
       "winner": "313"
     },
@@ -2824,6 +1899,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1403.html"
+        },
+        {
           "fetched_at": "2026-12-19T20:56:51+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2833,7 +1913,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T20:56:51+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "2383",
       "winner": "1403"
     },
@@ -2858,6 +1938,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2308.html"
+        },
+        {
           "fetched_at": "2026-12-19T21:06:31+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2867,7 +1952,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T21:06:31+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "267",
       "winner": "267"
     },
@@ -2931,6 +2016,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1176.html"
+        },
+        {
           "fetched_at": "2026-12-19T20:56:51+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2940,7 +2030,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T20:56:51+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1620",
       "winner": "1620"
     },
@@ -2965,6 +2055,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1627.html"
+        },
+        {
           "fetched_at": "2026-12-19T20:56:51+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -2974,7 +2069,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T20:56:51+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1235",
       "winner": "1235"
     },
@@ -2999,6 +2094,11 @@
       "round": "第 2 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-20T01:05:33+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1731.html"
+        },
+        {
           "fetched_at": "2026-12-19T20:56:51+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -3008,7 +2108,7 @@
       "tier": "C",
       "time": null,
       "tournament": "kr_kb_league",
-      "updated": "2026-12-19T20:56:51+08:00",
+      "updated": "2026-12-20T01:05:33+08:00",
       "white": "1257",
       "winner": "1257"
     },
@@ -12925,8 +12025,8 @@
     }
   ],
   "latest_result": "2026-12-18",
-  "start": "2026-12-05",
-  "updated": "2026-12-19T23:41:33+08:00",
+  "start": "2026-12-06",
+  "updated": "2026-12-20T01:05:33+08:00",
   "windows": [
     {
       "date": "2026-12-02",
@@ -13071,60 +12171,6 @@
       "tier": "C",
       "time": null,
       "tournament": "cn_weijia"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": 9,
-      "end": "2026-12-05",
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "name": "吳清源盃世界女子圍棋賽",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        }
-      ],
-      "tier": "A+",
-      "time": "12:30",
-      "tournament": "wu_qingyuan_cup"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": 3,
-      "end": "2026-12-05",
-      "event_id": "2026-taebaeksan-open",
-      "name": "太白山盃圍棋公開賽",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        }
-      ],
-      "tier": "B",
-      "time": "12:30",
-      "tournament": "kr_taebaek"
-    },
-    {
-      "date": "2026-12-05",
-      "edition": 3,
-      "end": "2026-12-05",
-      "event_id": "2026-taebaeksan-open",
-      "name": "太白山盃圍棋公開賽",
-      "round": "預選",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        }
-      ],
-      "tier": "B",
-      "time": "14:00",
-      "tournament": "kr_taebaek"
     },
     {
       "date": "2026-12-06",
