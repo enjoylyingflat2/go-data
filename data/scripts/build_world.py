@@ -5,8 +5,9 @@ Also the competitions table (period, editions, current champion).
 Refresh the source: curl "https://en.wikipedia.org/w/index.php?title=List_of_world_Go_champions&action=raw"
 """
 import json
+import os
 import re
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -58,6 +59,31 @@ for row in champ_part.split("|-")[1:]:
     assoc = link_text(re.sub(r"\{\{flagicon\|\w+\}\}", "", cells[4]).split("{{")[0])[1]
     records.append({"no": no, "edition": edition, "competition": comp_name, "date": d, "champion": cname,
                     "champion_wiki": cw, "association": assoc})
+
+# The page was copied on 2026-12-14. Titles won since then come from the finals themselves (data/pipeline/champions.py, in out/champions.json).
+EVENTS = {"samsung_cup": "Samsung Fire Cup", "lg_cup": "LG Cup", "chunlan_cup": "Chunlan Cup", "ing_cup": "Ing Cup", "mlily_cup": "MLily Cup", "quzhou_lanke_cup": "Quzhou-Lanke Cup",
+          "nanyang_cup": "Nanyang Cup", "beihai_xinyi_cup": "Beihai Xinyi Cup", "shinhan_world_kiseon": "Shinhan Bank Cup"}
+LAND = {"CN": "China", "KR": "South Korea", "JP": "Japan", "TW": "Taiwan"}
+
+
+def add_new(records, won, players):
+    """won: out/champions.json; players: out/players.json of the last run. Returns the records with the world titles that are not in them yet."""
+    who, records = {p["id"]: p for p in players}, list(records)
+    for t in sorted(won, key=lambda t: t["date"]):
+        comp, p = EVENTS.get(t["tournament"]), who.get(t["champion_id"])
+        if not comp or not p or any(r["competition"] == comp and (r["edition"] == t["edition"] or r["date"] and abs(
+                (date.fromisoformat(r["date"]) - date.fromisoformat(t["date"])).days) < 60) for r in records):
+            continue
+        records.append({"no": len(records) + 1, "edition": t["edition"], "competition": comp, "date": t["date"], "champion": p["name_en"],
+                        "champion_wiki": p["name_en"], "association": LAND.get(p["region"], "")})
+    return records
+
+
+out_dir = Path(os.environ.get("GO_OUT") or ROOT.parent / "out")
+load = lambda f: json.loads((out_dir / f).read_text(encoding="utf-8")) if (out_dir / f).exists() else []
+records = add_new(records, load("champions.json"), load("players.json"))
+for c in competitions:
+    c["editions"] = max(c["editions"], sum(r["competition"] == c["name"] for r in records))
 
 out = {"competitions": competitions, "titles": records,
        "source": "https://en.wikipedia.org/wiki/List_of_world_Go_champions"}
