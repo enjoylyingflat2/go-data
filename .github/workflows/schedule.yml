@@ -2,8 +2,8 @@
 name: schedule
 on:
   schedule:
-    # GitHub starts these late and drops some. So: many slots, off the busy quarter hours, and a run
-    # stops at once when the last refresh is under two hours old. A dropped slot is made up 40 minutes later.
+    # The spare tyre. GitHub starts these late and drops most of them (none in the first two and a half hours of 2026-12-20),
+    # so every refresh books the next one itself: see the job "next". A run stops at once when the last refresh is under 100 minutes old.
     - cron: "7,47 0-16 * * *"   # 08:07 to 00:47 Taiwan time
   workflow_dispatch: {}
   push:                     # a changed importer is tried out at once; only main publishes
@@ -26,7 +26,8 @@ jobs:
           from datetime import datetime, timezone
           at = datetime.fromisoformat(json.load(open("out/health.json", encoding="utf8"))["at"])
           age = (datetime.now(timezone.utc) - at).total_seconds() / 3600
-          go = os.environ["GITHUB_EVENT_NAME"] != "schedule" or age >= 2
+          hour = datetime.now().hour   # Taipei; nothing is played and nobody reads between one and eight
+          go = os.environ["GITHUB_EVENT_NAME"] == "push" or (age >= 100 / 60 and not 1 <= hour < 8)
           print("go=" + ("yes" if go else "no"))
           open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Last refresh {age:.1f} hours ago: {'refreshing' if go else 'nothing to do yet'}\n")
           PY
@@ -75,3 +76,13 @@ jobs:
         run: |
           echo "::error::Schedule checks failed. See out/health.json and /status/."
           exit 2
+  next:     # book the next refresh: the environment "next-refresh" holds this job for 110 minutes without using a machine
+    needs: [due, schedule]
+    if: ${{ always() && github.ref == 'refs/heads/main' && (needs.due.outputs.go == 'yes' || github.event_name == 'workflow_dispatch') }}
+    environment: next-refresh
+    concurrency: { group: next-refresh, cancel-in-progress: true }   # one booking at a time: a newer one replaces it
+    permissions: { actions: write }
+    runs-on: ubuntu-latest
+    steps:
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run schedule.yml --repo "$GITHUB_REPOSITORY" --ref main
