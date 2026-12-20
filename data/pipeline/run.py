@@ -14,7 +14,7 @@ import kba
 import nihonkiin
 from common import Reader
 from merge import current, key_for, reconcile
-from registry import HERE, ROOT, Registry, dump
+from registry import HERE, ROOT, Registry, dump, player_name
 
 SOURCES = {"nihonkiin": nihonkiin, "haifong": haifong, "fox_monthly": fox_monthly, "fox_news": fox_news, "kba": kba}
 LIMITS = {"kba": 7, "nihonkiin": 8, "haifong": 14, "fox_monthly": 7, "fox_news": 10, "goratings": 5}
@@ -200,8 +200,26 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
             elif any(row["pair"]) or row.get("time"):
                 saved[key]["last_seen"] = at
 
+    def confirmed(rows):
+        """A result told in a news sentence may be an old game the reporter recalls. Take it only for a game already known for that day."""
+        key = lambda r, ids: (r["date"], frozenset(i or player_name(n) for i, n in zip(ids, r["pair"])))
+        games = {}
+        for r in [*saved.values(), *(r for r in rows if not r.get("told"))]:
+            if r["source"] != "goratings" and all(r["pair"]):
+                tid, ids, _ = reg.resolve(r)
+                if tid:
+                    games.setdefault(key(r, ids), reg.event_info(tid, r)[3])
+        for r in rows:
+            if not r.get("told"):
+                yield r
+                continue
+            stage = games.get(key(r, reg.resolve(r)[1]))
+            if stage is not None:
+                yield dict({k: v for k, v in r.items() if k != "told"}, round=stage)
+
     for source, adapter in SOURCES.items():
         rows, problems = collect(adapter, reader, today)
+        rows = list(confirmed(rows))
         valid = []
         for r in rows:
             start = date.fromisoformat(r["date"])

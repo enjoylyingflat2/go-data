@@ -2,7 +2,9 @@
 name: schedule
 on:
   schedule:
-    - cron: "15 1,4,7,10,13,16 * * *"   # 09:15, 12:15, 15:15, 18:15, 21:15, 00:15 Taiwan time
+    # GitHub starts these late and drops some. So: many slots, off the busy quarter hours, and the first step
+    # stops at once when the last refresh is under two hours old. A dropped slot is made up 40 minutes later.
+    - cron: "7,47 0-16 * * *"   # 08:07 to 00:47 Taiwan time
   workflow_dispatch: {}
   push:                     # a changed importer is tried out at once; only main publishes
     paths: ["data/pipeline/*", ".github/workflows/schedule.yml"]
@@ -18,11 +20,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: "${{ github.ref }}" }   # the branch as it is now, not as it was when this run was queued
+      - name: Is a refresh due?
+        id: due
+        shell: bash
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          from datetime import datetime, timezone
+          at = datetime.fromisoformat(json.load(open("out/health.json", encoding="utf8"))["at"])
+          age = (datetime.now(timezone.utc) - at).total_seconds() / 3600
+          go = os.environ["GITHUB_EVENT_NAME"] != "schedule" or age >= 2
+          print("go=" + ("yes" if go else "no"))
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Last refresh {age:.1f} hours ago: {'refreshing' if go else 'nothing to do yet'}\n")
+          PY
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+        if: ${{ steps.due.outputs.go == 'yes' }}
       - run: pip install requests opencc-python-reimplemented
+        if: ${{ steps.due.outputs.go == 'yes' }}
       - name: Collect schedules
         id: schedule
+        if: ${{ steps.due.outputs.go == 'yes' }}
         shell: bash
         run: |
           code=0
@@ -38,7 +56,7 @@ jobs:
           PY
           echo "code=$code" >> "$GITHUB_OUTPUT"
       - name: Commit
-        if: ${{ github.ref == 'refs/heads/main' }}
+        if: ${{ github.ref == 'refs/heads/main' && steps.due.outputs.go == 'yes' }}
         env:
           HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
         shell: bash

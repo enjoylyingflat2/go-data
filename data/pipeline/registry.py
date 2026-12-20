@@ -34,9 +34,14 @@ def norm(name):
     return SIMPLE.convert(re.sub(r"[\s.・·'’‐\-「」『』“”]", "", name))
 
 
+# one person, written differently by each source, and not in the rating list
+UNLISTED = {"何琼英": "何瓊英", "クヤンアンハ": "何瓊英"}
+
+
 def player_name(raw):
-    return re.sub(fr"(?:{RANK}|\s+(?:天元|碁聖|テケ女|女流本|名誉棋|名人|棋聖|十段|本因坊|王座|アマ))$",
+    name = re.sub(fr"(?:{RANK}|\s+(?:天元|碁聖|テケ女|女流本|名誉棋|名人|棋聖|十段|本因坊|王座|アマ))$",
                   "", unicodedata.normalize("NFKC", raw).strip()).strip()
+    return UNLISTED.get(name, name)
 
 
 def export_catalog():

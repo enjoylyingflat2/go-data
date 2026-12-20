@@ -26,6 +26,12 @@ def bases_order(bases, stage):
     return next(i for i, b in enumerate(bases) if b["_stage"] == stage)
 
 
+def size(stage):
+    """16強 -> 16, 八強 -> 8; 0 when the round is not a knock-out size."""
+    m = re.fullmatch(r"(\d+|八|四)強", stage or "")
+    return {"八": 8, "四": 4}.get(m[1]) or int(m[1]) if m else 0
+
+
 def drop_filled_slots(groups):
     """Fill one slot in the same edition, day and round."""
     named = defaultdict(list)
@@ -35,6 +41,8 @@ def drop_filled_slots(groups):
             named[(*key[:2], next(iter(stages)))].append({b["_source"] for *_, b in items if b})
     for k, games in named.items():
         slots = sorted(key for key in groups if not key[3] and key[:3] == k)
+        # a seat labelled with an earlier round of the same event and day is a slip of the source: the last 32 are over once the 16 play
+        slots += sorted(key for key in groups if not key[3] and key[:2] == k[:2] and size(key[2]) > size(k[2]) > 0)
         for key in slots:
             source = groups[key][0][3]["_source"]
             fresh = next((g for g in games if source not in g), None)
