@@ -65,7 +65,7 @@ jobs:
         run: |
           git config user.name "go-data-bot"
           git config user.email "go-data-bot@users.noreply.github.com"
-          git add -- out/live_schedule.json out/health.json data/pipeline/state/observations.jsonl data/pipeline/state/runs.jsonl
+          git add -- out/live_schedule.json out/health.json out/champions.json data/pipeline/state
           git diff --cached --quiet || git commit -m "data: schedule refresh $(date -u +%FT%H:%MZ)"
           bash tools_push.sh
           if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; fi

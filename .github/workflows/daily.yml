@@ -101,7 +101,7 @@ jobs:
                   print(f"- Missing scores for {g['event_id']} on {g['date']}", file=summary)
           PY
           echo "code=$code" >> "$GITHUB_OUTPUT"
-          git add -- data/pipeline/state/observations.jsonl data/pipeline/state/runs.jsonl
+          git add -- data/pipeline/state
 
       # On a previous failure the normal Commit and Pages steps will be skipped.
       - name: Publish only schedules when the ratings update failed
@@ -112,7 +112,7 @@ jobs:
         run: |
           git config user.name "go-data-bot"
           git config user.email "go-data-bot@users.noreply.github.com"
-          files=(out/live_schedule.json out/health.json data/pipeline/state/observations.jsonl data/pipeline/state/runs.jsonl)
+          files=(out/live_schedule.json out/health.json out/champions.json data/pipeline/state)
           git add -- "${files[@]}"
           git diff --cached --quiet -- "${files[@]}" || git commit -m "data: refresh schedules only" --only -- "${files[@]}"
           bash tools_push.sh

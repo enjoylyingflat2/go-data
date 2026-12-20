@@ -6,6 +6,7 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import champions
 import fox_monthly
 import fox_news
 import goratings
@@ -22,7 +23,7 @@ TAIPEI = timezone(timedelta(hours=8))
 
 
 def load_lines(path):
-    return [json.loads(s) for s in path.read_text(encoding="utf8").splitlines()] if path.exists() else []
+    return [json.loads(s) for s in path.read_text(encoding="utf8").splitlines() if s] if path.exists() else []
 
 
 def write(path, lines):
@@ -296,10 +297,16 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
                         else history[-1].get("schedule_success") if history else None)
     summary = dict(at=at, status=status, sources=metrics, offline=bool(samples),
                    ratings_success=metrics["goratings"]["last_success"], schedule_success=schedule_success)
-    health = dict(**summary, unmatched=missing, conflicts=conflicts, overdue=overdue)
+    finals = champions.remember(live["games"], load_lines(state / "finals.jsonl"))
+    won, doubt = champions.decide(finals, json.loads((HERE / "events.json").read_text(encoding="utf8"))["wins"],
+                                  load_lines(state / "champions.jsonl"), today)
+    health = dict(**summary, unmatched=missing, conflicts=conflicts, overdue=overdue, finals=doubt)
     history.append(summary)
     persist_db(db, history, state)
     write(state / "observations.jsonl", [dump(saved[k]) for k in sorted(saved)])
+    write(state / "finals.jsonl", [dump(g) for g in finals])
+    write(state / "champions.jsonl", [dump(t) for t in won])
+    write(out / "champions.json", [json.dumps(won, ensure_ascii=False, sort_keys=True, indent=1)])
     write(state / "runs.jsonl", [dump(h) for h in history])
     write(out / "live_schedule.json", [json.dumps(live, ensure_ascii=False, sort_keys=True, indent=2)])
     write(out / "health.json", [json.dumps(health, ensure_ascii=False, sort_keys=True, indent=2)])

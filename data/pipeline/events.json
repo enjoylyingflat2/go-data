@@ -1,4 +1,5 @@
 {
+  "wins": {"chunlan_cup": 2, "cn_changqi_cup": 2, "cn_daqishi": 1, "cn_guoshou": 2, "cn_tianyuan": 2, "cn_weifu_cup": 1, "ing_cup": 3, "jp_gosei": 3, "jp_honinbo": 3, "jp_judan": 3, "jp_kisei": 4, "jp_meijin": 4, "jp_nhk_cup": 1, "jp_oza": 3, "jp_tengen": 3, "jp_women_honinbo": 3, "jp_women_kisei": 2, "kr_gs_caltex_cup": 3, "kr_maxim_cup": 2, "kr_myungin": 2, "kr_supreme_player": 3, "kr_women_guksu": 2, "kr_women_kisei": 2, "kuksu_mountains_cup": 1, "lg_cup": 2, "mlily_cup": 3, "nanyang_cup": 2, "quzhou_lanke_cup": 2, "samsung_cup": 2, "senko_cup_world_women": 1, "shinhan_world_kiseon": 2, "tw_fast_championship": 2, "tw_gosei": 2, "tw_guoshou": 2, "tw_haifeng_cup": 2, "tw_jianqiao_women": 1, "tw_meijin": 4, "tw_qiwang": 3, "tw_ryusei": 2, "tw_tianyuan": 3, "tw_xinrenwang": 2, "tw_xuanle_cup": 3, "wu_qingyuan_cup": 2},
   "extra": {
     "jp_toryu": ["この道盃登龍戰", "B", "この道杯・登龍戦"],
     "jp_legend": ["Teikei 集團盃傳奇戰", "B", "テイケイグループ杯レジェンド戦"],
