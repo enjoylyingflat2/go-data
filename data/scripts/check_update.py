@@ -104,7 +104,7 @@ if __name__ == "__main__":
     old = prev("meta.json")
     crawl = json.loads((ROOT / "raw" / "goratings" / "crawl_state.json").read_text(encoding="utf-8"))
     h = OUT / "honors.json"
-    bad = problems(new, old, crawl, datetime.now(timezone.utc).date(),
+    bad = problems(new, old, crawl, date.today(),
                    titles(json.loads(h.read_text(encoding="utf-8")) if h.exists() else None), titles(prev("honors.json")), read(ROOT / "master/update_baseline.json"))
     bad += integrity(read(ROOT / "work/games.json"), read(ROOT / "work/players_raw.json"), read(MERGED, {}))
     published = read(OUT / "players.json")

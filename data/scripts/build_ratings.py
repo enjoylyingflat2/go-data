@@ -197,37 +197,41 @@ def score(preds):
 print(f"games {len(games)} (from {WARMUP}), black win rate {pB:.3f} -> colour adv {COLOR_ADV:+.3f}")
 
 # ---------- backtest ----------
-bt = []
-for K in (16, 24, 32):
-    bt.append({"model": f"Elo K={K}", **score(elo(games, K))})
-configs = []
-for init_r in (1350, 1400, 1450, 1500):
-    for init_rd in (200, 300):
-        _, p, _, _ = glicko2(games, tau=0.5, init_r=init_r, init_rd=init_rd)
-        sc = score(p)
-        configs.append((sc["log_loss"], init_r, init_rd, sc))
-        print(f"    sweep init_r={init_r} init_rd={init_rd} logloss={sc['log_loss']}")
-configs.sort()
-_, INIT_R, INIT_RD, sc_best = configs[0]
-default = next(c for c in configs if c[1] == 1500 and c[2] == 300)
-bt.append({"model": "Glicko-2 每週結算（起始 1500、誤差 300）", **default[3]})
-bt.append({"model": f"Glicko-2 每週結算（起始 {INIT_R}、誤差 {INIT_RD}）", **sc_best})
-_, p_nc, _, _ = glicko2(games, tau=0.5, init_r=INIT_R, init_rd=INIT_RD, color=False)
-bt.append({"model": "同上，但不考慮先後手", **score(p_nc)})
-gr = [(1 / (1 + 10 ** ((g[6] - g[5]) / 400)), 1 if g[3] == "B" else 0) for g in games if g[0] >= TEST_FROM and g[5] and g[6]]
+# Comparing models takes ten of the job's thirteen minutes and changes nothing in the ratings: done on the 1st of the month, by hand
+# (BACKTEST=1), or when no comparison exists yet. Otherwise the published one stays.
 exec((Path(__file__).parent / "rating_extras.py").read_text(encoding="utf-8"), globals())  # glicko2_ct, whr_rolling (advisor 12/14)
 # a common start value only shifts the scale (backtest identical for 1100/1300/1500), so fix it at 1500
 CT_INIT = 1500
-_, p_ct, _, _ = glicko2_ct(games, tau=0.35, init_r=CT_INIT, init_rd=350, min_rd=35, period="day")
-ct = [(score(p_ct)["log_loss"], CT_INIT, score(p_ct))]
-bt.append({"model": "Glicko-2 每日結算（誤差下限、連續時間修正）", "chosen": True, **ct[0][2]})
-if not os.environ.get("SKIP_WHR"):
-    _, p_whr = whr_rolling(games, w2=14.0, prior=1.2, init_r=1300, step_days=7)
-    bt.append({"model": "WHR 滾動式（每 7 天重新擬合，只用過去資料）", **score(p_whr)})
-bt.append({"model": "GoRatings 等級分（事後全歷史估計，僅供參考）", "hindsight": True, **score(gr)})
-tau_best = 0.5
-for b in bt:
-    print(f"  {b['model']:<44} n={b.get('n')} logloss={b.get('log_loss')} acc={b.get('accuracy')}")
+_old = SITE / "backtest.json"
+COMPARE = bool(os.environ.get("BACKTEST")) or TODAY.endswith("-01") or not _old.exists()
+bt = []
+if COMPARE:
+    for K in (16, 24, 32):
+        bt.append({"model": f"Elo K={K}", **score(elo(games, K))})
+    configs = []
+    for init_r in (1350, 1400, 1450, 1500):
+        for init_rd in (200, 300):
+            _, p, _, _ = glicko2(games, tau=0.5, init_r=init_r, init_rd=init_rd)
+            sc = score(p)
+            configs.append((sc["log_loss"], init_r, init_rd, sc))
+            print(f"    sweep init_r={init_r} init_rd={init_rd} logloss={sc['log_loss']}")
+    configs.sort()
+    _, INIT_R, INIT_RD, sc_best = configs[0]
+    default = next(c for c in configs if c[1] == 1500 and c[2] == 300)
+    bt.append({"model": "Glicko-2 每週結算（起始 1500、誤差 300）", **default[3]})
+    bt.append({"model": f"Glicko-2 每週結算（起始 {INIT_R}、誤差 {INIT_RD}）", **sc_best})
+    _, p_nc, _, _ = glicko2(games, tau=0.5, init_r=INIT_R, init_rd=INIT_RD, color=False)
+    bt.append({"model": "同上，但不考慮先後手", **score(p_nc)})
+    gr = [(1 / (1 + 10 ** ((g[6] - g[5]) / 400)), 1 if g[3] == "B" else 0) for g in games if g[0] >= TEST_FROM and g[5] and g[6]]
+    _, p_ct, _, _ = glicko2_ct(games, tau=0.35, init_r=CT_INIT, init_rd=350, min_rd=35, period="day")
+    ct = [(score(p_ct)["log_loss"], CT_INIT, score(p_ct))]
+    bt.append({"model": "Glicko-2 每日結算（誤差下限、連續時間修正）", "chosen": True, **ct[0][2]})
+    if not os.environ.get("SKIP_WHR"):
+        _, p_whr = whr_rolling(games, w2=14.0, prior=1.2, init_r=1300, step_days=7)
+        bt.append({"model": "WHR 滾動式（每 7 天重新擬合，只用過去資料）", **score(p_whr)})
+    bt.append({"model": "GoRatings 等級分（事後全歷史估計，僅供參考）", "hindsight": True, **score(gr)})
+    for b in bt:
+        print(f"  {b['model']:<44} n={b.get('n')} logloss={b.get('log_loss')} acc={b.get('accuracy')}")
 
 # ---------- final ratings with the chosen tau ----------
 rating, _, history, ledger = glicko2_ct(games, tau=0.35, init_r=CT_INIT, init_rd=350, min_rd=35, period="day", record=True)
@@ -589,8 +593,9 @@ recent = [g for g in reversed(games) if g[1] in top100 or g[2] in top100][:80]
     {"date": g[0], "b": g[1], "w": g[2], "winner": g[3], "kifu": g[4]} for g in recent], ensure_ascii=False))
 
 (SITE / "players.json").write_text(json.dumps(sorted(out_players, key=lambda x: (x["rank"] or 99999, -x["rating"])), ensure_ascii=False))
-(SITE / "backtest.json").write_text(json.dumps({"test_from": TEST_FROM, "results": bt, "chosen": f"Glicko-2 daily init {CT_INIT}",
-                                                "black_win_rate": round(pB, 4), "color_adv": round(COLOR_ADV, 4)}, ensure_ascii=False))
+if COMPARE:
+    (SITE / "backtest.json").write_text(json.dumps({"test_from": TEST_FROM, "results": bt, "chosen": f"Glicko-2 daily init {CT_INIT}",
+                                                    "black_win_rate": round(pB, 4), "color_adv": round(COLOR_ADV, 4)}, ensure_ascii=False))
 # daily archive for a future fair blind test vs GoRatings (advisor 12/14): both sites' ratings as of today
 ARCH = ROOT / "archive"   # D:\GO\data\archive
 ARCH.mkdir(parents=True, exist_ok=True)

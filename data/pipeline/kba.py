@@ -6,7 +6,7 @@ Korean time is one hour ahead of Taiwan. Events of the association's own league 
 import json
 import re
 import time
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import requests
@@ -103,6 +103,12 @@ def name(s):
     return re.sub(r"^[ㅇᄋ○]\s*", "", s).strip()
 
 
+def taipei(day, hh, mm):
+    """Korea is an hour ahead: half past midnight there is still the day before here."""
+    t = datetime(day.year, day.month, day.day, int(hh), int(mm)) - timedelta(hours=1)
+    return t.date(), t.strftime("%H:%M")
+
+
 def parse(page, today):
     table = [r for r in rows(page) if len(r) == 5 and re.fullmatch(r"\d{4}-\d\d-\d\d", r[0])]
     for day, title, winner, loser, how in table:
@@ -126,10 +132,12 @@ def parse(page, today):
         for hh, mm, title in re.findall(r"(\d\d):(\d\d):?\s*([^()\n]+?)\s*(?=\n|$)", text):
             event = event_of(title.strip())
             if event and event[0] in CONFIG["events"].values() and "리그" not in title:
-                yield dict(observation(day, event[0], event[2], edition=event[1], end=day), time=f"{int(hh) - 1:02d}:{mm}")
+                d, t = taipei(day, hh, mm)
+                yield dict(observation(d, event[0], event[2], edition=event[1], end=d), time=t)
         for hh, mm, title, a, b in re.findall(r"(\d\d):(\d\d):?\s*([^()<>]*?)\(([^():<>]+):([^():<>]+)\)", text):
             event = event_of(" ".join(title.split()))
             # team matches (league clubs, pairs) are not games between two players
             if not event or "리그" in title or "&" in a + b:
                 continue
-            yield dict(observation(day, event[0], event[2], name(a), name(b), edition=event[1]), time=f"{int(hh) - 1:02d}:{mm}")
+            d, t = taipei(day, hh, mm)
+            yield dict(observation(d, event[0], event[2], name(a), name(b), edition=event[1]), time=t)

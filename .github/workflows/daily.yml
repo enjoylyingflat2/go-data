@@ -12,6 +12,7 @@ on:
     paths: ["data/scripts/**", "data/master/merged_ids.json", "data/master/update_baseline.json", ".github/workflows/daily.yml"]
 permissions:
   contents: write
+env: { TZ: Asia/Taipei }   # every step means the same day by "today"
 jobs:
   due:      # outside the queue below: a slot with nothing to do must never push a waiting run out of the line
     runs-on: ubuntu-latest
@@ -116,7 +117,7 @@ jobs:
           git add -- "${files[@]}"
           git diff --cached --quiet -- "${files[@]}" || git commit -m "data: refresh schedules only" --only -- "${files[@]}"
           bash tools_push.sh
-          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; fi
+          if [ -n "$HOOK" ]; then curl -fsS --retry 6 --retry-all-errors --retry-delay 20 -X POST "$HOOK"; fi
       - name: Commit
         if: ${{ github.ref == 'refs/heads/main' }}
         run: |
@@ -131,7 +132,7 @@ jobs:
         env:
           HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
         if: ${{ github.ref == 'refs/heads/main' && env.HOOK != '' }}
-        run: curl -fsS -X POST "$HOOK"
+        run: curl -fsS --retry 6 --retry-all-errors --retry-delay 20 -X POST "$HOOK"
       - name: Report a serious schedule problem
         if: ${{ always() && steps.schedule.outputs.code == '2' }}
         run: |

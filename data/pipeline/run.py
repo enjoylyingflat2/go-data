@@ -298,14 +298,16 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
     summary = dict(at=at, status=status, sources=metrics, offline=bool(samples),
                    ratings_success=metrics["goratings"]["last_success"], schedule_success=schedule_success)
     finals = champions.remember(live["games"], load_lines(state / "finals.jsonl"))
-    won, doubt = champions.decide(finals, json.loads((HERE / "events.json").read_text(encoding="utf8"))["wins"],
-                                  load_lines(state / "champions.jsonl"), today)
+    won, doubt = champions.decide(finals, json.loads((HERE / "events.json").read_text(encoding="utf8"))["wins"], today)
     health = dict(**summary, unmatched=missing, conflicts=conflicts, overdue=overdue, finals=doubt)
+    # Half the games gone overnight is a broken run, whatever the single sources say: publish nothing and keep the last good files.
+    before = json.loads((out / "live_schedule.json").read_text(encoding="utf8")) if (out / "live_schedule.json").exists() else {}
+    if before.get("updated", "") >= (today - timedelta(days=3)).isoformat() and len(live["games"]) < len(before["games"]) / 2:
+        raise ValueError(f"only {len(live['games'])} games, {len(before['games'])} last time: not published")
     history.append(summary)
     persist_db(db, history, state)
     write(state / "observations.jsonl", [dump(saved[k]) for k in sorted(saved)])
     write(state / "finals.jsonl", [dump(g) for g in finals])
-    write(state / "champions.jsonl", [dump(t) for t in won])
     write(out / "champions.json", [json.dumps(won, ensure_ascii=False, sort_keys=True, indent=1)])
     write(state / "runs.jsonl", [dump(h) for h in history])
     write(out / "live_schedule.json", [json.dumps(live, ensure_ascii=False, sort_keys=True, indent=2)])

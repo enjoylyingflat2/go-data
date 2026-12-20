@@ -10,6 +10,7 @@ on:
     paths: ["data/pipeline/*", ".github/workflows/schedule.yml"]
 permissions:
   contents: write
+env: { TZ: Asia/Taipei }   # every step means the same day by "today"
 jobs:
   due:      # outside the queue below: a slot with nothing to do must never push a waiting run out of the line
     runs-on: ubuntu-latest
@@ -68,7 +69,7 @@ jobs:
           git add -- out/live_schedule.json out/health.json out/champions.json data/pipeline/state
           git diff --cached --quiet || git commit -m "data: schedule refresh $(date -u +%FT%H:%MZ)"
           bash tools_push.sh
-          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; fi
+          if [ -n "$HOOK" ]; then curl -fsS --retry 6 --retry-all-errors --retry-delay 20 -X POST "$HOOK"; fi
       - name: Report a serious schedule problem
         if: ${{ steps.schedule.outputs.code == '2' }}
         run: |
