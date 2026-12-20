@@ -2,7 +2,7 @@
 name: schedule
 on:
   schedule:
-    # GitHub starts these late and drops some. So: many slots, off the busy quarter hours, and the first step
+    # GitHub starts these late and drops some. So: many slots, off the busy quarter hours, and a run
     # stops at once when the last refresh is under two hours old. A dropped slot is made up 40 minutes later.
     - cron: "7,47 0-16 * * *"   # 08:07 to 00:47 Taiwan time
   workflow_dispatch: {}
@@ -10,18 +10,14 @@ on:
     paths: ["data/pipeline/*", ".github/workflows/schedule.yml"]
 permissions:
   contents: write
-concurrency:
-  group: data-${{ github.ref }}   # shared with daily.yml: never two writers at once
-  cancel-in-progress: false
 jobs:
-  schedule:
+  due:      # outside the queue below: a slot with nothing to do must never push a waiting run out of the line
     runs-on: ubuntu-latest
-    timeout-minutes: 40   # the Korean site makes us pause now and then (about ten minutes in all)
+    outputs: { go: "${{ steps.due.outputs.go }}" }
     steps:
       - uses: actions/checkout@v4
-        with: { ref: "${{ github.ref }}" }   # the branch as it is now, not as it was when this run was queued
-      - name: Is a refresh due?
-        id: due
+        with: { sparse-checkout: out/health.json, sparse-checkout-cone-mode: false }
+      - id: due
         shell: bash
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
@@ -33,14 +29,20 @@ jobs:
           print("go=" + ("yes" if go else "no"))
           open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Last refresh {age:.1f} hours ago: {'refreshing' if go else 'nothing to do yet'}\n")
           PY
+  schedule:
+    needs: due
+    if: ${{ needs.due.outputs.go == 'yes' }}
+    concurrency: { group: "data-${{ github.ref }}", cancel-in-progress: false }   # shared with daily.yml: never two writers at once
+    runs-on: ubuntu-latest
+    timeout-minutes: 40   # the Korean site makes us pause now and then (about ten minutes in all)
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref }}" }   # the branch as it is now, not as it was when this run was queued
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-        if: ${{ steps.due.outputs.go == 'yes' }}
       - run: pip install requests opencc-python-reimplemented
-        if: ${{ steps.due.outputs.go == 'yes' }}
       - name: Collect schedules
         id: schedule
-        if: ${{ steps.due.outputs.go == 'yes' }}
         shell: bash
         run: |
           code=0
@@ -56,7 +58,7 @@ jobs:
           PY
           echo "code=$code" >> "$GITHUB_OUTPUT"
       - name: Commit
-        if: ${{ github.ref == 'refs/heads/main' && steps.due.outputs.go == 'yes' }}
+        if: ${{ github.ref == 'refs/heads/main' }}
         env:
           HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
         shell: bash

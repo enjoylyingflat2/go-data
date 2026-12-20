@@ -5,17 +5,36 @@
 name: daily-data
 on:
   schedule:
-    - cron: "30 20 * * *"   # 04:30 Taiwan time every day
+    - cron: "30 20 * * *"   # 04:30 Taiwan time every day (GitHub usually starts it around 07:30)
+    - cron: "20 2,6 * * *"   # 10:20 and 14:20: only when the morning run was dropped or failed
   workflow_dispatch: {}
   push:                     # a changed pipeline is tried out at once; only main publishes
     paths: ["data/scripts/**", "data/master/merged_ids.json", "data/master/update_baseline.json", ".github/workflows/daily.yml"]
 permissions:
   contents: write
-concurrency:
-  group: data-${{ github.ref }}   # shared with schedule.yml: never two writers at once
-  cancel-in-progress: false
 jobs:
+  due:      # outside the queue below: a slot with nothing to do must never push a waiting run out of the line
+    runs-on: ubuntu-latest
+    outputs: { go: "${{ steps.due.outputs.go }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: out/health.json, sparse-checkout-cone-mode: false }
+      - id: due
+        shell: bash
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          from datetime import datetime, timezone
+          at = datetime.fromisoformat(json.load(open("out/health.json", encoding="utf8"))["ratings_success"])
+          age = (datetime.now(timezone.utc) - at).total_seconds() / 3600
+          go = os.environ["GITHUB_EVENT_NAME"] != "schedule" or age >= 12
+          print("go=" + ("yes" if go else "no"))
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"Last refresh {age:.1f} hours ago: {'refreshing' if go else 'nothing to do yet'}\n")
+          PY
   update:
+    needs: due
+    if: ${{ needs.due.outputs.go == 'yes' }}
+    concurrency: { group: "data-${{ github.ref }}", cancel-in-progress: false }   # shared with schedule.yml: never two writers at once
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
