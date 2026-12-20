@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-20T20:30:55+08:00",
+  "at": "2026-12-20T22:24:06+08:00",
   "conflicts": [],
   "finals": [],
   "offline": false,
   "overdue": [],
   "ratings_success": "2026-12-20T18:22:12+08:00",
-  "schedule_success": "2026-12-20T20:30:55+08:00",
+  "schedule_success": "2026-12-20T22:24:06+08:00",
   "sources": {
     "fox_monthly": {
       "age_days": -9,
@@ -14,7 +14,7 @@
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-20T20:30:55+08:00",
+      "last_success": "2026-12-20T22:24:06+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -34,7 +34,7 @@
         "ratio": 0.13043478260869565
       },
       "count": 23,
-      "last_success": "2026-12-20T20:30:55+08:00",
+      "last_success": "2026-12-20T22:24:06+08:00",
       "latest": "2026-12-21",
       "matched_events": 23,
       "matched_players": 43,
@@ -75,7 +75,7 @@
         "ratio": 0.0
       },
       "count": 26,
-      "last_success": "2026-12-20T20:30:55+08:00",
+      "last_success": "2026-12-20T22:24:06+08:00",
       "latest": "2026-12-18",
       "matched_events": 26,
       "matched_players": 52,
@@ -95,7 +95,7 @@
         "ratio": 0.06134969325153374
       },
       "count": 163,
-      "last_success": "2026-12-20T20:30:55+08:00",
+      "last_success": "2026-12-20T22:24:06+08:00",
       "latest": "2026-12-23",
       "matched_events": 163,
       "matched_players": 263,
@@ -117,7 +117,7 @@
         "ratio": 0.02181818181818182
       },
       "count": 275,
-      "last_success": "2026-12-20T20:30:55+08:00",
+      "last_success": "2026-12-20T22:24:06+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 512,
