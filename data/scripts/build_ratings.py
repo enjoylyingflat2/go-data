@@ -45,7 +45,8 @@ for g in games:
 names_zh = json.loads((WORK / "names_zh.json").read_text(encoding="utf-8")) if (WORK / "names_zh.json").exists() else {}
 
 REGION = {"cn": "CN", "jp": "JP", "kr": "KR", "tw": "TW"}
-region = lambda pid: REGION.get(praw.get(pid, {}).get("flag", ""), "OT")
+MOVED = {"2137": "KR"}     # association changed, the source keeps the old flag: 仲邑菫, Korea since March 2024
+region = lambda pid: MOVED.get(pid) or REGION.get(praw.get(pid, {}).get("flag", ""), "OT")
 
 
 def week_of(d):
