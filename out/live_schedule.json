@@ -6096,270 +6096,6 @@
       "winner": null
     },
     {
-      "black": "1132",
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "moves": null,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1132",
-          "name": "姜儒澤"
-        },
-        {
-          "id": "1313",
-          "name": "申真諝"
-        }
-      ],
-      "result": "W+",
-      "round": "32強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
-        },
-        {
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1132.html"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T07:54:02+08:00",
-      "white": "1313",
-      "winner": "1313"
-    },
-    {
-      "black": "1173",
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "moves": null,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1173",
-          "name": "安成浚"
-        },
-        {
-          "id": "2204",
-          "name": "福岡航太朗"
-        }
-      ],
-      "result": "B+",
-      "round": "32強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
-        },
-        {
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1173.html"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T07:54:02+08:00",
-      "white": "2204",
-      "winner": "1173"
-    },
-    {
-      "black": "1178",
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "moves": null,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1178",
-          "name": "李元榮"
-        },
-        {
-          "id": "340",
-          "name": "洪性志"
-        }
-      ],
-      "result": "B+",
-      "round": "32強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
-        },
-        {
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1178.html"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T07:54:02+08:00",
-      "white": "340",
-      "winner": "1178"
-    },
-    {
-      "black": "1223",
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "moves": null,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1223",
-          "name": "崔精"
-        },
-        {
-          "id": "1511",
-          "name": "丁浩"
-        }
-      ],
-      "result": "W+",
-      "round": "32強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
-        },
-        {
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1223.html"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T07:54:02+08:00",
-      "white": "1511",
-      "winner": "1511"
-    },
-    {
-      "black": "1346",
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "moves": null,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1346",
-          "name": "佐田篤史"
-        },
-        {
-          "id": "1298",
-          "name": "朴珉奎"
-        }
-      ],
-      "result": "W+",
-      "round": "32強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
-        },
-        {
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1346.html"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T07:54:02+08:00",
-      "white": "1298",
-      "winner": "1298"
-    },
-    {
-      "black": "1423",
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "moves": null,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1423",
-          "name": "李維清"
-        },
-        {
-          "id": "1399",
-          "name": "許嘉陽"
-        }
-      ],
-      "result": "W+",
-      "round": "32強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
-        },
-        {
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1423.html"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T07:54:02+08:00",
-      "white": "1399",
-      "winner": "1399"
-    },
-    {
       "black": null,
       "date": "2026-12-19",
       "edition": 2,
@@ -6407,7 +6143,7 @@
       "winner": "1746"
     },
     {
-      "black": "1114",
+      "black": null,
       "date": "2026-12-19",
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
@@ -6423,7 +6159,7 @@
           "name": "李元道"
         }
       ],
-      "result": "W+",
+      "result": "李元道 勝",
       "round": "32強",
       "sources": [
         {
@@ -6437,9 +6173,53 @@
           "url": "https://www.foxwq.com/news/listid/id/17039.html"
         },
         {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-20T15:24:29+08:00",
+      "white": null,
+      "winner": "1128"
+    },
+    {
+      "black": "1132",
+      "date": "2026-12-19",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 144,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1132",
+          "name": "姜儒澤"
+        },
+        {
+          "id": "1313",
+          "name": "申真諝"
+        }
+      ],
+      "result": "W+R",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17037.html"
+        },
+        {
           "fetched_at": "2026-12-20T07:54:02+08:00",
           "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1114.html"
+          "url": "https://www.goratings.org/en/players/1132.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
         },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
@@ -6451,7 +6231,286 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T15:24:29+08:00",
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1313",
+      "winner": "1313"
+    },
+    {
+      "black": "1173",
+      "date": "2026-12-19",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 207,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1173",
+          "name": "安成浚"
+        },
+        {
+          "id": "2204",
+          "name": "福岡航太朗"
+        }
+      ],
+      "result": "B+R",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17037.html"
+        },
+        {
+          "fetched_at": "2026-12-20T07:54:02+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1173.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "2204",
+      "winner": "1173"
+    },
+    {
+      "black": "1178",
+      "date": "2026-12-19",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 233,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1178",
+          "name": "李元榮"
+        },
+        {
+          "id": "340",
+          "name": "洪性志"
+        }
+      ],
+      "result": "B+3.5",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17037.html"
+        },
+        {
+          "fetched_at": "2026-12-20T07:54:02+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1178.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "340",
+      "winner": "1178"
+    },
+    {
+      "black": "1223",
+      "date": "2026-12-19",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 270,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1223",
+          "name": "崔精"
+        },
+        {
+          "id": "1511",
+          "name": "丁浩"
+        }
+      ],
+      "result": "W+R",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17037.html"
+        },
+        {
+          "fetched_at": "2026-12-20T07:54:02+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1223.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1511",
+      "winner": "1511"
+    },
+    {
+      "black": "1346",
+      "date": "2026-12-19",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 194,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1346",
+          "name": "佐田篤史"
+        },
+        {
+          "id": "1298",
+          "name": "朴珉奎"
+        }
+      ],
+      "result": "W+R",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17037.html"
+        },
+        {
+          "fetched_at": "2026-12-20T07:54:02+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1346.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1298",
+      "winner": "1298"
+    },
+    {
+      "black": "1423",
+      "date": "2026-12-19",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 156,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1423",
+          "name": "李維清"
+        },
+        {
+          "id": "1399",
+          "name": "許嘉陽"
+        }
+      ],
+      "result": "W+R",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17037.html"
+        },
+        {
+          "fetched_at": "2026-12-20T07:54:02+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1423.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1399",
+      "winner": "1399"
+    },
+    {
+      "black": "1114",
+      "date": "2026-12-19",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 194,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1114",
+          "name": "余正麒"
+        },
+        {
+          "id": "1128",
+          "name": "李元道"
+        }
+      ],
+      "result": "W+R",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-21T08:17:39+08:00",
       "white": "1128",
       "winner": "1128"
     },
@@ -6696,30 +6755,21 @@
       "event_id": "2026-world-kiseon-2",
       "moves": null,
       "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1178",
-          "name": "李元榮"
-        },
-        {
-          "id": "1193",
-          "name": "楊鼎新"
-        }
-      ],
+      "players": [],
       "result": null,
       "round": "16強",
       "sources": [
         {
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17039.html"
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
       "status": "scheduled",
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T15:24:29+08:00",
+      "updated": "2026-12-19T19:35:23+08:00",
       "white": null,
       "winner": null
     },
@@ -6730,30 +6780,21 @@
       "event_id": "2026-world-kiseon-2",
       "moves": null,
       "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1282",
-          "name": "李欽誠"
-        },
-        {
-          "id": "1511",
-          "name": "丁浩"
-        }
-      ],
+      "players": [],
       "result": null,
       "round": "16強",
       "sources": [
         {
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17039.html"
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
       "status": "scheduled",
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T15:24:29+08:00",
+      "updated": "2026-12-19T19:35:23+08:00",
       "white": null,
       "winner": null
     },
@@ -6763,6 +6804,144 @@
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
       "moves": null,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [],
+      "result": null,
+      "round": "16強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-19T19:35:23+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2026-12-20",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": null,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [],
+      "result": null,
+      "round": "16強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-19T19:35:23+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": "1193",
+      "date": "2026-12-20",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 286,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1193",
+          "name": "楊鼎新"
+        },
+        {
+          "id": "1178",
+          "name": "李元榮"
+        }
+      ],
+      "result": "W+R",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-20T15:24:29+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17039.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1193.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1178",
+      "winner": "1178"
+    },
+    {
+      "black": "1511",
+      "date": "2026-12-20",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 299,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1511",
+          "name": "丁浩"
+        },
+        {
+          "id": "1282",
+          "name": "李欽誠"
+        }
+      ],
+      "result": "B+3.5",
+      "round": "輪次待確認",
+      "sources": [
+        {
+          "fetched_at": "2026-12-20T15:24:29+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17039.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1511.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1282",
+      "winner": "1511"
+    },
+    {
+      "black": "1314",
+      "date": "2026-12-20",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 217,
       "name": "新韓銀行世界棋仙戰",
       "players": [
         {
@@ -6774,59 +6953,79 @@
           "name": "徐靖恩"
         }
       ],
-      "result": null,
-      "round": "16強",
+      "result": "B+R",
+      "round": "輪次待確認",
       "sources": [
         {
           "fetched_at": "2026-12-20T15:24:29+08:00",
           "source": "fox_news",
           "url": "https://www.foxwq.com/news/listid/id/17039.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1314.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T15:24:29+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "2077",
+      "winner": "1314"
     },
     {
-      "black": null,
+      "black": "313",
       "date": "2026-12-20",
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
-      "moves": null,
+      "moves": 320,
       "name": "新韓銀行世界棋仙戰",
       "players": [
         {
-          "id": "1399",
-          "name": "許嘉陽"
-        },
-        {
           "id": "313",
           "name": "姜東潤"
+        },
+        {
+          "id": "1399",
+          "name": "許嘉陽"
         }
       ],
-      "result": null,
-      "round": "16強",
+      "result": "B+0.5",
+      "round": "輪次待確認",
       "sources": [
         {
           "fetched_at": "2026-12-20T15:24:29+08:00",
           "source": "fox_news",
           "url": "https://www.foxwq.com/news/listid/id/17039.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/313.html"
+        },
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T15:24:29+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1399",
+      "winner": "313"
     },
     {
-      "black": null,
+      "black": "1682",
       "date": "2026-12-20",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -6842,59 +7041,69 @@
           "name": "表悠斗"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1682.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "2299",
+      "winner": "2299"
     },
     {
-      "black": null,
+      "black": "2372",
       "date": "2026-12-20",
       "edition": null,
       "event_id": "jp_shunei-unknown",
       "moves": null,
       "name": "Teikei 集團盃俊英戰",
       "players": [
-        {
-          "id": "1707",
-          "name": "大竹優"
-        },
         {
           "id": "2372",
           "name": "蕭鈺洋"
+        },
+        {
+          "id": "1707",
+          "name": "大竹優"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2372.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1707",
+      "winner": "1707"
     },
     {
-      "black": null,
+      "black": "1874",
       "date": "2026-12-20",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -6902,33 +7111,38 @@
       "name": "Teikei 集團盃俊英戰",
       "players": [
         {
-          "id": "1754",
-          "name": "上野愛咲美"
-        },
-        {
           "id": "1874",
           "name": "伊了"
+        },
+        {
+          "id": "1754",
+          "name": "上野愛咲美"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1874.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1754",
+      "winner": "1754"
     },
     {
-      "black": null,
+      "black": "1877",
       "date": "2026-12-20",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -6944,25 +7158,30 @@
           "name": "田中康湧"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1877.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "1943",
+      "winner": "1877"
     },
     {
-      "black": null,
+      "black": "1945",
       "date": "2026-12-20",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -6978,25 +7197,30 @@
           "name": "池本遼太"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1945.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "2198",
+      "winner": "2198"
     },
     {
-      "black": null,
+      "black": "2247",
       "date": "2026-12-20",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -7012,22 +7236,27 @@
           "name": "吉田透真"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2247.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-21T08:17:39+08:00",
+      "white": "2576",
+      "winner": "2247"
     },
     {
       "black": null,
@@ -11084,9 +11313,9 @@
       "winner": null
     }
   ],
-  "latest_result": "2026-12-19",
+  "latest_result": "2026-12-20",
   "start": "2026-12-07",
-  "updated": "2026-12-21T00:21:23+08:00",
+  "updated": "2026-12-21T08:17:39+08:00",
   "windows": [
     {
       "date": "2026-12-02",
