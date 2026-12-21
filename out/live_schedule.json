@@ -6159,7 +6159,7 @@
           "name": "李元道"
         }
       ],
-      "result": "李元道 勝",
+      "result": null,
       "round": "32強",
       "sources": [
         {
@@ -6168,23 +6168,18 @@
           "url": "https://www.foxwq.com/news/listid/id/17037.html"
         },
         {
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17039.html"
-        },
-        {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "finished",
+      "status": "scheduled",
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-20T15:24:29+08:00",
+      "updated": "2026-12-19T19:35:23+08:00",
       "white": null,
-      "winner": "1128"
+      "winner": null
     },
     {
       "black": "1132",
@@ -6501,6 +6496,11 @@
       "round": "輪次待確認",
       "sources": [
         {
+          "fetched_at": "2026-12-21T11:34:00+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17039.html"
+        },
+        {
           "fetched_at": "2026-12-21T08:17:39+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -6510,7 +6510,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-21T08:17:39+08:00",
+      "updated": "2026-12-21T11:34:00+08:00",
       "white": "1128",
       "winner": "1128"
     },
@@ -11315,7 +11315,7 @@
   ],
   "latest_result": "2026-12-20",
   "start": "2026-12-07",
-  "updated": "2026-12-21T08:17:39+08:00",
+  "updated": "2026-12-21T11:34:00+08:00",
   "windows": [
     {
       "date": "2026-12-02",
