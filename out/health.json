@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T10:57:17+08:00",
+  "at": "2026-12-22T12:45:46+08:00",
   "conflicts": [
     {
       "claims": [
@@ -15,271 +15,48 @@
           "winner": null
         },
         {
-          "black": "1132",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "R",
-          "moves": 144,
+          "black": null,
+          "fetched_at": "2026-12-21T11:34:00+08:00",
+          "margin": null,
+          "moves": null,
           "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1313"
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "nihonkiin",
-          "time": null,
-          "url": "https://www.nihonkiin.or.jp/match/2week.html",
-          "winner": null
-        },
-        {
-          "black": "1132",
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1132.html",
-          "winner": "1313"
-        }
-      ],
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 144,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "姜儒澤",
-        "申真諝"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
           "source": "fox_news",
           "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17037.html",
-          "winner": null
+          "url": "https://www.foxwq.com/news/listid/id/17039.html",
+          "winner": "1128"
         },
         {
-          "black": "1173",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "R",
-          "moves": 207,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1173"
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "nihonkiin",
-          "time": null,
-          "url": "https://www.nihonkiin.or.jp/match/2week.html",
-          "winner": null
-        },
-        {
-          "black": "1173",
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1173.html",
-          "winner": "1173"
-        }
-      ],
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 207,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "安成浚",
-        "福岡航太朗"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17037.html",
-          "winner": null
-        },
-        {
-          "black": "1178",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "3.5",
-          "moves": 233,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1178"
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "nihonkiin",
-          "time": null,
-          "url": "https://www.nihonkiin.or.jp/match/2week.html",
-          "winner": null
-        },
-        {
-          "black": "1178",
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1178.html",
-          "winner": "1178"
-        }
-      ],
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 233,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "李元榮",
-        "洪性志"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17037.html",
-          "winner": null
-        },
-        {
-          "black": "1223",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "R",
-          "moves": 270,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1511"
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "nihonkiin",
-          "time": null,
-          "url": "https://www.nihonkiin.or.jp/match/2week.html",
-          "winner": null
-        },
-        {
-          "black": "1223",
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1223.html",
-          "winner": "1511"
-        }
-      ],
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 270,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "崔精",
-        "丁浩"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17037.html",
-          "winner": null
-        },
-        {
-          "black": "1346",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
+          "black": "1114",
+          "fetched_at": "2026-12-22T12:45:46+08:00",
           "margin": "R",
           "moves": 194,
-          "round": "本賽",
+          "round": "32強",
           "source": "kba",
           "time": null,
           "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1298"
+          "winner": "1128"
+        },
+        {
+          "black": null,
+          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "margin": null,
+          "moves": null,
+          "round": "32強",
+          "source": "cyberoro",
+          "time": "13:00",
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040",
+          "winner": null
+        },
+        {
+          "black": null,
+          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "margin": null,
+          "moves": null,
+          "round": "32強",
+          "source": "cyberoro",
+          "time": "13:00",
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042",
+          "winner": null
         },
         {
           "black": null,
@@ -293,15 +70,15 @@
           "winner": null
         },
         {
-          "black": "1346",
+          "black": "1114",
           "fetched_at": "2026-12-20T07:54:02+08:00",
           "margin": null,
           "moves": null,
           "round": null,
           "source": "goratings",
           "time": null,
-          "url": "https://www.goratings.org/en/players/1346.html",
-          "winner": "1298"
+          "url": "https://www.goratings.org/en/players/1114.html",
+          "winner": "1128"
         }
       ],
       "date": "2026-12-19",
@@ -313,526 +90,44 @@
       "moves": 194,
       "name": "新韓銀行世界棋仙戰",
       "players": [
-        "朴珉奎",
-        "佐田篤史"
+        "余正麒",
+        "李元道"
       ],
       "round": "輪次待確認",
       "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17037.html",
-          "winner": null
-        },
-        {
-          "black": "1423",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "R",
-          "moves": 156,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1399"
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "nihonkiin",
-          "time": null,
-          "url": "https://www.nihonkiin.or.jp/match/2week.html",
-          "winner": null
-        },
-        {
-          "black": "1423",
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1423.html",
-          "winner": "1399"
-        }
-      ],
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 156,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "許嘉陽",
-        "李維清"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "16強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": null
-        },
-        {
-          "black": "1193",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "R",
-          "moves": 286,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1178"
-        },
-        {
-          "black": "1193",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1193.html",
-          "winner": "1178"
-        }
-      ],
-      "date": "2026-12-20",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 286,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "李元榮",
-        "楊鼎新"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "16強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": null
-        },
-        {
-          "black": "1511",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "3.5",
-          "moves": 299,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1511"
-        },
-        {
-          "black": "1511",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1511.html",
-          "winner": "1511"
-        }
-      ],
-      "date": "2026-12-20",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 299,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "李欽誠",
-        "丁浩"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "16強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": null
-        },
-        {
-          "black": "1314",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "R",
-          "moves": 217,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1314"
-        },
-        {
-          "black": "1314",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1314.html",
-          "winner": "1314"
-        }
-      ],
-      "date": "2026-12-20",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 217,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "申旻埈",
-        "徐靖恩"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "16強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": null
-        },
-        {
-          "black": "313",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": "0.5",
-          "moves": 320,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "313"
-        },
-        {
-          "black": "313",
-          "fetched_at": "2026-12-21T08:17:39+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/313.html",
-          "winner": "313"
-        }
-      ],
-      "date": "2026-12-20",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 320,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "許嘉陽",
-        "姜東潤"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "16強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": null
-        },
-        {
-          "black": "1135",
-          "fetched_at": "2026-12-22T08:37:39+08:00",
-          "margin": "R",
-          "moves": 246,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1128"
-        },
-        {
-          "black": "1135",
-          "fetched_at": "2026-12-22T10:50:26+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1135.html",
-          "winner": "1128"
-        }
-      ],
-      "date": "2026-12-21",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 246,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "李元道",
-        "黨毅飛"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "16強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": null
-        },
-        {
-          "black": "1173",
-          "fetched_at": "2026-12-22T08:37:39+08:00",
-          "margin": "R",
-          "moves": 176,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1313"
-        },
-        {
-          "black": "1173",
-          "fetched_at": "2026-12-22T10:50:26+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1173.html",
-          "winner": "1313"
-        }
-      ],
-      "date": "2026-12-21",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 176,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "安成浚",
-        "申真諝"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "16強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": null
-        },
-        {
-          "black": "1540",
-          "fetched_at": "2026-12-22T08:37:39+08:00",
-          "margin": "R",
-          "moves": 212,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1298"
-        },
-        {
-          "black": "1540",
-          "fetched_at": "2026-12-22T10:50:26+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1540.html",
-          "winner": "1298"
-        }
-      ],
-      "date": "2026-12-21",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 212,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "朴珉奎",
-        "芝野虎丸"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
-      "tournament": "shinhan_world_kiseon"
-    },
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-20T15:24:29+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "16強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": null
-        },
-        {
-          "black": "1746",
-          "fetched_at": "2026-12-22T08:37:39+08:00",
-          "margin": "R",
-          "moves": 160,
-          "round": "本賽",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1364"
-        },
-        {
-          "black": "1746",
-          "fetched_at": "2026-12-22T10:50:26+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1746.html",
-          "winner": "1364"
-        }
-      ],
-      "date": "2026-12-21",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 160,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "金明訓",
-        "王星昊"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": null,
+      "time": "13:00",
       "tournament": "shinhan_world_kiseon"
     }
   ],
   "finals": [],
   "offline": false,
-  "overdue": [
-    {
-      "count": 1,
-      "date": "2026-12-19",
-      "event_id": "2026-world-kiseon-2",
-      "name": "新韓銀行世界棋仙戰",
-      "round": "32強",
-      "severe": false
-    },
-    {
-      "count": 4,
-      "date": "2026-12-20",
-      "event_id": "2026-world-kiseon-2",
-      "name": "新韓銀行世界棋仙戰",
-      "round": "16強",
-      "severe": false
-    }
-  ],
+  "overdue": [],
   "ratings_success": "2026-12-22T10:50:26+08:00",
   "schedule_success": "2026-12-21T08:17:39+08:00",
   "sources": {
+    "cyberoro": {
+      "age_days": 0,
+      "baseline": {
+        "count": 40,
+        "ratio": 0.05
+      },
+      "count": 40,
+      "last_success": "2026-12-22T12:45:46+08:00",
+      "latest": "2026-12-22",
+      "matched_events": 40,
+      "matched_players": 78,
+      "player_names": 80,
+      "problems": [
+        "2 筆棋手或賽事名稱待確認。",
+        "2026-12-19 余正麒、李元道 的紀錄不一致。"
+      ],
+      "progress": "2026-12-22",
+      "severe": false,
+      "since_failure": null,
+      "stale_days": 7,
+      "status": "warning",
+      "unmatched": 2
+    },
     "fox_monthly": {
       "age_days": -7,
       "baseline": {
@@ -840,7 +135,7 @@
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-22T10:57:17+08:00",
+      "last_success": "2026-12-22T12:45:46+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -860,27 +155,14 @@
         "ratio": 0.125
       },
       "count": 24,
-      "last_success": "2026-12-22T10:57:17+08:00",
+      "last_success": "2026-12-22T12:45:46+08:00",
       "latest": "2026-12-21",
       "matched_events": 24,
       "matched_players": 45,
       "player_names": 48,
       "problems": [
         "3 筆棋手或賽事名稱待確認。",
-        "2026-12-19 姜儒澤、申真諝 的紀錄不一致。",
-        "2026-12-19 安成浚、福岡航太朗 的紀錄不一致。",
-        "2026-12-19 李元榮、洪性志 的紀錄不一致。",
-        "2026-12-19 崔精、丁浩 的紀錄不一致。",
-        "2026-12-19 朴珉奎、佐田篤史 的紀錄不一致。",
-        "2026-12-19 許嘉陽、李維清 的紀錄不一致。",
-        "2026-12-20 李元榮、楊鼎新 的紀錄不一致。",
-        "2026-12-20 李欽誠、丁浩 的紀錄不一致。",
-        "2026-12-20 申旻埈、徐靖恩 的紀錄不一致。",
-        "2026-12-20 許嘉陽、姜東潤 的紀錄不一致。",
-        "2026-12-21 李元道、黨毅飛 的紀錄不一致。",
-        "2026-12-21 安成浚、申真諝 的紀錄不一致。",
-        "2026-12-21 朴珉奎、芝野虎丸 的紀錄不一致。",
-        "2026-12-21 金明訓、王星昊 的紀錄不一致。"
+        "2026-12-19 余正麒、李元道 的紀錄不一致。"
       ],
       "progress": "2026-12-21",
       "severe": false,
@@ -891,12 +173,12 @@
     },
     "goratings": {
       "age_days": 1,
-      "ambiguous": 1,
+      "ambiguous": 0,
       "baseline": {
         "count": 204604,
         "ratio": 0.0
       },
-      "checked": 175,
+      "checked": 176,
       "count": 204604,
       "last_success": "2026-12-22T10:50:26+08:00",
       "latest": "2026-12-21",
@@ -930,7 +212,8 @@
         "2026-12-21 李元道、黨毅飛 的紀錄不一致。",
         "2026-12-21 安成浚、申真諝 的紀錄不一致。",
         "2026-12-21 朴珉奎、芝野虎丸 的紀錄不一致。",
-        "2026-12-21 金明訓、王星昊 的紀錄不一致。"
+        "2026-12-21 金明訓、王星昊 的紀錄不一致。",
+        "2026-12-19 余正麒、李元道 的紀錄不一致。"
       ],
       "progress": "2026-12-21",
       "severe": false,
@@ -940,27 +223,27 @@
       "unmatched": 0
     },
     "haifong": {
-      "age_days": 4,
+      "age_days": 0,
       "baseline": {
         "count": 26,
         "ratio": 0.0
       },
-      "count": 26,
+      "count": 43,
       "last_success": "2026-12-21T08:17:39+08:00",
-      "latest": "2026-12-18",
+      "latest": "2026-12-22",
       "matched_events": 18,
-      "matched_players": 52,
-      "player_names": 52,
+      "matched_players": 86,
+      "player_names": 86,
       "problems": [
         "無法確認的比例比上次增加超過 20 個百分點。",
-        "8 筆棋手或賽事名稱待確認。"
+        "25 筆棋手或賽事名稱待確認。"
       ],
-      "progress": "2026-12-18",
+      "progress": "2026-12-22",
       "severe": false,
       "since_failure": null,
       "stale_days": 14,
       "status": "warning",
-      "unmatched": 8
+      "unmatched": 25
     },
     "kba": {
       "age_days": 1,
@@ -969,27 +252,14 @@
         "ratio": 0.05128205128205128
       },
       "count": 156,
-      "last_success": "2026-12-22T10:57:17+08:00",
+      "last_success": "2026-12-22T12:45:46+08:00",
       "latest": "2026-12-23",
       "matched_events": 156,
       "matched_players": 251,
       "player_names": 260,
       "problems": [
         "8 筆棋手或賽事名稱待確認。",
-        "2026-12-19 姜儒澤、申真諝 的紀錄不一致。",
-        "2026-12-19 安成浚、福岡航太朗 的紀錄不一致。",
-        "2026-12-19 李元榮、洪性志 的紀錄不一致。",
-        "2026-12-19 崔精、丁浩 的紀錄不一致。",
-        "2026-12-19 朴珉奎、佐田篤史 的紀錄不一致。",
-        "2026-12-19 許嘉陽、李維清 的紀錄不一致。",
-        "2026-12-20 李元榮、楊鼎新 的紀錄不一致。",
-        "2026-12-20 李欽誠、丁浩 的紀錄不一致。",
-        "2026-12-20 申旻埈、徐靖恩 的紀錄不一致。",
-        "2026-12-20 許嘉陽、姜東潤 的紀錄不一致。",
-        "2026-12-21 李元道、黨毅飛 的紀錄不一致。",
-        "2026-12-21 安成浚、申真諝 的紀錄不一致。",
-        "2026-12-21 朴珉奎、芝野虎丸 的紀錄不一致。",
-        "2026-12-21 金明訓、王星昊 的紀錄不一致。"
+        "2026-12-19 余正麒、李元道 的紀錄不一致。"
       ],
       "progress": "2026-12-21",
       "severe": false,
@@ -1005,19 +275,14 @@
         "ratio": 0.02181818181818182
       },
       "count": 275,
-      "last_success": "2026-12-22T10:57:17+08:00",
+      "last_success": "2026-12-22T12:45:46+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 512,
       "player_names": 518,
       "problems": [
         "6 筆棋手或賽事名稱待確認。",
-        "2026-12-19 姜儒澤、申真諝 的紀錄不一致。",
-        "2026-12-19 安成浚、福岡航太朗 的紀錄不一致。",
-        "2026-12-19 李元榮、洪性志 的紀錄不一致。",
-        "2026-12-19 崔精、丁浩 的紀錄不一致。",
-        "2026-12-19 朴珉奎、佐田篤史 的紀錄不一致。",
-        "2026-12-19 許嘉陽、李維清 的紀錄不一致。"
+        "2026-12-19 余正麒、李元道 的紀錄不一致。"
       ],
       "progress": "2026-12-17",
       "severe": false,
@@ -1125,6 +390,24 @@
     {
       "candidates": [],
       "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "player",
+      "name": "하꾸윈안",
+      "source": "cyberoro",
+      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "player",
+      "name": "하꾸윈안",
+      "source": "cyberoro",
+      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
       "fetched_at": "2026-12-19T19:35:23+08:00",
       "kind": "player",
       "name": "何瓊英",
@@ -1143,11 +426,164 @@
     {
       "candidates": [],
       "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
       "fetched_at": "2026-12-19T19:35:23+08:00",
       "kind": "player",
       "name": "何瓊英",
       "source": "nihonkiin",
       "url": "https://www.nihonkiin.or.jp/match/2week.html"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-20",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-20",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-20",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-20",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-21",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-21",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-21",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-21",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-22",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-22",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "event",
+      "name": "世界棋仙戰16強賽",
+      "source": "haifong",
+      "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
     },
     {
       "candidates": [],
