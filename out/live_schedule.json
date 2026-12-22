@@ -8387,9 +8387,9 @@
       "round": "八強",
       "sources": [
         {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "fetched_at": "2026-12-22T22:34:16+08:00",
           "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533048"
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533049"
         },
         {
           "fetched_at": "2026-12-22T14:35:23+08:00",
@@ -8399,9 +8399,9 @@
       ],
       "status": "finished",
       "tier": "S",
-      "time": "09:00",
+      "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T14:35:23+08:00",
+      "updated": "2026-12-22T22:34:16+08:00",
       "white": "1128",
       "winner": "1128"
     },
@@ -8426,9 +8426,9 @@
       "round": "八強",
       "sources": [
         {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "fetched_at": "2026-12-22T22:34:16+08:00",
           "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533048"
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533049"
         },
         {
           "fetched_at": "2026-12-22T14:35:23+08:00",
@@ -8438,52 +8438,52 @@
       ],
       "status": "finished",
       "tier": "S",
-      "time": "09:00",
+      "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T14:35:23+08:00",
+      "updated": "2026-12-22T22:34:16+08:00",
       "white": "1178",
       "winner": "1178"
     },
     {
-      "black": null,
+      "black": "1314",
       "date": "2026-12-22",
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
-      "moves": null,
+      "moves": 315,
       "name": "新韓銀行世界棋仙戰",
       "players": [
         {
-          "id": "1298",
-          "name": "朴珉奎"
-        },
-        {
           "id": "1314",
           "name": "申旻埈"
+        },
+        {
+          "id": "1298",
+          "name": "朴珉奎"
         }
       ],
-      "result": null,
+      "result": "B+1.5",
       "round": "八強",
       "sources": [
         {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "fetched_at": "2026-12-22T22:34:16+08:00",
           "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533048"
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533049"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "S",
-      "time": "13:00",
+      "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T12:45:46+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-22T22:34:16+08:00",
+      "white": "1298",
+      "winner": "1314"
     },
     {
-      "black": null,
+      "black": "1313",
       "date": "2026-12-22",
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
-      "moves": null,
+      "moves": 195,
       "name": "新韓銀行世界棋仙戰",
       "players": [
         {
@@ -8495,22 +8495,22 @@
           "name": "姜東潤"
         }
       ],
-      "result": null,
+      "result": "B+R",
       "round": "八強",
       "sources": [
         {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "fetched_at": "2026-12-22T22:34:16+08:00",
           "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533048"
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533049"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "S",
-      "time": "13:00",
+      "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T12:45:46+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-22T22:34:16+08:00",
+      "white": "313",
+      "winner": "1313"
     },
     {
       "black": null,
@@ -11356,7 +11356,7 @@
   ],
   "latest_result": "2026-12-22",
   "start": "2026-12-08",
-  "updated": "2026-12-22T20:36:16+08:00",
+  "updated": "2026-12-22T22:34:16+08:00",
   "windows": [
     {
       "date": "2026-12-02",
