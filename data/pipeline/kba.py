@@ -84,7 +84,7 @@ def event_of(title):
 
 def round_name(s):
     s = re.sub(r"\(최종국\)", "", s).strip()
-    if m := re.match(r"(\d+)(?:-\d+)?강", s):
+    if m := re.match(r"(?:본선\s*)?(\d+)(?:-\d+)?강", s):   # "본선 16강" is the last 16, not just "main draw"
         return {"4": "準決賽", "8": "八強"}.get(m[1], m[1] + "強")
     if m := re.match(r"결승\s*(?:\d번기)?\s*(?:제?(\d)국)?", s):
         return "決賽" + (f"第 {m[1]} 局" if m[1] else "")
@@ -103,6 +103,15 @@ def name(s):
     return re.sub(r"^[ㅇᄋ○]\s*", "", s).strip()
 
 
+def score(how):
+    """"286수 백불계승" -> (seat of black when the winner sits first, margin, moves)"""
+    color = re.search(r"(흑|백)", how)
+    points = re.search(r"(\d+(?:\.\d+)?)집\s*승", how)
+    margin = "R" if re.search(r"불계\s*승", how) else "T" if "시간승" in how else "F" if "기권승" in how else points[1] if points else ""
+    moves = re.match(r"(\d+)수", how)
+    return None if not color else int(color[1] == "백"), margin, int(moves[1]) if moves else None
+
+
 def taipei(day, hh, mm):
     """Korea is an hour ahead: half past midnight there is still the day before here."""
     t = datetime(day.year, day.month, day.day, int(hh), int(mm)) - timedelta(hours=1)
@@ -115,12 +124,9 @@ def parse(page, today):
         event = event_of(title)
         if not event or re.search(r"&|\(아마", winner + loser):   # pairs and amateurs have no page on the site
             continue
-        color = re.search(r"(흑|백)", how)
-        points = re.search(r"(\d+(?:\.\d+)?)집승", how)
-        margin = "R" if "불계승" in how else "T" if "시간승" in how else "F" if "기권승" in how else points[1] if points else ""
-        moves = re.match(r"(\d+)수", how)
+        black, margin, moves = score(how)
         yield dict(observation(date.fromisoformat(day), event[0], event[2], name(winner), name(loser), winner=0, edition=event[1],
-                               black=None if not color else int(color[1] == "백"), margin=margin), moves=int(moves[1]) if moves else None)
+                               black=black, margin=margin), moves=moves)
     if table:
         return
     year, month = re.search(r'class="year">(\d{4})년', page), re.search(r'class="on"[^>]*>\s*(?:<button[^>]*>)?\s*(\d+)월', page)

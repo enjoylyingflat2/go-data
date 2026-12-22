@@ -102,9 +102,9 @@ def reconcile(db, reg, rows, ratings, today):
     by_pair = defaultdict(set)
     windows, issues, conflicts = [], [], []
     resolved = []
-    anchors = defaultdict(Counter)
+    anchors = defaultdict(lambda: defaultdict(set))
     opponents = defaultdict(set)
-    often = Counter()
+    often = defaultdict(set)
     for row in current(rows, reg):
         tid, pair, missing = reg.resolve(row)
         ref, origin = reference(db, row)
@@ -126,16 +126,17 @@ def reconcile(db, reg, rows, ratings, today):
             continue
         base.update(_eid=eid, _stage=stage, _time=row.get("time"), _moves=row.get("moves"), _source=row["source"])
         if all(pair):
-            often[row["source"], eid, row["date"], tuple(sorted(pair))] += 1
+            # one source may tell a game more than once (the pairing, then the result, then a summary): only a different round or length is another game
+            often[row["source"], eid, row["date"], tuple(sorted(pair)), row["winner"] is None].add((stage, row.get("moves")))
         for i, pid in enumerate(pair):
             if pid:
                 anchor = eid, row["date"], stage, pid
-                anchors[anchor][row["source"]] += 1
+                anchors[anchor][row["source"]].add(player_name(row["pair"][1-i]))
                 if pair[1-i]:
                     opponents[anchor].add(pair[1-i])
         resolved.append((row, pair, ref, origin, base))
 
-    twice = {k[1:] for k, n in often.items() if n > 1}
+    twice = {k[1:4] for k, told in often.items() if len(told) > 1}
     unknown = defaultdict(list)
     for row, pair, ref, origin, base in resolved:
         eid, day, stage = base["_eid"], row["date"], base["round"]
@@ -146,7 +147,7 @@ def reconcile(db, reg, rows, ratings, today):
                 if pid:
                     continue
                 raw = player_name(row["pair"][i]) or "待確認"
-                tag = known if known and max(counts.values()) == 1 else raw
+                tag = known if known and max(map(len, counts.values())) == 1 else raw
                 candidates = opponents[eid, day, stage, known]
                 if known and tag == known and len(candidates) == 1:
                     token = next(iter(candidates))
@@ -162,7 +163,10 @@ def reconcile(db, reg, rows, ratings, today):
         groups[key].append((ref, origin, facts(row, pair), base))
 
     def display(p):
-        return reg.players[p] if p in reg.players else "／".join(unknown[p])
+        if p in reg.players:
+            return reg.players[p]
+        readable = [n for n in unknown[p] if not re.search("[가-힣]", n)]   # a Korean spelling only when there is no other
+        return "／".join(readable or unknown[p])
 
     def confirmed(p):
         return p if p in reg.players else None

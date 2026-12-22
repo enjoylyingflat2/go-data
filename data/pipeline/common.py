@@ -39,7 +39,12 @@ class Reader:
                     "User-Agent": "Mozilla/5.0 (compatible; go-schedule-bot/1.0)"
                 })
                 response.raise_for_status()
-                self.cache[key] = response.content.decode("utf-8-sig")
+                try:
+                    self.cache[key] = response.content.decode("utf-8-sig")
+                except UnicodeDecodeError:
+                    if "cyberoro" not in url:
+                        raise
+                    self.cache[key] = response.content.decode("cp949", "replace")   # the one source not in UTF-8
                 return self.cache[key]
             except requests.RequestException:
                 if attempt == 2:

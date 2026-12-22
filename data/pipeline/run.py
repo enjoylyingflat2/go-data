@@ -7,6 +7,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import champions
+import cyberoro
 import fox_monthly
 import fox_news
 import goratings
@@ -17,8 +18,9 @@ from common import Reader
 from merge import current, key_for, reconcile
 from registry import HERE, ROOT, Registry, dump, player_name
 
-SOURCES = {"nihonkiin": nihonkiin, "haifong": haifong, "fox_monthly": fox_monthly, "fox_news": fox_news, "kba": kba}
-LIMITS = {"kba": 7, "nihonkiin": 8, "haifong": 14, "fox_monthly": 7, "fox_news": 10, "goratings": 5}
+SOURCES = {"nihonkiin": nihonkiin, "haifong": haifong, "fox_monthly": fox_monthly, "fox_news": fox_news, "kba": kba, "cyberoro": cyberoro}
+QUIET = {"cyberoro"}   # reads reports of big matches: a week without one is no fault
+LIMITS = {"cyberoro": 7, "kba": 7, "nihonkiin": 8, "haifong": 14, "fox_monthly": 7, "fox_news": 10, "goratings": 5}
 TAIPEI = timezone(timedelta(hours=8))
 
 
@@ -56,13 +58,15 @@ def assess(source, today, at, previous, count, latest, unmatched, problems, prog
     last = previous.get("last_success")
     ratio = unmatched / max(count, 1)
     base = previous.get("baseline", {})
-    if not count:
+    if source in QUIET and not problems:   # the site was read; how many lists it carries this week says nothing
+        progress, base = today.isoformat(), {"count": 0, "ratio": 1}
+    elif not count:
         problems.append("本次沒有讀到資料，保留上次紀錄。")
     if count and count < base.get("count", 0) * 0.5:
         problems.append(f"筆數從 {base['count']} 降到 {count}，不到上次的一半。")
     if count and ratio > base.get("ratio", ratio) + 0.2:
         problems.append("無法確認的比例比上次增加超過 20 個百分點。")
-    if latest and previous.get("latest") and latest < previous["latest"]:
+    if source not in QUIET and latest and previous.get("latest") and latest < previous["latest"]:
         problems.append("最新日期比上次早，請確認來源是否還在更新。")
     latest = max(latest or "", previous.get("latest") or "") or None
     if not problems:
@@ -74,7 +78,7 @@ def assess(source, today, at, previous, count, latest, unmatched, problems, prog
         problems.append(f"資料已超過 {limit} 天沒有新進度。")
     if unmatched:
         problems.append(f"{unmatched} 筆棋手或賽事名稱待確認。")
-    since_failure = None if count else previous.get("since_failure") or at
+    since_failure = None if count or last == at else previous.get("since_failure") or at
     failed_days = (today - date.fromisoformat(since_failure[:10])).days if since_failure else 0
     stale = (age is not None and age > limit) or failed_days > limit
     severe = (source == "nihonkiin" and (not count or stale)) or (age is not None and age > 2 * limit) or failed_days > limit
@@ -82,7 +86,7 @@ def assess(source, today, at, previous, count, latest, unmatched, problems, prog
         problems.append("已超過預定更新時間。")
     return dict(count=count, latest=latest, last_success=last, unmatched=unmatched, problems=problems,
                 age_days=age, progress=progress, since_failure=since_failure,
-                stale_days=limit, status="stale" if stale else "error" if not count else "warning" if problems else "ok",
+                stale_days=limit, status="stale" if stale else "error" if not count and last != at else "warning" if problems else "ok",
                 baseline=base, severe=bool(severe))
 
 
@@ -209,14 +213,35 @@ def run(samples=None, at=None, state=HERE / "state", out=ROOT / "out", intraday=
             if r["source"] != "goratings" and all(r["pair"]):
                 tid, ids, _ = reg.resolve(r)
                 if tid:
-                    games.setdefault(key(r, ids), reg.event_info(tid, r)[3])
-        for r in rows:
-            if not r.get("told"):
-                yield r
+                    games.setdefault(key(r, ids), (reg.event_info(tid, r)[3], tid))
+        scored = set()
+        for r in sorted(rows, key=lambda r: r["winner"] is None):   # results first: they replace the pairing in the same batch
+            if r.get("back"):
+                r = dated(r, games, key)
+                if not r:
+                    continue
+                scored.add(key(r, reg.resolve(r)[1]))
+            elif r.get("told"):
+                known = games.get(key(r, reg.resolve(r)[1]))
+                if not known:
+                    continue
+                r = dict({k: v for k, v in r.items() if k != "told"}, round=known[0])
+            elif r["source"] in QUIET and r["winner"] is None and key(r, reg.resolve(r)[1]) in scored:
                 continue
-            stage = games.get(key(r, reg.resolve(r)[1]))
-            if stage is not None:
-                yield dict({k: v for k, v in r.items() if k != "told"}, round=stage)
+            yield r
+
+    def dated(r, games, key):
+        """A result from a list without dates: the day of the game both are known to play in that event, up to `back` days before the report."""
+        tid, ids, _ = reg.resolve(r)
+        told = date.fromisoformat(r["date"])
+        row = {k: v for k, v in r.items() if k not in ("told", "back", "today")}
+        for n in range(r["back"] + 1):
+            on = dict(row, date=(told - timedelta(days=n)).isoformat())
+            known = games.get(key(on, ids))
+            if known and known[1] == tid:
+                return on
+        # nobody announced the game: it is of the day only when the report says so and both players are known for sure
+        return row if r["today"] and tid and all(ids) else None
 
     for source, adapter in SOURCES.items():
         rows, problems = collect(adapter, reader, today)
