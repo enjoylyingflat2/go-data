@@ -6255,6 +6255,70 @@
       "winner": "1399"
     },
     {
+      "black": "1114",
+      "date": "2026-12-19",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": 194,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1114",
+          "name": "余正麒"
+        },
+        {
+          "id": "1128",
+          "name": "李元道"
+        }
+      ],
+      "result": "W+R",
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "source": "cyberoro",
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
+        },
+        {
+          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "source": "cyberoro",
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17037.html"
+        },
+        {
+          "fetched_at": "2026-12-20T15:24:29+08:00",
+          "source": "fox_news",
+          "url": "https://www.foxwq.com/news/listid/id/17039.html"
+        },
+        {
+          "fetched_at": "2026-12-20T07:54:02+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1114.html"
+        },
+        {
+          "fetched_at": "2026-12-22T12:45:46+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        },
+        {
+          "fetched_at": "2026-12-19T19:35:23+08:00",
+          "source": "nihonkiin",
+          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+        }
+      ],
+      "status": "finished",
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-22T12:45:46+08:00",
+      "white": "1128",
+      "winner": "1128"
+    },
+    {
       "black": "1173",
       "date": "2026-12-19",
       "edition": 2,
@@ -6429,70 +6493,6 @@
       "updated": "2026-12-22T12:45:46+08:00",
       "white": null,
       "winner": "1746"
-    },
-    {
-      "black": "1114",
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "moves": 194,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        {
-          "id": "1114",
-          "name": "余正麒"
-        },
-        {
-          "id": "1128",
-          "name": "李元道"
-        }
-      ],
-      "result": "W+R",
-      "round": "輪次待確認",
-      "sources": [
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
-        },
-        {
-          "fetched_at": "2026-12-21T11:34:00+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17039.html"
-        },
-        {
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1114.html"
-        },
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": "13:00",
-      "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T12:45:46+08:00",
-      "white": "1128",
-      "winner": "1128"
     },
     {
       "black": "1707",
@@ -8367,72 +8367,82 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "1364",
       "date": "2026-12-22",
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
-      "moves": null,
+      "moves": 224,
       "name": "新韓銀行世界棋仙戰",
       "players": [
-        {
-          "id": "1128",
-          "name": "李元道"
-        },
         {
           "id": "1364",
           "name": "金明訓"
+        },
+        {
+          "id": "1128",
+          "name": "李元道"
         }
       ],
-      "result": null,
+      "result": "W+R",
       "round": "八強",
       "sources": [
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
           "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533048"
+        },
+        {
+          "fetched_at": "2026-12-22T14:35:23+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "S",
       "time": "09:00",
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T12:45:46+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-22T14:35:23+08:00",
+      "white": "1128",
+      "winner": "1128"
     },
     {
-      "black": null,
+      "black": "1511",
       "date": "2026-12-22",
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
-      "moves": null,
+      "moves": 308,
       "name": "新韓銀行世界棋仙戰",
       "players": [
         {
-          "id": "1178",
-          "name": "李元榮"
-        },
-        {
           "id": "1511",
           "name": "丁浩"
+        },
+        {
+          "id": "1178",
+          "name": "李元榮"
         }
       ],
-      "result": null,
+      "result": "W+R",
       "round": "八強",
       "sources": [
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
           "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533048"
+        },
+        {
+          "fetched_at": "2026-12-22T14:35:23+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "S",
       "time": "09:00",
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T12:45:46+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-22T14:35:23+08:00",
+      "white": "1178",
+      "winner": "1178"
     },
     {
       "black": null,
@@ -11344,9 +11354,9 @@
       "winner": null
     }
   ],
-  "latest_result": "2026-12-21",
+  "latest_result": "2026-12-22",
   "start": "2026-12-08",
-  "updated": "2026-12-22T12:45:46+08:00",
+  "updated": "2026-12-22T14:35:23+08:00",
   "windows": [
     {
       "date": "2026-12-02",

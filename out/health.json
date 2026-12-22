@@ -1,104 +1,6 @@
 {
-  "at": "2026-12-22T12:45:46+08:00",
-  "conflicts": [
-    {
-      "claims": [
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17037.html",
-          "winner": null
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-21T11:34:00+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "本賽",
-          "source": "fox_news",
-          "time": null,
-          "url": "https://www.foxwq.com/news/listid/id/17039.html",
-          "winner": "1128"
-        },
-        {
-          "black": "1114",
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "margin": "R",
-          "moves": 194,
-          "round": "32強",
-          "source": "kba",
-          "time": null,
-          "url": "https://www.baduk.or.kr/record/diary.asp",
-          "winner": "1128"
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "cyberoro",
-          "time": "13:00",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040",
-          "winner": null
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "cyberoro",
-          "time": "13:00",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042",
-          "winner": null
-        },
-        {
-          "black": null,
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "margin": null,
-          "moves": null,
-          "round": "32強",
-          "source": "nihonkiin",
-          "time": null,
-          "url": "https://www.nihonkiin.or.jp/match/2week.html",
-          "winner": null
-        },
-        {
-          "black": "1114",
-          "fetched_at": "2026-12-20T07:54:02+08:00",
-          "margin": null,
-          "moves": null,
-          "round": null,
-          "source": "goratings",
-          "time": null,
-          "url": "https://www.goratings.org/en/players/1114.html",
-          "winner": "1128"
-        }
-      ],
-      "date": "2026-12-19",
-      "edition": 2,
-      "event_id": "2026-world-kiseon-2",
-      "fields": [
-        "round"
-      ],
-      "moves": 194,
-      "name": "新韓銀行世界棋仙戰",
-      "players": [
-        "余正麒",
-        "李元道"
-      ],
-      "round": "輪次待確認",
-      "tier": "S",
-      "time": "13:00",
-      "tournament": "shinhan_world_kiseon"
-    }
-  ],
+  "at": "2026-12-22T14:35:23+08:00",
+  "conflicts": [],
   "finals": [],
   "offline": false,
   "overdue": [],
@@ -111,22 +13,22 @@
         "count": 40,
         "ratio": 0.05
       },
-      "count": 40,
+      "count": 0,
       "last_success": "2026-12-22T12:45:46+08:00",
       "latest": "2026-12-22",
-      "matched_events": 40,
-      "matched_players": 78,
-      "player_names": 80,
+      "matched_events": 0,
+      "matched_players": 0,
+      "player_names": 0,
       "problems": [
-        "2 筆棋手或賽事名稱待確認。",
-        "2026-12-19 余正麒、李元道 的紀錄不一致。"
+        "未能讀取來源網頁，請檢查網站是否可開啟。",
+        "本次沒有讀到資料，保留上次紀錄。"
       ],
       "progress": "2026-12-22",
       "severe": false,
-      "since_failure": null,
+      "since_failure": "2026-12-22T14:35:23+08:00",
       "stale_days": 7,
-      "status": "warning",
-      "unmatched": 2
+      "status": "error",
+      "unmatched": 0
     },
     "fox_monthly": {
       "age_days": -7,
@@ -135,7 +37,7 @@
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-22T12:45:46+08:00",
+      "last_success": "2026-12-22T14:35:23+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -155,14 +57,13 @@
         "ratio": 0.125
       },
       "count": 24,
-      "last_success": "2026-12-22T12:45:46+08:00",
+      "last_success": "2026-12-22T14:35:23+08:00",
       "latest": "2026-12-21",
       "matched_events": 24,
       "matched_players": 45,
       "player_names": 48,
       "problems": [
-        "3 筆棋手或賽事名稱待確認。",
-        "2026-12-19 余正麒、李元道 的紀錄不一致。"
+        "3 筆棋手或賽事名稱待確認。"
       ],
       "progress": "2026-12-21",
       "severe": false,
@@ -246,27 +147,26 @@
       "unmatched": 25
     },
     "kba": {
-      "age_days": 1,
+      "age_days": 0,
       "baseline": {
-        "count": 156,
-        "ratio": 0.05128205128205128
+        "count": 125,
+        "ratio": 0.024
       },
-      "count": 156,
-      "last_success": "2026-12-22T12:45:46+08:00",
+      "count": 125,
+      "last_success": "2026-12-22T14:35:23+08:00",
       "latest": "2026-12-23",
-      "matched_events": 156,
-      "matched_players": 251,
-      "player_names": 260,
+      "matched_events": 125,
+      "matched_players": 194,
+      "player_names": 198,
       "problems": [
-        "8 筆棋手或賽事名稱待確認。",
-        "2026-12-19 余正麒、李元道 的紀錄不一致。"
+        "3 筆棋手或賽事名稱待確認。"
       ],
-      "progress": "2026-12-21",
+      "progress": "2026-12-22",
       "severe": false,
       "since_failure": null,
       "stale_days": 7,
       "status": "warning",
-      "unmatched": 8
+      "unmatched": 3
     },
     "nihonkiin": {
       "age_days": 5,
@@ -275,14 +175,13 @@
         "ratio": 0.02181818181818182
       },
       "count": 275,
-      "last_success": "2026-12-22T12:45:46+08:00",
+      "last_success": "2026-12-22T14:35:23+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 512,
       "player_names": 518,
       "problems": [
-        "6 筆棋手或賽事名稱待確認。",
-        "2026-12-19 余正麒、李元道 的紀錄不一致。"
+        "6 筆棋手或賽事名稱待確認。"
       ],
       "progress": "2026-12-17",
       "severe": false,
@@ -294,6 +193,24 @@
   },
   "status": "warning",
   "unmatched": [
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "player",
+      "name": "하꾸윈안",
+      "source": "cyberoro",
+      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "player",
+      "name": "하꾸윈안",
+      "source": "cyberoro",
+      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
+    },
     {
       "candidates": [],
       "date": "2026-12-17",
@@ -386,24 +303,6 @@
       "name": "世界棋仙戰16強賽",
       "source": "haifong",
       "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
-    },
-    {
-      "candidates": [],
-      "date": "2026-12-19",
-      "fetched_at": "2026-12-22T12:45:46+08:00",
-      "kind": "player",
-      "name": "하꾸윈안",
-      "source": "cyberoro",
-      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-    },
-    {
-      "candidates": [],
-      "date": "2026-12-19",
-      "fetched_at": "2026-12-22T12:45:46+08:00",
-      "kind": "player",
-      "name": "하꾸윈안",
-      "source": "cyberoro",
-      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
     },
     {
       "candidates": [],
