@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T22:34:16+08:00",
+  "at": "2026-12-23T00:27:04+08:00",
   "conflicts": [],
   "finals": [],
   "offline": false,
@@ -8,35 +8,36 @@
   "schedule_success": "2026-12-21T08:17:39+08:00",
   "sources": {
     "cyberoro": {
-      "age_days": 0,
+      "age_days": 1,
       "baseline": {
         "count": 40,
         "ratio": 0.05
       },
-      "count": 40,
+      "count": 0,
       "last_success": "2026-12-22T22:34:16+08:00",
       "latest": "2026-12-22",
-      "matched_events": 40,
-      "matched_players": 78,
-      "player_names": 80,
+      "matched_events": 0,
+      "matched_players": 0,
+      "player_names": 0,
       "problems": [
-        "2 筆棋手或賽事名稱待確認。"
+        "未能讀取來源網頁，請檢查網站是否可開啟。",
+        "本次沒有讀到資料，保留上次紀錄。"
       ],
       "progress": "2026-12-22",
       "severe": false,
-      "since_failure": null,
+      "since_failure": "2026-12-23T00:27:04+08:00",
       "stale_days": 7,
-      "status": "warning",
-      "unmatched": 2
+      "status": "error",
+      "unmatched": 0
     },
     "fox_monthly": {
-      "age_days": -7,
+      "age_days": -6,
       "baseline": {
         "count": 9,
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-22T22:34:16+08:00",
+      "last_success": "2026-12-23T00:27:04+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -50,13 +51,13 @@
       "unmatched": 0
     },
     "fox_news": {
-      "age_days": 1,
+      "age_days": 2,
       "baseline": {
         "count": 23,
         "ratio": 0.13043478260869565
       },
       "count": 23,
-      "last_success": "2026-12-22T22:34:16+08:00",
+      "last_success": "2026-12-23T00:27:04+08:00",
       "latest": "2026-12-21",
       "matched_events": 23,
       "matched_players": 43,
@@ -72,7 +73,7 @@
       "unmatched": 3
     },
     "goratings": {
-      "age_days": 1,
+      "age_days": 2,
       "ambiguous": 0,
       "baseline": {
         "count": 204604,
@@ -123,7 +124,7 @@
       "unmatched": 0
     },
     "haifong": {
-      "age_days": 0,
+      "age_days": 1,
       "baseline": {
         "count": 26,
         "ratio": 0.0
@@ -146,13 +147,13 @@
       "unmatched": 25
     },
     "kba": {
-      "age_days": 0,
+      "age_days": 1,
       "baseline": {
         "count": 125,
         "ratio": 0.024
       },
       "count": 125,
-      "last_success": "2026-12-22T22:34:16+08:00",
+      "last_success": "2026-12-23T00:27:04+08:00",
       "latest": "2026-12-23",
       "matched_events": 125,
       "matched_players": 194,
@@ -168,13 +169,13 @@
       "unmatched": 3
     },
     "nihonkiin": {
-      "age_days": 5,
+      "age_days": 6,
       "baseline": {
         "count": 275,
         "ratio": 0.02181818181818182
       },
       "count": 275,
-      "last_success": "2026-12-22T22:34:16+08:00",
+      "last_success": "2026-12-23T00:27:04+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 512,
@@ -192,6 +193,24 @@
   },
   "status": "warning",
   "unmatched": [
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "player",
+      "name": "하꾸윈안",
+      "source": "cyberoro",
+      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "player",
+      "name": "하꾸윈안",
+      "source": "cyberoro",
+      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
+    },
     {
       "candidates": [],
       "date": "2026-12-17",
@@ -284,24 +303,6 @@
       "name": "世界棋仙戰16強賽",
       "source": "haifong",
       "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
-    },
-    {
-      "candidates": [],
-      "date": "2026-12-19",
-      "fetched_at": "2026-12-22T12:45:46+08:00",
-      "kind": "player",
-      "name": "하꾸윈안",
-      "source": "cyberoro",
-      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-    },
-    {
-      "candidates": [],
-      "date": "2026-12-19",
-      "fetched_at": "2026-12-22T12:45:46+08:00",
-      "kind": "player",
-      "name": "하꾸윈안",
-      "source": "cyberoro",
-      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
     },
     {
       "candidates": [],
