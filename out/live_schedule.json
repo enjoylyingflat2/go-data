@@ -7267,6 +7267,11 @@
           "url": "https://www.foxwq.com/news/listid/id/17039.html"
         },
         {
+          "fetched_at": "2026-12-22T10:50:26+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1135.html"
+        },
+        {
           "fetched_at": "2026-12-22T08:37:39+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -7276,7 +7281,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T08:37:39+08:00",
+      "updated": "2026-12-22T10:50:26+08:00",
       "white": "1128",
       "winner": "1128"
     },
@@ -7306,6 +7311,11 @@
           "url": "https://www.foxwq.com/news/listid/id/17039.html"
         },
         {
+          "fetched_at": "2026-12-22T10:50:26+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1173.html"
+        },
+        {
           "fetched_at": "2026-12-22T08:37:39+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -7315,7 +7325,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T08:37:39+08:00",
+      "updated": "2026-12-22T10:50:26+08:00",
       "white": "1313",
       "winner": "1313"
     },
@@ -7345,6 +7355,11 @@
           "url": "https://www.foxwq.com/news/listid/id/17039.html"
         },
         {
+          "fetched_at": "2026-12-22T10:50:26+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1540.html"
+        },
+        {
           "fetched_at": "2026-12-22T08:37:39+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -7354,7 +7369,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T08:37:39+08:00",
+      "updated": "2026-12-22T10:50:26+08:00",
       "white": "1298",
       "winner": "1298"
     },
@@ -7384,6 +7399,11 @@
           "url": "https://www.foxwq.com/news/listid/id/17039.html"
         },
         {
+          "fetched_at": "2026-12-22T10:50:26+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1746.html"
+        },
+        {
           "fetched_at": "2026-12-22T08:37:39+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -7393,12 +7413,12 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-22T08:37:39+08:00",
+      "updated": "2026-12-22T10:50:26+08:00",
       "white": "1364",
       "winner": "1364"
     },
     {
-      "black": null,
+      "black": "1004",
       "date": "2026-12-21",
       "edition": 52,
       "event_id": "2026-gosei-52",
@@ -7414,22 +7434,27 @@
           "name": "本木克彌"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "本賽第 1 輪",
       "sources": [
+        {
+          "fetched_at": "2026-12-22T10:50:26+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1004.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_gosei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-22T10:50:26+08:00",
+      "white": "1269",
+      "winner": "1269"
     },
     {
       "black": null,
@@ -7772,7 +7797,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "355",
       "date": "2026-12-21",
       "edition": null,
       "event_id": "jp_kisei-unknown",
@@ -7780,30 +7805,35 @@
       "name": "日本棋聖戰",
       "players": [
         {
-          "id": "2146",
-          "name": "上野梨紗"
-        },
-        {
           "id": "355",
           "name": "井口豊秀"
+        },
+        {
+          "id": "2146",
+          "name": "上野梨紗"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "預選（FT）",
       "sources": [
+        {
+          "fetched_at": "2026-12-22T10:50:26+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/355.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-22T10:50:26+08:00",
+      "white": "2146",
+      "winner": "2146"
     },
     {
       "black": null,
@@ -8171,7 +8201,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "2419",
       "date": "2026-12-21",
       "edition": null,
       "event_id": "jp_senko-unknown",
@@ -8179,30 +8209,35 @@
       "name": "日本扇興盃女流最強戰",
       "players": [
         {
-          "id": "1827",
-          "name": "茂呂有紗"
-        },
-        {
           "id": "2419",
           "name": "柳原咲輝"
+        },
+        {
+          "id": "1827",
+          "name": "茂呂有紗"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "預選",
       "sources": [
+        {
+          "fetched_at": "2026-12-22T10:50:26+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2419.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_senko",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-22T10:50:26+08:00",
+      "white": "1827",
+      "winner": "2419"
     },
     {
       "black": null,
@@ -11318,7 +11353,7 @@
   ],
   "latest_result": "2026-12-21",
   "start": "2026-12-08",
-  "updated": "2026-12-22T08:37:39+08:00",
+  "updated": "2026-12-22T10:50:26+08:00",
   "windows": [
     {
       "date": "2026-12-02",
