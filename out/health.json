@@ -1,34 +1,33 @@
 {
-  "at": "2026-12-23T00:27:04+08:00",
+  "at": "2026-12-23T09:07:20+08:00",
   "conflicts": [],
   "finals": [],
   "offline": false,
   "overdue": [],
-  "ratings_success": "2026-12-22T10:50:26+08:00",
+  "ratings_success": "2026-12-23T09:07:20+08:00",
   "schedule_success": "2026-12-21T08:17:39+08:00",
   "sources": {
     "cyberoro": {
-      "age_days": 1,
+      "age_days": 0,
       "baseline": {
         "count": 40,
         "ratio": 0.05
       },
-      "count": 0,
-      "last_success": "2026-12-22T22:34:16+08:00",
+      "count": 40,
+      "last_success": "2026-12-23T09:07:20+08:00",
       "latest": "2026-12-22",
-      "matched_events": 0,
-      "matched_players": 0,
-      "player_names": 0,
+      "matched_events": 40,
+      "matched_players": 78,
+      "player_names": 80,
       "problems": [
-        "未能讀取來源網頁，請檢查網站是否可開啟。",
-        "本次沒有讀到資料，保留上次紀錄。"
+        "2 筆棋手或賽事名稱待確認。"
       ],
-      "progress": "2026-12-22",
+      "progress": "2026-12-23",
       "severe": false,
-      "since_failure": "2026-12-23T00:27:04+08:00",
+      "since_failure": null,
       "stale_days": 7,
-      "status": "error",
-      "unmatched": 0
+      "status": "warning",
+      "unmatched": 2
     },
     "fox_monthly": {
       "age_days": -6,
@@ -37,7 +36,7 @@
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-23T00:27:04+08:00",
+      "last_success": "2026-12-23T09:07:20+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -57,7 +56,7 @@
         "ratio": 0.13043478260869565
       },
       "count": 23,
-      "last_success": "2026-12-23T00:27:04+08:00",
+      "last_success": "2026-12-23T09:07:20+08:00",
       "latest": "2026-12-21",
       "matched_events": 23,
       "matched_players": 43,
@@ -73,54 +72,22 @@
       "unmatched": 3
     },
     "goratings": {
-      "age_days": 2,
+      "age_days": 1,
       "ambiguous": 0,
       "baseline": {
-        "count": 204604,
+        "count": 204621,
         "ratio": 0.0
       },
-      "checked": 176,
-      "count": 204604,
-      "last_success": "2026-12-22T10:50:26+08:00",
-      "latest": "2026-12-21",
-      "problems": [
-        "有 1 筆同日重複交手，無法判定是哪一盤。",
-        "2026-12-19 姜儒澤、申真諝 的紀錄不一致。",
-        "2026-12-19 安成浚、福岡航太朗 的紀錄不一致。",
-        "2026-12-19 李元榮、洪性志 的紀錄不一致。",
-        "2026-12-19 崔精、丁浩 的紀錄不一致。",
-        "2026-12-19 朴珉奎、佐田篤史 的紀錄不一致。",
-        "2026-12-19 許嘉陽、李維清 的紀錄不一致。",
-        "2026-12-20 李元榮、楊鼎新 的紀錄不一致。",
-        "2026-12-20 李欽誠、丁浩 的紀錄不一致。",
-        "2026-12-20 申旻埈、徐靖恩 的紀錄不一致。",
-        "2026-12-20 許嘉陽、姜東潤 的紀錄不一致。",
-        "2026-12-21 李元道、黨毅飛 的紀錄不一致。",
-        "2026-12-21 安成浚、申真諝 的紀錄不一致。",
-        "2026-12-21 朴珉奎、芝野虎丸 的紀錄不一致。",
-        "2026-12-21 金明訓、王星昊 的紀錄不一致。",
-        "有 1 筆同日重複交手，無法判定是哪一盤。",
-        "2026-12-19 姜儒澤、申真諝 的紀錄不一致。",
-        "2026-12-19 安成浚、福岡航太朗 的紀錄不一致。",
-        "2026-12-19 李元榮、洪性志 的紀錄不一致。",
-        "2026-12-19 崔精、丁浩 的紀錄不一致。",
-        "2026-12-19 朴珉奎、佐田篤史 的紀錄不一致。",
-        "2026-12-19 許嘉陽、李維清 的紀錄不一致。",
-        "2026-12-20 李元榮、楊鼎新 的紀錄不一致。",
-        "2026-12-20 李欽誠、丁浩 的紀錄不一致。",
-        "2026-12-20 申旻埈、徐靖恩 的紀錄不一致。",
-        "2026-12-20 許嘉陽、姜東潤 的紀錄不一致。",
-        "2026-12-21 李元道、黨毅飛 的紀錄不一致。",
-        "2026-12-21 安成浚、申真諝 的紀錄不一致。",
-        "2026-12-21 朴珉奎、芝野虎丸 的紀錄不一致。",
-        "2026-12-21 金明訓、王星昊 的紀錄不一致。",
-        "2026-12-19 余正麒、李元道 的紀錄不一致。"
-      ],
-      "progress": "2026-12-21",
+      "checked": 191,
+      "count": 204621,
+      "last_success": "2026-12-23T09:07:20+08:00",
+      "latest": "2026-12-22",
+      "problems": [],
+      "progress": "2026-12-22",
       "severe": false,
       "since_failure": null,
       "stale_days": 5,
-      "status": "warning",
+      "status": "ok",
       "unmatched": 0
     },
     "haifong": {
@@ -149,15 +116,15 @@
     "kba": {
       "age_days": 1,
       "baseline": {
-        "count": 125,
-        "ratio": 0.024
+        "count": 127,
+        "ratio": 0.023622047244094488
       },
-      "count": 125,
-      "last_success": "2026-12-23T00:27:04+08:00",
+      "count": 127,
+      "last_success": "2026-12-23T09:07:20+08:00",
       "latest": "2026-12-23",
-      "matched_events": 125,
-      "matched_players": 194,
-      "player_names": 198,
+      "matched_events": 127,
+      "matched_players": 198,
+      "player_names": 202,
       "problems": [
         "3 筆棋手或賽事名稱待確認。"
       ],
@@ -175,7 +142,7 @@
         "ratio": 0.02181818181818182
       },
       "count": 275,
-      "last_success": "2026-12-23T00:27:04+08:00",
+      "last_success": "2026-12-23T09:07:20+08:00",
       "latest": "2026-12-24",
       "matched_events": 275,
       "matched_players": 512,
@@ -193,24 +160,6 @@
   },
   "status": "warning",
   "unmatched": [
-    {
-      "candidates": [],
-      "date": "2026-12-19",
-      "fetched_at": "2026-12-22T12:45:46+08:00",
-      "kind": "player",
-      "name": "하꾸윈안",
-      "source": "cyberoro",
-      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-    },
-    {
-      "candidates": [],
-      "date": "2026-12-19",
-      "fetched_at": "2026-12-22T12:45:46+08:00",
-      "kind": "player",
-      "name": "하꾸윈안",
-      "source": "cyberoro",
-      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
-    },
     {
       "candidates": [],
       "date": "2026-12-17",
@@ -303,6 +252,24 @@
       "name": "世界棋仙戰16強賽",
       "source": "haifong",
       "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "player",
+      "name": "하꾸윈안",
+      "source": "cyberoro",
+      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-22T12:45:46+08:00",
+      "kind": "player",
+      "name": "하꾸윈안",
+      "source": "cyberoro",
+      "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
     },
     {
       "candidates": [],
