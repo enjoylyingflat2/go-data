@@ -8724,54 +8724,72 @@
       "winner": "1945"
     },
     {
-      "black": null,
+      "black": "1313",
       "date": "2026-12-23",
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
-      "moves": null,
+      "moves": 223,
       "name": "新韓銀行世界棋仙戰",
-      "players": [],
-      "result": null,
+      "players": [
+        {
+          "id": "1313",
+          "name": "申真諝"
+        },
+        {
+          "id": "1128",
+          "name": "李元道"
+        }
+      ],
+      "result": "B+R",
       "round": "準決賽",
       "sources": [
         {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+          "fetched_at": "2026-12-23T17:26:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-23T17:26:39+08:00",
+      "white": "1128",
+      "winner": "1313"
     },
     {
-      "black": null,
+      "black": "1178",
       "date": "2026-12-23",
       "edition": 2,
       "event_id": "2026-world-kiseon-2",
-      "moves": null,
+      "moves": 250,
       "name": "新韓銀行世界棋仙戰",
-      "players": [],
-      "result": null,
+      "players": [
+        {
+          "id": "1178",
+          "name": "李元榮"
+        },
+        {
+          "id": "1314",
+          "name": "申旻埈"
+        }
+      ],
+      "result": "W+R",
       "round": "準決賽",
       "sources": [
         {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
+          "fetched_at": "2026-12-23T17:26:39+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-23T17:26:39+08:00",
+      "white": "1314",
+      "winner": "1314"
     },
     {
       "black": null,
@@ -11361,9 +11379,9 @@
       "winner": null
     }
   ],
-  "latest_result": "2026-12-22",
+  "latest_result": "2026-12-23",
   "start": "2026-12-09",
-  "updated": "2026-12-23T15:30:04+08:00",
+  "updated": "2026-12-23T17:26:39+08:00",
   "windows": [
     {
       "date": "2026-12-02",
