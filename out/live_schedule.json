@@ -1,211 +1,6 @@
 {
-  "end": "2027-02-21",
+  "end": "2027-02-22",
   "games": [
-    {
-      "black": "1195",
-      "date": "2026-12-09",
-      "edition": 16,
-      "event_id": "2026-chunlan-cup-16",
-      "moves": 188,
-      "name": "春蘭盃世界圍棋錦標賽",
-      "players": [
-        {
-          "id": "1195",
-          "name": "柯潔"
-        },
-        {
-          "id": "1511",
-          "name": "丁浩"
-        }
-      ],
-      "result": "W+R",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-20T01:05:33+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1195.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": null,
-      "tournament": "chunlan_cup",
-      "updated": "2026-12-20T01:05:33+08:00",
-      "white": "1511",
-      "winner": "1511"
-    },
-    {
-      "black": "1275",
-      "date": "2026-12-09",
-      "edition": 16,
-      "event_id": "2026-chunlan-cup-16",
-      "moves": 270,
-      "name": "春蘭盃世界圍棋錦標賽",
-      "players": [
-        {
-          "id": "1275",
-          "name": "范胤"
-        },
-        {
-          "id": "1282",
-          "name": "李欽誠"
-        }
-      ],
-      "result": "W+R",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-20T01:05:33+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1275.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": null,
-      "tournament": "chunlan_cup",
-      "updated": "2026-12-20T01:05:33+08:00",
-      "white": "1282",
-      "winner": "1282"
-    },
-    {
-      "black": "1779",
-      "date": "2026-12-09",
-      "edition": 16,
-      "event_id": "2026-chunlan-cup-16",
-      "moves": 192,
-      "name": "春蘭盃世界圍棋錦標賽",
-      "players": [
-        {
-          "id": "1779",
-          "name": "屠曉宇"
-        },
-        {
-          "id": "1313",
-          "name": "申真諝"
-        }
-      ],
-      "result": "W+R",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1779.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        },
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": "10:30",
-      "tournament": "chunlan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1313",
-      "winner": "1313"
-    },
-    {
-      "black": "1746",
-      "date": "2026-12-09",
-      "edition": 16,
-      "event_id": "2026-chunlan-cup-16",
-      "moves": 151,
-      "name": "春蘭盃世界圍棋錦標賽",
-      "players": [
-        {
-          "id": "1746",
-          "name": "王星昊"
-        },
-        {
-          "id": "1314",
-          "name": "申旻埈"
-        }
-      ],
-      "result": "B+R",
-      "round": "八強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1746.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        },
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "S",
-      "time": "10:30",
-      "tournament": "chunlan_cup",
-      "updated": "2026-12-19T21:06:31+08:00",
-      "white": "1314",
-      "winner": "1746"
-    },
-    {
-      "black": "1225",
-      "date": "2026-12-09",
-      "edition": 9,
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "moves": 163,
-      "name": "吳清源盃世界女子圍棋賽",
-      "players": [
-        {
-          "id": "1225",
-          "name": "於之瑩"
-        },
-        {
-          "id": "1646",
-          "name": "周泓余"
-        }
-      ],
-      "result": "B+R",
-      "round": "決賽第 2 局",
-      "sources": [
-        {
-          "fetched_at": "2026-12-20T01:05:33+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1225.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "A+",
-      "time": null,
-      "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-20T01:05:33+08:00",
-      "white": "1646",
-      "winner": "1225"
-    },
     {
       "black": "1646",
       "date": "2026-12-10",
@@ -8744,6 +8539,11 @@
       "round": "準決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-24T08:36:39+08:00",
+          "source": "cyberoro",
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533052"
+        },
+        {
           "fetched_at": "2026-12-23T17:26:39+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -8753,7 +8553,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-23T17:26:39+08:00",
+      "updated": "2026-12-24T08:36:39+08:00",
       "white": "1128",
       "winner": "1313"
     },
@@ -8778,6 +8578,11 @@
       "round": "準決賽",
       "sources": [
         {
+          "fetched_at": "2026-12-24T08:36:39+08:00",
+          "source": "cyberoro",
+          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533052"
+        },
+        {
           "fetched_at": "2026-12-23T17:26:39+08:00",
           "source": "kba",
           "url": "https://www.baduk.or.kr/record/diary.asp"
@@ -8787,7 +8592,7 @@
       "tier": "S",
       "time": null,
       "tournament": "shinhan_world_kiseon",
-      "updated": "2026-12-23T17:26:39+08:00",
+      "updated": "2026-12-24T08:36:39+08:00",
       "white": "1314",
       "winner": "1314"
     },
@@ -11380,8 +11185,8 @@
     }
   ],
   "latest_result": "2026-12-23",
-  "start": "2026-12-09",
-  "updated": "2026-12-23T23:17:44+08:00",
+  "start": "2026-12-10",
+  "updated": "2026-12-24T08:36:39+08:00",
   "windows": [
     {
       "date": "2026-12-02",
@@ -11508,24 +11313,6 @@
       "tier": "C",
       "time": null,
       "tournament": "cn_weijia"
-    },
-    {
-      "date": "2026-12-09",
-      "edition": 9,
-      "end": "2026-12-09",
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "name": "吳清源盃世界女子圍棋賽",
-      "round": "決賽第 2 局",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        }
-      ],
-      "tier": "A+",
-      "time": "12:30",
-      "tournament": "wu_qingyuan_cup"
     },
     {
       "date": "2026-12-10",
