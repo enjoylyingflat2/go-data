@@ -1,201 +1,6 @@
 {
-  "end": "2027-02-22",
+  "end": "2027-02-23",
   "games": [
-    {
-      "black": "1646",
-      "date": "2026-12-10",
-      "edition": 9,
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "moves": 228,
-      "name": "吳清源盃世界女子圍棋賽",
-      "players": [
-        {
-          "id": "1646",
-          "name": "周泓余"
-        },
-        {
-          "id": "1225",
-          "name": "於之瑩"
-        }
-      ],
-      "result": "W+R",
-      "round": "決賽第 3 局",
-      "sources": [
-        {
-          "fetched_at": "2026-12-20T01:05:33+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1646.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "A+",
-      "time": null,
-      "tournament": "wu_qingyuan_cup",
-      "updated": "2026-12-20T01:05:33+08:00",
-      "white": "1225",
-      "winner": "1225"
-    },
-    {
-      "black": "1178",
-      "date": "2026-12-10",
-      "edition": null,
-      "event_id": "kr_kb_league-unknown",
-      "moves": 151,
-      "name": "KB國民銀行韓國圍棋聯賽",
-      "players": [
-        {
-          "id": "1178",
-          "name": "李元榮"
-        },
-        {
-          "id": "114",
-          "name": "元晟溱"
-        }
-      ],
-      "result": "B+R",
-      "round": "第 2 輪",
-      "sources": [
-        {
-          "fetched_at": "2026-12-20T01:05:33+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1178.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "C",
-      "time": null,
-      "tournament": "kr_kb_league",
-      "updated": "2026-12-20T01:05:33+08:00",
-      "white": "114",
-      "winner": "1178"
-    },
-    {
-      "black": "1197",
-      "date": "2026-12-10",
-      "edition": null,
-      "event_id": "kr_kb_league-unknown",
-      "moves": 148,
-      "name": "KB國民銀行韓國圍棋聯賽",
-      "players": [
-        {
-          "id": "1197",
-          "name": "羅玄"
-        },
-        {
-          "id": "340",
-          "name": "洪性志"
-        }
-      ],
-      "result": "W+R",
-      "round": "第 2 輪",
-      "sources": [
-        {
-          "fetched_at": "2026-12-20T01:05:33+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1197.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "C",
-      "time": null,
-      "tournament": "kr_kb_league",
-      "updated": "2026-12-20T01:05:33+08:00",
-      "white": "340",
-      "winner": "340"
-    },
-    {
-      "black": "1290",
-      "date": "2026-12-10",
-      "edition": null,
-      "event_id": "kr_kb_league-unknown",
-      "moves": 267,
-      "name": "KB國民銀行韓國圍棋聯賽",
-      "players": [
-        {
-          "id": "1290",
-          "name": "卞相壹"
-        },
-        {
-          "id": "1423",
-          "name": "李維清"
-        }
-      ],
-      "result": "B+R",
-      "round": "第 2 輪",
-      "sources": [
-        {
-          "fetched_at": "2026-12-20T01:05:33+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1290.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "C",
-      "time": null,
-      "tournament": "kr_kb_league",
-      "updated": "2026-12-20T01:05:33+08:00",
-      "white": "1423",
-      "winner": "1290"
-    },
-    {
-      "black": "2032",
-      "date": "2026-12-10",
-      "edition": null,
-      "event_id": "kr_kb_league-unknown",
-      "moves": 243,
-      "name": "KB國民銀行韓國圍棋聯賽",
-      "players": [
-        {
-          "id": "2032",
-          "name": "金禹丞"
-        },
-        {
-          "id": "1364",
-          "name": "金明訓"
-        }
-      ],
-      "result": "B+R",
-      "round": "第 2 輪",
-      "sources": [
-        {
-          "fetched_at": "2026-12-20T01:05:33+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/2032.html"
-        },
-        {
-          "fetched_at": "2026-12-19T21:06:31+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "C",
-      "time": null,
-      "tournament": "kr_kb_league",
-      "updated": "2026-12-20T01:05:33+08:00",
-      "white": "1364",
-      "winner": "2032"
-    },
     {
       "black": "1511",
       "date": "2026-12-11",
@@ -5758,11 +5563,6 @@
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
           "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
         },
         {
@@ -5814,11 +5614,6 @@
       "result": "B+3.5",
       "round": "32強",
       "sources": [
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
@@ -5876,11 +5671,6 @@
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
           "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
         },
         {
@@ -5932,11 +5722,6 @@
       "result": "W+R",
       "round": "32強",
       "sources": [
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
@@ -5994,17 +5779,7 @@
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
           "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
         },
         {
           "fetched_at": "2026-12-20T15:24:29+08:00",
@@ -6055,11 +5830,6 @@
       "result": "B+R",
       "round": "32強",
       "sources": [
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
@@ -6114,11 +5884,6 @@
       "result": "W+R",
       "round": "32強",
       "sources": [
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
@@ -6180,17 +5945,7 @@
         {
           "fetched_at": "2026-12-22T12:45:46+08:00",
           "source": "cyberoro",
-          "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533040"
-        },
-        {
-          "fetched_at": "2026-12-22T12:45:46+08:00",
-          "source": "cyberoro",
           "url": "https://www.cyberoro.com/news/N_news_view.oro?div_no=A1&num=533042"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_news",
-          "url": "https://www.foxwq.com/news/listid/id/17037.html"
         },
         {
           "fetched_at": "2026-12-20T15:24:29+08:00",
@@ -8300,7 +8055,7 @@
       "winner": "1313"
     },
     {
-      "black": null,
+      "black": "2372",
       "date": "2026-12-22",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -8308,30 +8063,35 @@
       "name": "Teikei 集團盃俊英戰",
       "players": [
         {
-          "id": "1682",
-          "name": "八幡直樹"
-        },
-        {
           "id": "2372",
           "name": "蕭鈺洋"
+        },
+        {
+          "id": "1682",
+          "name": "八幡直樹"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2372.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "1682",
+      "winner": "2372"
     },
     {
       "black": null,
@@ -8446,7 +8206,7 @@
       "winner": "1874"
     },
     {
-      "black": null,
+      "black": "1877",
       "date": "2026-12-22",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -8462,22 +8222,27 @@
           "name": "近藤登志希"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1877.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "2247",
+      "winner": "1877"
     },
     {
       "black": "2299",
@@ -8646,41 +8411,46 @@
       "winner": "1307"
     },
     {
-      "black": null,
+      "black": "875",
       "date": "2026-12-23",
       "edition": null,
       "event_id": "jp_kisei-unknown",
       "moves": null,
       "name": "日本棋聖戰",
       "players": [
-        {
-          "id": "1536",
-          "name": "原正和"
-        },
         {
           "id": "875",
           "name": "牛之浜撮雄"
+        },
+        {
+          "id": "1536",
+          "name": "原正和"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "預選（FT）",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/875.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "1536",
+      "winner": "875"
     },
     {
-      "black": null,
+      "black": "900",
       "date": "2026-12-23",
       "edition": null,
       "event_id": "jp_kisei-unknown",
@@ -8688,33 +8458,38 @@
       "name": "日本棋聖戰",
       "players": [
         {
-          "id": "1630",
-          "name": "山崎吉廣"
-        },
-        {
           "id": "900",
           "name": "本田滿彥"
+        },
+        {
+          "id": "1630",
+          "name": "山崎吉廣"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "預選（FT）",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/900.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "1630",
+      "winner": "1630"
     },
     {
-      "black": null,
+      "black": "1933",
       "date": "2026-12-23",
       "edition": null,
       "event_id": "jp_kisei-unknown",
@@ -8730,22 +8505,27 @@
           "name": "伊藤加代子"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "預選（FT）",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1933.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "2011",
+      "winner": "1933"
     },
     {
       "black": null,
@@ -8824,7 +8604,7 @@
       "winner": "2110"
     },
     {
-      "black": null,
+      "black": "2553",
       "date": "2026-12-23",
       "edition": null,
       "event_id": "jp_kisei-unknown",
@@ -8832,33 +8612,38 @@
       "name": "日本棋聖戰",
       "players": [
         {
-          "id": "2148",
-          "name": "坂井健太郎"
-        },
-        {
           "id": "2553",
           "name": "平田蹴"
+        },
+        {
+          "id": "2148",
+          "name": "坂井健太郎"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "預選（FT）",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2553.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "2148",
+      "winner": "2148"
     },
     {
-      "black": null,
+      "black": "2402",
       "date": "2026-12-23",
       "edition": null,
       "event_id": "jp_kisei-unknown",
@@ -8874,22 +8659,27 @@
           "name": "陳嘉銳"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "預選（FT）",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2402.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "283",
+      "winner": "283"
     },
     {
       "black": null,
@@ -8929,41 +8719,46 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "2296",
       "date": "2026-12-23",
       "edition": null,
       "event_id": "jp_senko-unknown",
       "moves": null,
       "name": "日本扇興盃女流最強戰",
       "players": [
-        {
-          "id": "1349",
-          "name": "田口美星"
-        },
         {
           "id": "2296",
           "name": "三島響"
+        },
+        {
+          "id": "1349",
+          "name": "田口美星"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "預選",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2296.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_senko",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "1349",
+      "winner": "2296"
     },
     {
-      "black": null,
+      "black": "2207",
       "date": "2026-12-23",
       "edition": null,
       "event_id": "jp_senko-unknown",
@@ -8971,30 +8766,35 @@
       "name": "日本扇興盃女流最強戰",
       "players": [
         {
-          "id": "1774",
-          "name": "小野綾子"
-        },
-        {
           "id": "2207",
           "name": "辰己茜"
+        },
+        {
+          "id": "1774",
+          "name": "小野綾子"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "預選",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2207.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_senko",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "1774",
+      "winner": "2207"
     },
     {
       "black": "2198",
@@ -9153,7 +8953,7 @@
       "winner": "2247"
     },
     {
-      "black": null,
+      "black": "2576",
       "date": "2026-12-23",
       "edition": null,
       "event_id": "jp_shunei-unknown",
@@ -9161,30 +8961,35 @@
       "name": "Teikei 集團盃俊英戰",
       "players": [
         {
-          "id": "1877",
-          "name": "辻篤仁"
-        },
-        {
           "id": "2576",
           "name": "吉田透真"
+        },
+        {
+          "id": "1877",
+          "name": "辻篤仁"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "循環賽",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2576.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_shunei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "1877",
+      "winner": "2576"
     },
     {
       "black": "2299",
@@ -9294,7 +9099,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "913",
       "date": "2026-12-24",
       "edition": 65,
       "event_id": "2026-judan-65",
@@ -9302,30 +9107,35 @@
       "name": "日本十段戰",
       "players": [
         {
-          "id": "1451",
-          "name": "許家元"
-        },
-        {
           "id": "913",
           "name": "村川大介"
+        },
+        {
+          "id": "1451",
+          "name": "許家元"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "本賽八強",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/913.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_judan",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "1451",
+      "winner": "913"
     },
     {
       "black": null,
@@ -10694,7 +10504,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "994",
       "date": "2026-12-24",
       "edition": null,
       "event_id": "jp_kisei-unknown",
@@ -10702,30 +10512,35 @@
       "name": "日本棋聖戰",
       "players": [
         {
-          "id": "82",
-          "name": "武宮正樹"
-        },
-        {
           "id": "994",
           "name": "向井千瑛"
+        },
+        {
+          "id": "82",
+          "name": "武宮正樹"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "預選（FT）",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/994.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "82",
+      "winner": "82"
     },
     {
       "black": null,
@@ -10855,7 +10670,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "1252",
       "date": "2026-12-24",
       "edition": null,
       "event_id": "jp_senko-unknown",
@@ -10863,30 +10678,35 @@
       "name": "日本扇興盃女流最強戰",
       "players": [
         {
-          "id": "1061",
-          "name": "橫田日菜乃"
-        },
-        {
           "id": "1252",
           "name": "吉原由香里"
+        },
+        {
+          "id": "1061",
+          "name": "橫田日菜乃"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "預選",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1252.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_senko",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "1061",
+      "winner": "1061"
     },
     {
       "black": null,
@@ -11161,7 +10981,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "890",
       "date": "2026-12-24",
       "edition": null,
       "event_id": "jp_women_legend-unknown",
@@ -11169,30 +10989,35 @@
       "name": "Teikei 集團盃女流傳奇戰",
       "players": [
         {
-          "id": "257",
-          "name": "吉田美香"
-        },
-        {
           "id": "890",
           "name": "加藤啟子"
+        },
+        {
+          "id": "257",
+          "name": "吉田美香"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "第 1 輪",
       "sources": [
+        {
+          "fetched_at": "2026-12-25T09:03:42+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/890.html"
+        },
         {
           "fetched_at": "2026-12-19T19:35:23+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_women_legend",
-      "updated": "2026-12-19T19:35:23+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-25T09:03:42+08:00",
+      "white": "257",
+      "winner": "890"
     },
     {
       "black": null,
@@ -11229,9 +11054,9 @@
       "winner": null
     }
   ],
-  "latest_result": "2026-12-23",
-  "start": "2026-12-10",
-  "updated": "2026-12-24T23:39:08+08:00",
+  "latest_result": "2026-12-24",
+  "start": "2026-12-11",
+  "updated": "2026-12-25T09:03:42+08:00",
   "windows": [
     {
       "date": "2026-12-02",
@@ -11358,24 +11183,6 @@
       "tier": "C",
       "time": null,
       "tournament": "cn_weijia"
-    },
-    {
-      "date": "2026-12-10",
-      "edition": 9,
-      "end": "2026-12-10",
-      "event_id": "2026-wu-qingyuan-cup-9",
-      "name": "吳清源盃世界女子圍棋賽",
-      "round": "決賽第 3 局",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        }
-      ],
-      "tier": "A+",
-      "time": "12:30",
-      "tournament": "wu_qingyuan_cup"
     },
     {
       "date": "2026-12-18",
