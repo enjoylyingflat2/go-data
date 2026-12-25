@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T22:36:44+08:00",
+  "at": "2026-12-26T00:33:59+08:00",
   "conflicts": [],
   "finals": [],
   "offline": false,
@@ -17,7 +17,7 @@
   "schedule_success": "2026-12-21T08:17:39+08:00",
   "sources": {
     "cyberoro": {
-      "age_days": 0,
+      "age_days": 1,
       "baseline": {
         "count": 34,
         "ratio": 0.029411764705882353
@@ -40,13 +40,13 @@
       "unmatched": 0
     },
     "fox_monthly": {
-      "age_days": -4,
+      "age_days": -3,
       "baseline": {
         "count": 9,
         "ratio": 0.0
       },
       "count": 9,
-      "last_success": "2026-12-25T22:36:44+08:00",
+      "last_success": "2026-12-26T00:33:59+08:00",
       "latest": "2026-12-29",
       "matched_events": 9,
       "matched_players": 0,
@@ -60,29 +60,31 @@
       "unmatched": 0
     },
     "fox_news": {
-      "age_days": 4,
+      "age_days": 15,
       "baseline": {
         "count": 14,
         "ratio": 0.07142857142857142
       },
-      "count": 14,
+      "count": 1,
       "last_success": "2026-12-25T22:36:44+08:00",
       "latest": "2026-12-21",
-      "matched_events": 14,
-      "matched_players": 27,
-      "player_names": 28,
+      "matched_events": 1,
+      "matched_players": 2,
+      "player_names": 2,
       "problems": [
-        "1 筆棋手或賽事名稱待確認。"
+        "筆數從 14 降到 1，不到上次的一半。",
+        "最新日期比上次早，請確認來源是否還在更新。",
+        "資料已超過 10 天沒有新進度。"
       ],
-      "progress": "2026-12-21",
+      "progress": "2026-12-11",
       "severe": false,
       "since_failure": null,
       "stale_days": 10,
-      "status": "warning",
-      "unmatched": 1
+      "status": "stale",
+      "unmatched": 0
     },
     "goratings": {
-      "age_days": 1,
+      "age_days": 2,
       "ambiguous": 0,
       "baseline": {
         "count": 204682,
@@ -101,7 +103,7 @@
       "unmatched": 0
     },
     "haifong": {
-      "age_days": 3,
+      "age_days": 4,
       "baseline": {
         "count": 26,
         "ratio": 0.0
@@ -124,13 +126,13 @@
       "unmatched": 27
     },
     "kba": {
-      "age_days": 2,
+      "age_days": 3,
       "baseline": {
         "count": 104,
         "ratio": 0.009615384615384616
       },
       "count": 104,
-      "last_success": "2026-12-25T22:36:44+08:00",
+      "last_success": "2026-12-26T00:33:59+08:00",
       "latest": "2026-12-23",
       "matched_events": 104,
       "matched_players": 154,
@@ -146,13 +148,13 @@
       "unmatched": 1
     },
     "nihonkiin": {
-      "age_days": 1,
+      "age_days": 2,
       "baseline": {
         "count": 176,
         "ratio": 0.028409090909090908
       },
       "count": 176,
-      "last_success": "2026-12-25T22:36:44+08:00",
+      "last_success": "2026-12-26T00:33:59+08:00",
       "latest": "2026-12-28",
       "matched_events": 176,
       "matched_players": 346,
@@ -168,7 +170,7 @@
       "unmatched": 5
     }
   },
-  "status": "warning",
+  "status": "error",
   "unmatched": [
     {
       "candidates": [],
