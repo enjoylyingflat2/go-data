@@ -8896,6 +8896,11 @@
       "round": "本賽第 1 輪",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/64.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -8905,7 +8910,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_gosei",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "251",
       "winner": "64"
     },
@@ -8930,6 +8935,11 @@
       "round": "循環賽",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1188.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -8939,7 +8949,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_meijin",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "1823",
       "winner": "1823"
     },
@@ -9445,6 +9455,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/706.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -9454,7 +9469,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "1020",
       "winner": "1020"
     },
@@ -9479,6 +9494,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/884.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -9488,7 +9508,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "1174",
       "winner": "1174"
     },
@@ -9615,6 +9635,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/806.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -9624,7 +9649,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "1377",
       "winner": "806"
     },
@@ -9717,6 +9742,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1966.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -9726,7 +9756,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "1464",
       "winner": "1464"
     },
@@ -9819,6 +9849,11 @@
       "round": "預選（FT）",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1561.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -9828,7 +9863,7 @@
       "tier": "A",
       "time": null,
       "tournament": "jp_kisei",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "2206",
       "winner": "2206"
     },
@@ -10442,6 +10477,11 @@
       "round": "預選",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/206.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -10451,7 +10491,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_legend",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "801",
       "winner": "206"
     },
@@ -10617,6 +10657,11 @@
       "round": "預選",
       "sources": [
         {
+          "fetched_at": "2026-12-26T09:00:43+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/701.html"
+        },
+        {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
@@ -10626,7 +10671,7 @@
       "tier": "B",
       "time": null,
       "tournament": "jp_senko",
-      "updated": "2026-12-25T12:57:37+08:00",
+      "updated": "2026-12-26T09:00:43+08:00",
       "white": "1907",
       "winner": "701"
     },
@@ -11695,7 +11740,7 @@
   ],
   "latest_result": "2026-12-24",
   "start": "2026-12-12",
-  "updated": "2026-12-26T08:02:21+08:00",
+  "updated": "2026-12-26T09:00:43+08:00",
   "windows": [
     {
       "date": "2026-12-07",
