@@ -10641,6 +10641,630 @@
       "winner": null
     },
     {
+      "black": "1132",
+      "date": "2026-12-24",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 291,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1132",
+          "name": "姜儒澤"
+        },
+        {
+          "id": "1403",
+          "name": "韓昇周"
+        }
+      ],
+      "result": "B+1.5",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1132.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1403",
+      "winner": "1132"
+    },
+    {
+      "black": "313",
+      "date": "2026-12-24",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 199,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "313",
+          "name": "姜東潤"
+        },
+        {
+          "id": "1173",
+          "name": "安成浚"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/313.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1173",
+      "winner": "313"
+    },
+    {
+      "black": "1619",
+      "date": "2026-12-24",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 151,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1619",
+          "name": "宋知勳"
+        },
+        {
+          "id": "1236",
+          "name": "洪茂鎭"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1619.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1236",
+      "winner": "1619"
+    },
+    {
+      "black": "1622",
+      "date": "2026-12-24",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 193,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1622",
+          "name": "安正己"
+        },
+        {
+          "id": "2308",
+          "name": "許榮珞"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1622.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "2308",
+      "winner": "1622"
+    },
+    {
+      "black": "1178",
+      "date": "2026-12-25",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 273,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1178",
+          "name": "李元榮"
+        },
+        {
+          "id": "2414",
+          "name": "金丞求"
+        }
+      ],
+      "result": "W+0.5",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1178.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "2414",
+      "winner": "2414"
+    },
+    {
+      "black": "1627",
+      "date": "2026-12-25",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 280,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1627",
+          "name": "崔宰榮"
+        },
+        {
+          "id": "1197",
+          "name": "羅玄"
+        }
+      ],
+      "result": "B+6.5",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1627.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1197",
+      "winner": "1627"
+    },
+    {
+      "black": "1202",
+      "date": "2026-12-25",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 219,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1202",
+          "name": "柳珉瀅"
+        },
+        {
+          "id": "1620",
+          "name": "朴河旼"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1202.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1620",
+      "winner": "1202"
+    },
+    {
+      "black": "1314",
+      "date": "2026-12-25",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 214,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1314",
+          "name": "申旻埈"
+        },
+        {
+          "id": "1364",
+          "name": "金明訓"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1314.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1364",
+      "winner": "1364"
+    },
+    {
+      "black": "1166",
+      "date": "2026-12-26",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 192,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1166",
+          "name": "李志賢"
+        },
+        {
+          "id": "1313",
+          "name": "申真諝"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1166.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1313",
+      "winner": "1313"
+    },
+    {
+      "black": "1638",
+      "date": "2026-12-26",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 333,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1638",
+          "name": "朴鍵昊"
+        },
+        {
+          "id": "1210",
+          "name": "安國鉉"
+        }
+      ],
+      "result": "W+4.5",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1638.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1210",
+      "winner": "1210"
+    },
+    {
+      "black": "2383",
+      "date": "2026-12-26",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 172,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "2383",
+          "name": "金昇珍"
+        },
+        {
+          "id": "1298",
+          "name": "朴珉奎"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/2383.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1298",
+      "winner": "1298"
+    },
+    {
+      "black": "1405",
+      "date": "2026-12-26",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 221,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1405",
+          "name": "李昌錫"
+        },
+        {
+          "id": "267",
+          "name": "尹畯相"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1405.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "267",
+      "winner": "1405"
+    },
+    {
+      "black": "1090",
+      "date": "2026-12-27",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 176,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1090",
+          "name": "朴廷桓"
+        },
+        {
+          "id": "1290",
+          "name": "卞相壹"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1090.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1290",
+      "winner": "1290"
+    },
+    {
+      "black": "1257",
+      "date": "2026-12-27",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 170,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1257",
+          "name": "姜昇旼"
+        },
+        {
+          "id": "114",
+          "name": "元晟溱"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1257.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "114",
+      "winner": "114"
+    },
+    {
+      "black": "1926",
+      "date": "2026-12-27",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 240,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1926",
+          "name": "金恩持"
+        },
+        {
+          "id": "1176",
+          "name": "金庭賢"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1926.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1176",
+      "winner": "1176"
+    },
+    {
+      "black": "340",
+      "date": "2026-12-27",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 322,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "340",
+          "name": "洪性志"
+        },
+        {
+          "id": "1235",
+          "name": "金真輝"
+        }
+      ],
+      "result": "W+2.5",
+      "round": "第 3 輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/340.html"
+        },
+        {
+          "fetched_at": "2026-12-28T08:37:31+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2026-12-28T08:37:31+08:00",
+      "white": "1235",
+      "winner": "1235"
+    },
+    {
       "black": null,
       "date": "2026-12-28",
       "edition": 52,
@@ -11426,9 +12050,9 @@
       "winner": null
     }
   ],
-  "latest_result": "2026-12-24",
+  "latest_result": "2026-12-27",
   "start": "2026-12-14",
-  "updated": "2026-12-28T00:04:31+08:00",
+  "updated": "2026-12-28T08:37:31+08:00",
   "windows": [
     {
       "date": "2026-12-12",
