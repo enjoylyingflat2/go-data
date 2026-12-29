@@ -10039,7 +10039,7 @@
       "winner": "1235"
     },
     {
-      "black": null,
+      "black": "1224",
       "date": "2026-12-28",
       "edition": 52,
       "event_id": "2026-gosei-52",
@@ -10055,25 +10055,30 @@
           "name": "田中健太郎"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "本賽第 1 輪",
       "sources": [
+        {
+          "fetched_at": "2026-12-29T11:38:52+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1224.html"
+        },
         {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_gosei",
-      "updated": "2026-12-25T12:57:37+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-29T11:38:52+08:00",
+      "white": "2557",
+      "winner": "1224"
     },
     {
-      "black": null,
+      "black": "64",
       "date": "2026-12-28",
       "edition": 65,
       "event_id": "2026-judan-65",
@@ -10081,30 +10086,35 @@
       "name": "日本十段戰",
       "players": [
         {
-          "id": "601",
-          "name": "井山裕太"
-        },
-        {
           "id": "64",
           "name": "山下敬吾"
+        },
+        {
+          "id": "601",
+          "name": "井山裕太"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "本賽八強",
       "sources": [
+        {
+          "fetched_at": "2026-12-29T11:38:52+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/64.html"
+        },
         {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_judan",
-      "updated": "2026-12-25T12:57:37+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-29T11:38:52+08:00",
+      "white": "601",
+      "winner": "601"
     },
     {
       "black": null,
@@ -10413,7 +10423,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "1231",
       "date": "2026-12-28",
       "edition": null,
       "event_id": "jp_honinbo-unknown",
@@ -10421,33 +10431,38 @@
       "name": "日本本因坊戰",
       "players": [
         {
-          "id": "1188",
-          "name": "伊田篤史"
-        },
-        {
           "id": "1231",
           "name": "一力遼"
+        },
+        {
+          "id": "1188",
+          "name": "伊田篤史"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "本賽第 1 輪",
       "sources": [
+        {
+          "fetched_at": "2026-12-29T11:38:52+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1231.html"
+        },
         {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_honinbo",
-      "updated": "2026-12-25T12:57:37+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-29T11:38:52+08:00",
+      "white": "1188",
+      "winner": "1231"
     },
     {
-      "black": null,
+      "black": "182",
       "date": "2026-12-28",
       "edition": null,
       "event_id": "jp_honinbo-unknown",
@@ -10463,22 +10478,27 @@
           "name": "酒井佑規"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "本賽第 1 輪",
       "sources": [
+        {
+          "fetched_at": "2026-12-29T11:38:52+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/182.html"
+        },
         {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "A",
       "time": null,
       "tournament": "jp_honinbo",
-      "updated": "2026-12-25T12:57:37+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-29T11:38:52+08:00",
+      "white": "1945",
+      "winner": "1945"
     },
     {
       "black": null,
@@ -10651,7 +10671,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "1422",
       "date": "2026-12-28",
       "edition": null,
       "event_id": "jp_senko-unknown",
@@ -10667,22 +10687,27 @@
           "name": "佃亜紀子"
         }
       ],
-      "result": null,
+      "result": "W+",
       "round": "預選",
       "sources": [
+        {
+          "fetched_at": "2026-12-29T11:38:52+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/1422.html"
+        },
         {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_senko",
-      "updated": "2026-12-25T12:57:37+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-29T11:38:52+08:00",
+      "white": "705",
+      "winner": "705"
     },
     {
       "black": null,
@@ -10790,7 +10815,7 @@
       "winner": null
     },
     {
-      "black": null,
+      "black": "44",
       "date": "2026-12-28",
       "edition": null,
       "event_id": "jp_women_legend-unknown",
@@ -10798,35 +10823,40 @@
       "name": "Teikei 集團盃女流傳奇戰",
       "players": [
         {
-          "id": "172",
-          "name": "岡田結美子"
-        },
-        {
           "id": "44",
           "name": "青木喜久代"
+        },
+        {
+          "id": "172",
+          "name": "岡田結美子"
         }
       ],
-      "result": null,
+      "result": "B+",
       "round": "第 1 輪",
       "sources": [
+        {
+          "fetched_at": "2026-12-29T11:38:52+08:00",
+          "source": "goratings",
+          "url": "https://www.goratings.org/en/players/44.html"
+        },
         {
           "fetched_at": "2026-12-25T12:57:37+08:00",
           "source": "nihonkiin",
           "url": "https://www.nihonkiin.or.jp/match/2week.html"
         }
       ],
-      "status": "scheduled",
+      "status": "finished",
       "tier": "B",
       "time": null,
       "tournament": "jp_women_legend",
-      "updated": "2026-12-25T12:57:37+08:00",
-      "white": null,
-      "winner": null
+      "updated": "2026-12-29T11:38:52+08:00",
+      "white": "172",
+      "winner": "44"
     }
   ],
-  "latest_result": "2026-12-27",
+  "latest_result": "2026-12-28",
   "start": "2026-12-15",
-  "updated": "2026-12-29T10:07:53+08:00",
+  "updated": "2026-12-29T11:38:52+08:00",
   "windows": [
     {
       "date": "2026-12-12",
