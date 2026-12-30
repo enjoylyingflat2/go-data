@@ -1,89 +1,6 @@
 {
-  "end": "2027-02-27",
+  "end": "2027-02-28",
   "games": [
-    {
-      "black": "1231",
-      "date": "2026-12-15",
-      "edition": 52,
-      "event_id": "2026-tengen-52",
-      "moves": null,
-      "name": "日本天元戰",
-      "players": [
-        {
-          "id": "1231",
-          "name": "一力遼"
-        },
-        {
-          "id": "601",
-          "name": "井山裕太"
-        }
-      ],
-      "result": "W+R",
-      "round": "挑戰賽第 5 局",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1231.html"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "nihonkiin",
-          "url": "https://www.nihonkiin.or.jp/match/2week.html"
-        }
-      ],
-      "status": "finished",
-      "tier": "A",
-      "time": null,
-      "tournament": "jp_tengen",
-      "updated": "2026-12-19T20:53:42+08:00",
-      "white": "601",
-      "winner": "601"
-    },
-    {
-      "black": "1223",
-      "date": "2026-12-15",
-      "edition": 31,
-      "event_id": "2026-kr-womens-kuksu-31",
-      "moves": 250,
-      "name": "韓國女子國手戰",
-      "players": [
-        {
-          "id": "1223",
-          "name": "崔精"
-        },
-        {
-          "id": "1926",
-          "name": "金恩持"
-        }
-      ],
-      "result": "W+R",
-      "round": "決賽第 2 局",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "goratings",
-          "url": "https://www.goratings.org/en/players/1223.html"
-        },
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/diary.asp"
-        },
-        {
-          "fetched_at": "2026-12-19T20:53:42+08:00",
-          "source": "kba",
-          "url": "https://www.baduk.or.kr/record/schedule.asp"
-        }
-      ],
-      "status": "finished",
-      "tier": "B",
-      "time": "12:00",
-      "tournament": "kr_women_guksu",
-      "updated": "2026-12-19T20:53:42+08:00",
-      "white": "1926",
-      "winner": "1926"
-    },
     {
       "black": "1004",
       "date": "2026-12-16",
@@ -10855,27 +10772,9 @@
     }
   ],
   "latest_result": "2026-12-28",
-  "start": "2026-12-15",
-  "updated": "2026-12-29T23:39:18+08:00",
+  "start": "2026-12-16",
+  "updated": "2026-12-30T08:54:17+08:00",
   "windows": [
-    {
-      "date": "2026-12-12",
-      "edition": 6,
-      "end": "2026-12-15",
-      "event_id": "2026-cn-womens-mingren-6",
-      "name": "中國女子圍棋名人戰",
-      "round": "預選、本賽32強、16強",
-      "sources": [
-        {
-          "fetched_at": "2026-12-19T19:35:23+08:00",
-          "source": "fox_monthly",
-          "url": "https://www.foxwq.com/news/listid/id/17012.html"
-        }
-      ],
-      "tier": "B",
-      "time": null,
-      "tournament": "cn_women_mingren"
-    },
     {
       "date": "2026-12-16",
       "edition": 6,
