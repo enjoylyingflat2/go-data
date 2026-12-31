@@ -10335,11 +10335,663 @@
       "updated": "2026-12-29T11:38:52+08:00",
       "white": "172",
       "winner": "44"
+    },
+    {
+      "black": null,
+      "date": "2027-01-04",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1197",
+          "name": "羅玄"
+        },
+        {
+          "id": "1638",
+          "name": "朴鍵昊"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-04",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1313",
+          "name": "申真諝"
+        },
+        {
+          "id": "1403",
+          "name": "韓昇周"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-05",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1099",
+          "name": "金昇宰"
+        },
+        {
+          "id": null,
+          "name": "김정현",
+          "source_names": [
+            "김정현"
+          ]
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-05",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1290",
+          "name": "卞相壹"
+        },
+        {
+          "id": "299",
+          "name": "朴進率"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-11",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1178",
+          "name": "李元榮"
+        },
+        {
+          "id": "1298",
+          "name": "朴珉奎"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-11",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1223",
+          "name": "崔精"
+        },
+        {
+          "id": "313",
+          "name": "姜東潤"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-12",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "114",
+          "name": "元晟溱"
+        },
+        {
+          "id": "1627",
+          "name": "崔宰榮"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-12",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1314",
+          "name": "申旻埈"
+        },
+        {
+          "id": "1926",
+          "name": "金恩持"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-18",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1132",
+          "name": "姜儒澤"
+        },
+        {
+          "id": "1173",
+          "name": "安成浚"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-18",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1257",
+          "name": "姜昇旼"
+        },
+        {
+          "id": "267",
+          "name": "尹畯相"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-19",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "121",
+          "name": "睦鎭碩"
+        },
+        {
+          "id": "125",
+          "name": "朴永訓"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-19",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1210",
+          "name": "安國鉉"
+        },
+        {
+          "id": "340",
+          "name": "洪性志"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-25",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1202",
+          "name": "柳珉瀅"
+        },
+        {
+          "id": "99",
+          "name": "趙漢乘"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-25",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1364",
+          "name": "金明訓"
+        },
+        {
+          "id": "1620",
+          "name": "朴河旼"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-26",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1128",
+          "name": "李元道"
+        },
+        {
+          "id": "1619",
+          "name": "宋知勳"
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-26",
+      "edition": 28,
+      "event_id": "kr_maxim_cup-28",
+      "moves": null,
+      "name": "麥馨盃入神最強戰",
+      "players": [
+        {
+          "id": "1405",
+          "name": "李昌錫"
+        },
+        {
+          "id": null,
+          "name": "이지현",
+          "source_names": [
+            "이지현"
+          ]
+        }
+      ],
+      "result": null,
+      "round": "32強",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "A",
+      "time": "18:00",
+      "tournament": "kr_maxim_cup",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-27",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": null,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1313",
+          "name": "申真諝"
+        },
+        {
+          "id": "1314",
+          "name": "申旻埈"
+        }
+      ],
+      "result": null,
+      "round": "決賽第 1 局",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-28",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": null,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1313",
+          "name": "申真諝"
+        },
+        {
+          "id": "1314",
+          "name": "申旻埈"
+        }
+      ],
+      "result": null,
+      "round": "決賽第 2 局",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
+    },
+    {
+      "black": null,
+      "date": "2027-01-29",
+      "edition": 2,
+      "event_id": "2026-world-kiseon-2",
+      "moves": null,
+      "name": "新韓銀行世界棋仙戰",
+      "players": [
+        {
+          "id": "1313",
+          "name": "申真諝"
+        },
+        {
+          "id": "1314",
+          "name": "申旻埈"
+        }
+      ],
+      "result": null,
+      "round": "決賽第 3 局",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "status": "scheduled",
+      "tier": "S",
+      "time": "13:00",
+      "tournament": "shinhan_world_kiseon",
+      "updated": "2026-12-31T23:19:41+08:00",
+      "white": null,
+      "winner": null
     }
   ],
   "latest_result": "2026-12-28",
   "start": "2026-12-17",
-  "updated": "2026-12-31T21:22:59+08:00",
+  "updated": "2026-12-31T23:19:41+08:00",
   "windows": [
     {
       "date": "2026-12-16",
@@ -10682,6 +11334,132 @@
       "tier": "S",
       "time": "13:00",
       "tournament": "shinhan_world_kiseon"
+    },
+    {
+      "date": "2027-01-04",
+      "edition": 32,
+      "end": "2027-01-04",
+      "event_id": "kr_gs_caltex_cup-32",
+      "name": "GS加德士盃職業圍棋賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A",
+      "time": "09:00",
+      "tournament": "kr_gs_caltex_cup"
+    },
+    {
+      "date": "2027-01-04",
+      "edition": 32,
+      "end": "2027-01-04",
+      "event_id": "kr_gs_caltex_cup-32",
+      "name": "GS加德士盃職業圍棋賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A",
+      "time": "14:00",
+      "tournament": "kr_gs_caltex_cup"
+    },
+    {
+      "date": "2027-01-05",
+      "edition": 32,
+      "end": "2027-01-05",
+      "event_id": "kr_gs_caltex_cup-32",
+      "name": "GS加德士盃職業圍棋賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A",
+      "time": "09:00",
+      "tournament": "kr_gs_caltex_cup"
+    },
+    {
+      "date": "2027-01-05",
+      "edition": 32,
+      "end": "2027-01-05",
+      "event_id": "kr_gs_caltex_cup-32",
+      "name": "GS加德士盃職業圍棋賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A",
+      "time": "14:00",
+      "tournament": "kr_gs_caltex_cup"
+    },
+    {
+      "date": "2027-01-06",
+      "edition": 32,
+      "end": "2027-01-06",
+      "event_id": "kr_gs_caltex_cup-32",
+      "name": "GS加德士盃職業圍棋賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A",
+      "time": "12:00",
+      "tournament": "kr_gs_caltex_cup"
+    },
+    {
+      "date": "2027-01-07",
+      "edition": 32,
+      "end": "2027-01-07",
+      "event_id": "kr_gs_caltex_cup-32",
+      "name": "GS加德士盃職業圍棋賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A",
+      "time": "12:00",
+      "tournament": "kr_gs_caltex_cup"
+    },
+    {
+      "date": "2027-01-08",
+      "edition": 32,
+      "end": "2027-01-08",
+      "event_id": "kr_gs_caltex_cup-32",
+      "name": "GS加德士盃職業圍棋賽",
+      "round": "預選",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T23:19:41+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/schedule.asp"
+        }
+      ],
+      "tier": "A",
+      "time": "12:00",
+      "tournament": "kr_gs_caltex_cup"
     }
   ]
 }
