@@ -10339,7 +10339,7 @@
   ],
   "latest_result": "2026-12-28",
   "start": "2026-12-17",
-  "updated": "2026-12-31T09:56:15+08:00",
+  "updated": "2026-12-31T11:49:25+08:00",
   "windows": [
     {
       "date": "2026-12-16",
@@ -10394,6 +10394,78 @@
       "tier": "C",
       "time": null,
       "tournament": "cn_weijia"
+    },
+    {
+      "date": "2027-01-05",
+      "edition": 2026,
+      "end": "2027-01-05",
+      "event_id": "cn_weijia-2026",
+      "name": "中國圍棋甲級聯賽",
+      "round": "總決賽第五輪",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T11:49:25+08:00",
+          "source": "fox_monthly",
+          "url": "https://www.foxwq.com/news/listid/id/17056.html"
+        }
+      ],
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia"
+    },
+    {
+      "date": "2027-01-05",
+      "edition": 2026,
+      "end": "2027-01-08",
+      "event_id": "ibk_world_women_masters-2026",
+      "name": "IBK企業銀行盃女子圍棋世界大師賽",
+      "round": "第二階段",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T11:49:25+08:00",
+          "source": "fox_monthly",
+          "url": "https://www.foxwq.com/news/listid/id/17056.html"
+        }
+      ],
+      "tier": "A+",
+      "time": null,
+      "tournament": "ibk_world_women_masters"
+    },
+    {
+      "date": "2027-01-10",
+      "edition": 2026,
+      "end": "2027-01-14",
+      "event_id": "cn_weijia-2026",
+      "name": "中國圍棋甲級聯賽",
+      "round": "總決賽第六輪、七輪賽會制",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T11:49:25+08:00",
+          "source": "fox_monthly",
+          "url": "https://www.foxwq.com/news/listid/id/17056.html"
+        }
+      ],
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia"
+    },
+    {
+      "date": "2027-01-27",
+      "edition": 2,
+      "end": "2027-01-29",
+      "event_id": "2026-world-kiseon-2",
+      "name": "新韓銀行世界棋仙戰",
+      "round": "",
+      "sources": [
+        {
+          "fetched_at": "2026-12-31T11:49:25+08:00",
+          "source": "fox_monthly",
+          "url": "https://www.foxwq.com/news/listid/id/17056.html"
+        }
+      ],
+      "tier": "S",
+      "time": null,
+      "tournament": "shinhan_world_kiseon"
     },
     {
       "date": "2026-12-18",
