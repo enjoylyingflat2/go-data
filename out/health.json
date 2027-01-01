@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T16:17:44+08:00",
+  "at": "2027-01-01T18:11:21+08:00",
   "conflicts": [],
   "finals": [],
   "offline": false,
@@ -131,24 +131,24 @@
     "kba": {
       "age_days": 1,
       "baseline": {
-        "count": 79,
-        "ratio": 0.05063291139240506
+        "count": 118,
+        "ratio": 0.059322033898305086
       },
-      "count": 79,
-      "last_success": "2027-01-01T16:17:44+08:00",
+      "count": 118,
+      "last_success": "2027-01-01T18:11:21+08:00",
       "latest": "2027-01-29",
-      "matched_events": 77,
-      "matched_players": 141,
-      "player_names": 144,
+      "matched_events": 116,
+      "matched_players": 216,
+      "player_names": 222,
       "problems": [
-        "4 筆棋手或賽事名稱待確認。"
+        "7 筆棋手或賽事名稱待確認。"
       ],
       "progress": "2026-12-31",
       "severe": false,
       "since_failure": null,
       "stale_days": 7,
       "status": "warning",
-      "unmatched": 4
+      "unmatched": 7
     },
     "nihonkiin": {
       "age_days": 8,
@@ -157,7 +157,7 @@
         "ratio": 0.028409090909090908
       },
       "count": 176,
-      "last_success": "2027-01-01T16:17:44+08:00",
+      "last_success": "2027-01-01T18:11:21+08:00",
       "latest": "2026-12-28",
       "matched_events": 176,
       "matched_players": 346,
@@ -501,6 +501,24 @@
       "name": "世界棋仙戰16強賽",
       "source": "haifong",
       "url": "https://www.haifong.org/news/content/5FA4EC10B67908FE03D01459B044AE53"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-29",
+      "fetched_at": "2027-01-01T18:11:21+08:00",
+      "kind": "player",
+      "name": "왕숴03",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
+    },
+    {
+      "candidates": [],
+      "date": "2026-12-29",
+      "fetched_at": "2027-01-01T18:11:21+08:00",
+      "kind": "player",
+      "name": "황윈쑹",
+      "source": "kba",
+      "url": "https://www.baduk.or.kr/record/diary.asp"
     },
     {
       "candidates": [],

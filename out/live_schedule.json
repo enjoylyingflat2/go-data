@@ -7859,6 +7859,1100 @@
       "winner": "44"
     },
     {
+      "black": "1423",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1423",
+          "name": "李維清"
+        },
+        {
+          "id": "1051",
+          "name": "張濤"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1051",
+      "winner": "1423"
+    },
+    {
+      "black": "2033",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "2033",
+          "name": "鄭載想"
+        },
+        {
+          "id": "1082",
+          "name": "連笑"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1082",
+      "winner": "2033"
+    },
+    {
+      "black": "1101",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1101",
+          "name": "陶欣然"
+        },
+        {
+          "id": "1426",
+          "name": "陳正勳"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1426",
+      "winner": "1101"
+    },
+    {
+      "black": "1363",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1363",
+          "name": "趙晨宇"
+        },
+        {
+          "id": "1135",
+          "name": "黨毅飛"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1135",
+      "winner": "1363"
+    },
+    {
+      "black": "1276",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1276",
+          "name": "謝爾豪"
+        },
+        {
+          "id": "1155",
+          "name": "羋昱廷"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1155",
+      "winner": "1276"
+    },
+    {
+      "black": "2270",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "2270",
+          "name": "許一笛"
+        },
+        {
+          "id": "1175",
+          "name": "李軒豪"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1175",
+      "winner": "2270"
+    },
+    {
+      "black": "1193",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1193",
+          "name": "楊鼎新"
+        },
+        {
+          "id": "2165",
+          "name": "李欣宸"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "2165",
+      "winner": "1193"
+    },
+    {
+      "black": "1194",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1194",
+          "name": "范廷鈺"
+        },
+        {
+          "id": "1511",
+          "name": "丁浩"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1511",
+      "winner": "1194"
+    },
+    {
+      "black": "1253",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1253",
+          "name": "辜梓豪"
+        },
+        {
+          "id": "1250",
+          "name": "童夢成"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1250",
+      "winner": "1253"
+    },
+    {
+      "black": "995",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "995",
+          "name": "檀嘯"
+        },
+        {
+          "id": "1275",
+          "name": "范胤"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1275",
+      "winner": "995"
+    },
+    {
+      "black": "1692",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1692",
+          "name": "許皓鋐"
+        },
+        {
+          "id": "1282",
+          "name": "李欽誠"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1282",
+      "winner": "1692"
+    },
+    {
+      "black": "1399",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1399",
+          "name": "許嘉陽"
+        },
+        {
+          "id": "1283",
+          "name": "楊楷文"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1283",
+      "winner": "1399"
+    },
+    {
+      "black": "1292",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1292",
+          "name": "陳賢"
+        },
+        {
+          "id": "1427",
+          "name": "廖元赫"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1427",
+      "winner": "1292"
+    },
+    {
+      "black": "1312",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1312",
+          "name": "夏晨琨"
+        },
+        {
+          "id": "1598",
+          "name": "李成森"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1598",
+      "winner": "1312"
+    },
+    {
+      "black": "2447",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "2447",
+          "name": "王舜博"
+        },
+        {
+          "id": "1435",
+          "name": "何語涵"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1435",
+      "winner": "2447"
+    },
+    {
+      "black": "1436",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1436",
+          "name": "蔣其潤"
+        },
+        {
+          "id": "993",
+          "name": "彭立堯"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "993",
+      "winner": "1436"
+    },
+    {
+      "black": null,
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": null,
+          "name": "왕숴03",
+          "source_names": [
+            "왕숴03"
+          ]
+        },
+        {
+          "id": "1488",
+          "name": "陳玉儂"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1488",
+      "winner": null
+    },
+    {
+      "black": "1507",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1507",
+          "name": "謝科"
+        },
+        {
+          "id": "1494",
+          "name": "伊凌濤"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1494",
+      "winner": "1507"
+    },
+    {
+      "black": "1504",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1504",
+          "name": "陳梓健"
+        },
+        {
+          "id": "1832",
+          "name": "曾淵海"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1832",
+      "winner": "1504"
+    },
+    {
+      "black": "1582",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1582",
+          "name": "劉宇航"
+        },
+        {
+          "id": "897",
+          "name": "唐韋星"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "897",
+      "winner": "1582"
+    },
+    {
+      "black": "1595",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1595",
+          "name": "王世一"
+        },
+        {
+          "id": "449",
+          "name": "時越"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "449",
+      "winner": "1595"
+    },
+    {
+      "black": "1918",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1918",
+          "name": "呂立言"
+        },
+        {
+          "id": "1596",
+          "name": "沈沛然"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1596",
+      "winner": "1918"
+    },
+    {
+      "black": "1599",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1599",
+          "name": "薛冠華"
+        },
+        {
+          "id": "2295",
+          "name": "陳家瑞"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "2295",
+      "winner": "1599"
+    },
+    {
+      "black": "1746",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1746",
+          "name": "王星昊"
+        },
+        {
+          "id": "433",
+          "name": "柁嘉熹"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "433",
+      "winner": "1746"
+    },
+    {
+      "black": "1779",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1779",
+          "name": "屠曉宇"
+        },
+        {
+          "id": null,
+          "name": "황윈쑹",
+          "source_names": [
+            "황윈쑹"
+          ]
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": null,
+      "winner": "1779"
+    },
+    {
+      "black": "2032",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "2032",
+          "name": "金禹丞"
+        },
+        {
+          "id": "1802",
+          "name": "陳一純"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1802",
+      "winner": "2032"
+    },
+    {
+      "black": "184",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "184",
+          "name": "胡耀宇"
+        },
+        {
+          "id": "2392",
+          "name": "段博堯"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "2392",
+      "winner": "184"
+    },
+    {
+      "black": "2043",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "2043",
+          "name": "胡子豪"
+        },
+        {
+          "id": "1850",
+          "name": "黃明宇"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "1850",
+      "winner": "2043"
+    },
+    {
+      "black": "1882",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "1882",
+          "name": "李澤銳"
+        },
+        {
+          "id": "2279",
+          "name": "葉長欣"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "2279",
+      "winner": "1882"
+    },
+    {
+      "black": "2325",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "2325",
+          "name": "邱禹然"
+        },
+        {
+          "id": "2164",
+          "name": "王春暉"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "2164",
+      "winner": "2325"
+    },
+    {
+      "black": "2205",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "2205",
+          "name": "傅健恆"
+        },
+        {
+          "id": "2395",
+          "name": "田沐沐"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "2395",
+      "winner": "2205"
+    },
+    {
+      "black": "964",
+      "date": "2026-12-29",
+      "edition": 2026,
+      "event_id": "2026-china-weiqi-league-finals",
+      "moves": null,
+      "name": "中國圍棋甲級聯賽",
+      "players": [
+        {
+          "id": "964",
+          "name": "江維傑"
+        },
+        {
+          "id": "2269",
+          "name": "林子傑"
+        }
+      ],
+      "result": "B+",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-01T18:11:21+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "cn_weijia",
+      "updated": "2027-01-01T18:11:21+08:00",
+      "white": "2269",
+      "winner": "964"
+    },
+    {
       "black": "1090",
       "date": "2026-12-31",
       "edition": null,
@@ -8649,7 +9743,7 @@
   ],
   "latest_result": "2026-12-31",
   "start": "2026-12-18",
-  "updated": "2027-01-01T16:17:44+08:00",
+  "updated": "2027-01-01T18:11:21+08:00",
   "windows": [
     {
       "date": "2026-12-16",
