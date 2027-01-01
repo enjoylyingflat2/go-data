@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T12:26:52+08:00",
+  "at": "2027-01-01T14:24:09+08:00",
   "conflicts": [],
   "finals": [],
   "offline": false,
@@ -129,21 +129,21 @@
       "unmatched": 27
     },
     "kba": {
-      "age_days": 5,
+      "age_days": 1,
       "baseline": {
-        "count": 99,
-        "ratio": 0.04040404040404041
+        "count": 79,
+        "ratio": 0.05063291139240506
       },
-      "count": 99,
-      "last_success": "2027-01-01T12:26:52+08:00",
+      "count": 79,
+      "last_success": "2027-01-01T14:24:09+08:00",
       "latest": "2027-01-29",
-      "matched_events": 97,
-      "matched_players": 181,
-      "player_names": 184,
+      "matched_events": 77,
+      "matched_players": 141,
+      "player_names": 144,
       "problems": [
         "4 筆棋手或賽事名稱待確認。"
       ],
-      "progress": "2026-12-27",
+      "progress": "2026-12-31",
       "severe": false,
       "since_failure": null,
       "stale_days": 7,
@@ -157,7 +157,7 @@
         "ratio": 0.028409090909090908
       },
       "count": 176,
-      "last_success": "2027-01-01T12:26:52+08:00",
+      "last_success": "2027-01-01T14:24:09+08:00",
       "latest": "2026-12-28",
       "matched_events": 176,
       "matched_players": 346,
