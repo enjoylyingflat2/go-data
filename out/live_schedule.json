@@ -8492,6 +8492,142 @@
       "winner": "1235"
     },
     {
+      "black": "114",
+      "date": "2027-01-01",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 265,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "114",
+          "name": "元晟溱"
+        },
+        {
+          "id": "1403",
+          "name": "韓昇周"
+        }
+      ],
+      "result": "B+5.5",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-02T16:43:16+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2027-01-02T16:43:16+08:00",
+      "white": "1403",
+      "winner": "114"
+    },
+    {
+      "black": "313",
+      "date": "2027-01-01",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 208,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "313",
+          "name": "姜東潤"
+        },
+        {
+          "id": "1290",
+          "name": "卞相壹"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-02T16:43:16+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2027-01-02T16:43:16+08:00",
+      "white": "1290",
+      "winner": "1290"
+    },
+    {
+      "black": "2032",
+      "date": "2027-01-01",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 213,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "2032",
+          "name": "金禹丞"
+        },
+        {
+          "id": "1488",
+          "name": "陳玉儂"
+        }
+      ],
+      "result": "B+R",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-02T16:43:16+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2027-01-02T16:43:16+08:00",
+      "white": "1488",
+      "winner": "2032"
+    },
+    {
+      "black": "1619",
+      "date": "2027-01-01",
+      "edition": null,
+      "event_id": "kr_kb_league-unknown",
+      "moves": 216,
+      "name": "KB國民銀行韓國圍棋聯賽",
+      "players": [
+        {
+          "id": "1619",
+          "name": "宋知勳"
+        },
+        {
+          "id": "340",
+          "name": "洪性志"
+        }
+      ],
+      "result": "W+R",
+      "round": "第 4 輪",
+      "sources": [
+        {
+          "fetched_at": "2027-01-02T16:43:16+08:00",
+          "source": "kba",
+          "url": "https://www.baduk.or.kr/record/diary.asp"
+        }
+      ],
+      "status": "finished",
+      "tier": "C",
+      "time": null,
+      "tournament": "kr_kb_league",
+      "updated": "2027-01-02T16:43:16+08:00",
+      "white": "340",
+      "winner": "340"
+    },
+    {
       "black": null,
       "date": "2027-01-04",
       "edition": 28,
@@ -9144,9 +9280,9 @@
       "winner": null
     }
   ],
-  "latest_result": "2026-12-31",
+  "latest_result": "2027-01-01",
   "start": "2026-12-19",
-  "updated": "2027-01-02T14:48:00+08:00",
+  "updated": "2027-01-02T16:43:16+08:00",
   "windows": [
     {
       "date": "2026-12-16",
